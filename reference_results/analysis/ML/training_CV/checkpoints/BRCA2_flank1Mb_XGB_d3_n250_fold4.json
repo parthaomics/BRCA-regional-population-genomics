@@ -1,0 +1,15 @@
+{
+  "dataset": "BRCA2_flank1Mb",
+  "model": "xgboost",
+  "configuration": "XGB_d3_n250",
+  "fold": 4,
+  "fitting_samples": 1600,
+  "validation_samples": 402,
+  "candidate_features": 10989,
+  "retained_features": 10989,
+  "accuracy": 0.900497512437811,
+  "balanced_accuracy": 0.878599051443769,
+  "macro_F1": 0.881425373155634,
+  "weighted_F1": 0.8973063885334791,
+  "elapsed_seconds": 17.47
+}

@@ -1,0 +1,15 @@
+{
+  "dataset": "combined_flank1Mb",
+  "model": "logistic",
+  "configuration": "LR_C1",
+  "fold": 4,
+  "fitting_samples": 1600,
+  "validation_samples": 402,
+  "candidate_features": 20943,
+  "retained_features": 20943,
+  "accuracy": 0.9328358208955224,
+  "balanced_accuracy": 0.9207110443890955,
+  "macro_F1": 0.9221139494142527,
+  "weighted_F1": 0.9324635576842691,
+  "elapsed_seconds": 2.68
+}

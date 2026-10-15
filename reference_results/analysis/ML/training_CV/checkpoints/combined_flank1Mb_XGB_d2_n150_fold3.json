@@ -1,0 +1,15 @@
+{
+  "dataset": "combined_flank1Mb",
+  "model": "xgboost",
+  "configuration": "XGB_d2_n150",
+  "fold": 3,
+  "fitting_samples": 1603,
+  "validation_samples": 399,
+  "candidate_features": 20943,
+  "retained_features": 20943,
+  "accuracy": 0.9122807017543859,
+  "balanced_accuracy": 0.8937212787212788,
+  "macro_F1": 0.8987351296782279,
+  "weighted_F1": 0.911108789374026,
+  "elapsed_seconds": 22.13
+}

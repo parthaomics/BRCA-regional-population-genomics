@@ -1,0 +1,53 @@
+{
+  "configs": [
+    [
+      "LR_C0.1",
+      "logistic",
+      {
+        "C": 0.1
+      }
+    ],
+    [
+      "LR_C1",
+      "logistic",
+      {
+        "C": 1.0
+      }
+    ],
+    [
+      "XGB_d2_n150",
+      "xgboost",
+      {
+        "max_depth": 2,
+        "n_estimators": 150
+      }
+    ],
+    [
+      "XGB_d3_n250",
+      "xgboost",
+      {
+        "max_depth": 3,
+        "n_estimators": 250
+      }
+    ]
+  ],
+  "interpretation": "Tuning CV scores are model-selection estimates, not independent final performance. Starting pooled MAF inventory was defined using all 2503 participants.",
+  "packages": {
+    "numpy": "2.5.3",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1"
+  },
+  "preprocessing": "constant-feature removal within each fitting fold; logistic scaling fitted within fold; no missing calls permitted",
+  "script_sha256": "30bfd9001fc06c0250ccfa9948ddffdf71ee980fdd131105cd012d8a9d0fba39",
+  "seed": 20261009,
+  "selection": "highest mean fold macro F1; exact ties retain first listed configuration",
+  "sources": {
+    "/mnt/c/BRCA_October26/analysis/ML/genotypes/combined_flank1Mb_ALT.features.tsv": "02c9db4327a5f678f475def4da948c61502b43e36de593e9638adb06beb77972",
+    "/mnt/c/BRCA_October26/analysis/ML/genotypes/combined_flank1Mb_ALT.raw": "1d4146a0e0281c4af29a6baf90d1c023b456bb89b6a09778a69d5bd1627421ba",
+    "/mnt/c/BRCA_October26/analysis/ML/genotypes/combined_gene_ALT.features.tsv": "fa4f93146f1c58b12ebbb8618716a446cf0c0c2f1fba27148f22204eed2c3dbd",
+    "/mnt/c/BRCA_October26/analysis/ML/genotypes/combined_gene_ALT.raw": "7cc37e9679f244e23ed55db67241b9be3151bebcdbe3091a3e7ea86b4ceecc9c",
+    "/mnt/c/BRCA_October26/metadata/ML/ML_requirements_locked.txt": "27a85ec48a5f9989bbc92eb11d5843ae3a2aeb198d2172699b02c2fa71a7409d",
+    "/mnt/c/BRCA_October26/metadata/ML/splits/sample_split_assignments.tsv": "9a66f09e2e57eb6179b5b583c31618dc74cfd75c111d76083a2837afc4c7e56b"
+  },
+  "test_policy": "skip held-out raw rows before decoding genotype columns; no held-out predictions"
+}

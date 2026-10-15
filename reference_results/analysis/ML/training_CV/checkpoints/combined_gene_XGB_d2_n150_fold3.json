@@ -1,0 +1,15 @@
+{
+  "dataset": "combined_gene",
+  "model": "xgboost",
+  "configuration": "XGB_d2_n150",
+  "fold": 3,
+  "fitting_samples": 1603,
+  "validation_samples": 399,
+  "candidate_features": 877,
+  "retained_features": 877,
+  "accuracy": 0.8345864661654135,
+  "balanced_accuracy": 0.8088857130523797,
+  "macro_F1": 0.8142400180311716,
+  "weighted_F1": 0.833546667654068,
+  "elapsed_seconds": 0.73
+}

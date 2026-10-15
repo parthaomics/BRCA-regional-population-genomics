@@ -1,0 +1,13 @@
+Comparison	Run A	Run B	PCs compared	Mean squared cosine	Largest principal angle (degrees)
+Pruning window	combined_gene_50variants	combined_gene_500kb	2	0.7259117934060273	35.5181529302411
+Pruning window	combined_gene_50variants	combined_gene_500kb	10	0.4764348948322182	88.70429034714117
+Separate locus	combined_gene_500kb	BRCA1_gene_500kb	2	0.7552953855103819	44.107585347710625
+Separate locus	combined_gene_500kb	BRCA1_gene_500kb	10	0.786034171943115	89.36666082440301
+Separate locus	combined_gene_500kb	BRCA2_gene_500kb	2	0.3179049331553268	88.26198334283272
+Separate locus	combined_gene_500kb	BRCA2_gene_500kb	10	0.30346275337890594	89.91822129401966
+Pruning window	combined_flank1Mb_50variants	combined_flank1Mb_500kb	2	0.9748903809684273	10.921676387886137
+Pruning window	combined_flank1Mb_50variants	combined_flank1Mb_500kb	10	0.614597224480129	86.61491040282691
+Separate locus	combined_flank1Mb_500kb	BRCA1_flank1Mb_500kb	2	0.8989670481367771	22.556656480923674
+Separate locus	combined_flank1Mb_500kb	BRCA1_flank1Mb_500kb	10	0.6844696356884648	71.41151944586183
+Separate locus	combined_flank1Mb_500kb	BRCA2_flank1Mb_500kb	2	0.9629878272625592	12.410690265180673
+Separate locus	combined_flank1Mb_500kb	BRCA2_flank1Mb_500kb	10	0.4959637153748003	89.83733552240967

@@ -1,0 +1,15 @@
+{
+  "dataset": "BRCA2_gene",
+  "model": "logistic",
+  "configuration": "LR_C1",
+  "fold": 4,
+  "fitting_samples": 1600,
+  "validation_samples": 402,
+  "candidate_features": 298,
+  "retained_features": 298,
+  "accuracy": 0.763681592039801,
+  "balanced_accuracy": 0.7389426793017272,
+  "macro_F1": 0.7393133254390197,
+  "weighted_F1": 0.761506275238587,
+  "elapsed_seconds": 0.31
+}

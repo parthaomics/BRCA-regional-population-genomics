@@ -1,0 +1,21 @@
+gene	scope	variant_GRCh38	top50_training_folds	mean_fold_absolute_SHAP	maximum_AF_difference	VEP_highest_impact	cCRE_classes	GTEx_target_context	ClinVar_CLNSIG
+BRCA1	Gene boundaries	chr17:43102357 C>CT	5	0.18103773243124155	0.67709275	MODIFIER	CA	No matched significant association	No exact match
+BRCA1	Gene boundaries	chr17:43090832 G>T	5	0.14903683714345312	0.26733385	MODIFIER	No primary overlap	No matched significant association	Benign
+BRCA1	Gene boundaries	chr17:43054744 AT>A	5	0.14693595473578264	0.5787770000000001	MODIFIER	No primary overlap	No matched significant association	Benign
+BRCA1	Gene boundaries	chr17:43080681 C>T	5	0.1212457386133768	0.31553224	MODIFIER	No primary overlap	Other eGenes (4)	Benign
+BRCA1	Gene boundaries	chr17:43054835 T>C	5	0.11514508747472366	0.581061	MODIFIER	No primary overlap	Other eGenes (1)	Benign
+BRCA2	Gene boundaries	chr13:32361269 T>C	5	0.07045168249718817	0.2582085	MODIFIER	No primary overlap	No matched significant association	Benign
+BRCA2	Gene boundaries	chr13:32356461 T>C	5	0.04844463853836426	0.106628	MODERATE	No primary overlap	No matched significant association	Benign
+BRCA2	Gene boundaries	chr13:32368300 T>G	5	0.04809002158354224	0.17711580000000002	MODIFIER	No primary overlap	No matched significant association	Benign
+BRCA2	Gene boundaries	chr13:32392589 CA>C	5	0.045837934675246106	0.362897	MODIFIER	No primary overlap	No matched significant association	Benign
+BRCA2	Gene boundaries	chr13:32385103 C>A	5	0.04393252973742443	0.11279884999999999	MODIFIER	pELS	No matched significant association	Benign
+BRCA1	Outside gene, within 1 Mb flanks	chr17:43320519 CT>C	5	0.06879904846343433	0.4870796	MODIFIER	No primary overlap	No matched significant association	No exact match
+BRCA1	Outside gene, within 1 Mb flanks	chr17:42934702 C>T	5	0.058027167858582696	0.615909	MODIFIER	No primary overlap	No matched significant association	No exact match
+BRCA1	Outside gene, within 1 Mb flanks	chr17:43510033 T>TTTTG	5	0.033037423487621655	0.23162843	MODIFIER	No primary overlap	No matched significant association	No exact match
+BRCA1	Outside gene, within 1 Mb flanks	chr17:44081580 C>CT	5	0.03016657485495706	0.5921825999999999	MODIFIER	dELS	No matched significant association	No exact match
+BRCA1	Outside gene, within 1 Mb flanks	chr17:43419648 T>C	5	0.027024131778494546	0.29096281	MODIFIER	TF	No matched significant association	No exact match
+BRCA2	Outside gene, within 1 Mb flanks	chr13:31673079 T>G	5	0.12187306285099882	0.5485753999999999	MODIFIER	No primary overlap	No matched significant association	No exact match
+BRCA2	Outside gene, within 1 Mb flanks	chr13:32275208 A>C	5	0.09930948485239637	0.5338881	MODIFIER	No primary overlap	No matched significant association	No exact match
+BRCA2	Outside gene, within 1 Mb flanks	chr13:31380372 T>C	5	0.09716380140502343	0.668525	MODIFIER	No primary overlap	No matched significant association	No exact match
+BRCA2	Outside gene, within 1 Mb flanks	chr13:31380924 T>A	5	0.06472860908031874	0.7102276999999999	MODIFIER	dELS	No matched significant association	No exact match
+BRCA2	Outside gene, within 1 Mb flanks	chr13:33359203 C>T	5	0.05451604101428766	0.5575760000000001	MODIFIER	No primary overlap	No matched significant association	No exact match

@@ -1,0 +1,15 @@
+{
+  "dataset": "combined_gene",
+  "model": "logistic",
+  "configuration": "LR_C1",
+  "fold": 4,
+  "fitting_samples": 1600,
+  "validation_samples": 402,
+  "candidate_features": 877,
+  "retained_features": 877,
+  "accuracy": 0.8333333333333334,
+  "balanced_accuracy": 0.8137745811024212,
+  "macro_F1": 0.8140050270555266,
+  "weighted_F1": 0.8335477039917479,
+  "elapsed_seconds": 0.45
+}

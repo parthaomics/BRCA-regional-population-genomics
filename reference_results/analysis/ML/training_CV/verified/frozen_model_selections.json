@@ -1,0 +1,111 @@
+{
+  "CV_policy_sha256": "fc0a35a5a9ea8627a4a38c0c54e2956897437d73a15fd680b8fd3dbde461d2d7",
+  "evaluation_policy": "Evaluate every frozen configuration; do not choose an alternative based on held-out performance.",
+  "held_out_participants": 501,
+  "selected_configurations": [
+    {
+      "configuration": "LR_C0.1",
+      "dataset": "combined_gene",
+      "model": "logistic",
+      "parameters": {
+        "C": 0.1
+      }
+    },
+    {
+      "configuration": "XGB_d3_n250",
+      "dataset": "combined_gene",
+      "model": "xgboost",
+      "parameters": {
+        "max_depth": 3,
+        "n_estimators": 250
+      }
+    },
+    {
+      "configuration": "LR_C0.1",
+      "dataset": "BRCA1_gene",
+      "model": "logistic",
+      "parameters": {
+        "C": 0.1
+      }
+    },
+    {
+      "configuration": "XGB_d3_n250",
+      "dataset": "BRCA1_gene",
+      "model": "xgboost",
+      "parameters": {
+        "max_depth": 3,
+        "n_estimators": 250
+      }
+    },
+    {
+      "configuration": "LR_C0.1",
+      "dataset": "BRCA2_gene",
+      "model": "logistic",
+      "parameters": {
+        "C": 0.1
+      }
+    },
+    {
+      "configuration": "XGB_d3_n250",
+      "dataset": "BRCA2_gene",
+      "model": "xgboost",
+      "parameters": {
+        "max_depth": 3,
+        "n_estimators": 250
+      }
+    },
+    {
+      "configuration": "LR_C0.1",
+      "dataset": "combined_flank1Mb",
+      "model": "logistic",
+      "parameters": {
+        "C": 0.1
+      }
+    },
+    {
+      "configuration": "XGB_d3_n250",
+      "dataset": "combined_flank1Mb",
+      "model": "xgboost",
+      "parameters": {
+        "max_depth": 3,
+        "n_estimators": 250
+      }
+    },
+    {
+      "configuration": "LR_C0.1",
+      "dataset": "BRCA1_flank1Mb",
+      "model": "logistic",
+      "parameters": {
+        "C": 0.1
+      }
+    },
+    {
+      "configuration": "XGB_d3_n250",
+      "dataset": "BRCA1_flank1Mb",
+      "model": "xgboost",
+      "parameters": {
+        "max_depth": 3,
+        "n_estimators": 250
+      }
+    },
+    {
+      "configuration": "LR_C0.1",
+      "dataset": "BRCA2_flank1Mb",
+      "model": "logistic",
+      "parameters": {
+        "C": 0.1
+      }
+    },
+    {
+      "configuration": "XGB_d3_n250",
+      "dataset": "BRCA2_flank1Mb",
+      "model": "xgboost",
+      "parameters": {
+        "max_depth": 3,
+        "n_estimators": 250
+      }
+    }
+  ],
+  "selection_table_sha256": "7b0067fbe0f4a969f4177b97c9ca9741c3b5ce6b50ce13e926ba532179987f7b",
+  "training_participants": 2002
+}
