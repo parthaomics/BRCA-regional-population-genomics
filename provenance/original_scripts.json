@@ -1,0 +1,470 @@
+[
+  {
+    "file": "analysis_scripts/01_download_GRCh38.py",
+    "sha256": "085a9764f94211c9add9a4153b481900efec71b5e57795bd6aabc935b2facd63",
+    "source": "C:\\BRCA_October26\\scripts\\01_download_GRCh38.py",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/02_test_BRCA2.sh",
+    "sha256": "ebe9bcfb6ae290aecc3d7131b14803497fb281054f558e9a9aa80177dc9ff021",
+    "source": "C:\\BRCA_October26\\scripts\\02_test_BRCA2.sh",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/03_prepare_chromosomes.sh",
+    "sha256": "45407fc067a02762c265f4179cf22d6368d901141654569dc8435e8c0d744311",
+    "source": "C:\\BRCA_October26\\scripts\\03_prepare_chromosomes.sh",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/04_import_PLINK2.sh",
+    "sha256": "afa3deb23c53af96c600c7c889e73d08fdfa6090ce3d6215820e1b174899b535",
+    "source": "C:\\BRCA_October26\\scripts\\04_import_PLINK2.sh",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/05_run_QC.sh",
+    "sha256": "04e4a8a7afc874850c694d6385cd1ae7aa3831a0f0a5333eb4d703b90be2bf67",
+    "source": "C:\\BRCA_October26\\scripts\\05_run_QC.sh",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/06_QC_diagnostics.sh",
+    "sha256": "fcf043907b055879f1ae3bb21c903b99c11ceff283266dedf04dbb0b6d8e4ff9",
+    "source": "C:\\BRCA_October26\\scripts\\06_QC_diagnostics.sh",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/07_get_pedigree.sh",
+    "sha256": "9fa6a6a115e4f9646025fa0247ef938150259e409047de2909bc1510be8d2701",
+    "source": "C:\\BRCA_October26\\scripts\\07_get_pedigree.sh",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/08_check_pedigree.py",
+    "sha256": "835e70b444399df054878eca0267dcfb38864267a231a9214e273ad2fe0da886",
+    "source": "C:\\BRCA_October26\\scripts\\08_check_pedigree.py",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/09_summarise_relative_pairs.py",
+    "sha256": "007a4a1d0314544073d26afbdcac2e9393ca21450a25a82b97f35f303fe74cc7",
+    "source": "C:\\BRCA_October26\\scripts\\09_summarise_relative_pairs.py",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/10_inspect_maternal_pair.sh",
+    "sha256": "313aae9903373fb7c4fda82f4b0b676a6e467d8383e69753a04ac0103ea4de39",
+    "source": "C:\\BRCA_October26\\scripts\\10_inspect_maternal_pair.sh",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/11_remove_documented_child.sh",
+    "sha256": "655ed09297f1e4cb11e1f0b5be2f10dedc8aaa49d57e61a2d93be2b8940905fd",
+    "source": "C:\\BRCA_October26\\scripts\\11_remove_documented_child.sh",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/12_make_population_lists.py",
+    "sha256": "edaea5087773d8ef1aa383712b20929443f946da549251676eb5c1ef15654e68",
+    "source": "C:\\BRCA_October26\\scripts\\12_make_population_lists.py",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/13_population_HWE.sh",
+    "sha256": "80692935402d45eca779340226ae714ac07a613b37126c6ceb663c3ecc9d0866",
+    "source": "C:\\BRCA_October26\\scripts\\13_population_HWE.sh",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/14_summarise_HWE.py",
+    "sha256": "4b425bb76b9793ef5686430344a9f2441a27e02d4e5a47e8630a960b9ab97c8a",
+    "source": "C:\\BRCA_October26\\scripts\\14_summarise_HWE.py",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/15_summarise_HWE_recurrence.py",
+    "sha256": "e00ef4fbac0b7976e45ae82063bbf410fd944a3f3d94584f0204585f486ce008",
+    "source": "C:\\BRCA_October26\\scripts\\15_summarise_HWE_recurrence.py",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/16_check_regional_HWE.py",
+    "sha256": "adedeed90f4796324476ff7fc5b4cccf6b25f86eab815d308319404c68cdf6a6",
+    "source": "C:\\BRCA_October26\\scripts\\16_check_regional_HWE.py",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/17_inspect_regional_HWE.py",
+    "sha256": "c09d429e988ca94b71654eb439ed0309cb632d84b2e69aaf2d3a45220575403d",
+    "source": "C:\\BRCA_October26\\scripts\\17_inspect_regional_HWE.py",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/18_review_HWE_details.sh",
+    "sha256": "e0704dd79c52cf2727cf3f511f38da99abba4da4bd67e695d5d218c8100f5a91",
+    "source": "C:\\BRCA_October26\\scripts\\18_review_HWE_details.sh",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/19_extract_BRCA_regions.sh",
+    "sha256": "04ca76fed2697e7d3d028d20afdf1a5a2270b81d8c4e13d8ee26b950595763e9",
+    "source": "C:\\BRCA_October26\\scripts\\19_extract_BRCA_regions.sh",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/20_population_frequencies.sh",
+    "sha256": "277e85511acfc1e4be27fc30b73d63b7b3fdf4e15699f1af326673cd77e3f71f",
+    "source": "C:\\BRCA_October26\\scripts\\20_population_frequencies.sh",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/21_compare_population_frequencies.py",
+    "sha256": "e920513156cb9e01af60656686e09c58b27089331802b9b1814ef813313e0134",
+    "source": "C:\\BRCA_October26\\scripts\\21_compare_population_frequencies.py",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/22_run_FST.sh",
+    "sha256": "082280c7a2fa54f3d1505e684a1f557d20c5fe35bdafa8f16d747c373f48ef01",
+    "source": "C:\\BRCA_October26\\scripts\\22_run_FST.sh",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/23_summarise_FST.py",
+    "sha256": "f5264171baf033bb12da4bfe4b47c46eb1e1c27f9d7da40351dd964e2ad36413",
+    "source": "C:\\BRCA_October26\\scripts\\23_summarise_FST.py",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/24_HWE_FST_sensitivity.sh",
+    "sha256": "f03a399ece8d7de618ed17e56802362209f8e1ad3baae760372448c39b1d1152",
+    "source": "C:\\BRCA_October26\\scripts\\24_HWE_FST_sensitivity.sh",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/25_inspect_FST_outputs.sh",
+    "sha256": "b5d3954bd6be9af61c3b831ce31cfc8d4a24ac188e01c75c4fdd1b33e0a514aa",
+    "source": "C:\\BRCA_October26\\scripts\\25_inspect_FST_outputs.sh",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/26_export_FST_components.sh",
+    "sha256": "bfd6d728ecffeda680c83989b1ee1e8cfa4cc23c7d9e0966e33213c23a279a5c",
+    "source": "C:\\BRCA_October26\\scripts\\26_export_FST_components.sh",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/27_test_regional_LD.sh",
+    "sha256": "8a65a91ccf9c50eee397ac6ac4a4714b81b7f4db35a7d93ac70569fc3f7d8788",
+    "source": "C:\\BRCA_October26\\scripts\\27_test_regional_LD.sh",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/28_run_population_LD.sh",
+    "sha256": "01369fb7b45f7336f4e15b43efd4eb37c1a0e1989c625cc1d75e9be2379b52dc",
+    "source": "C:\\BRCA_October26\\scripts\\28_run_population_LD.sh",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/29_summarise_LD_decay.py",
+    "sha256": "0d1d64c0e503da4bd6e36ac8ce3028d926992cdda204da41c14543828917ed2c",
+    "source": "C:\\BRCA_October26\\scripts\\29_summarise_LD_decay.py",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/30_gene_haplotype_blocks.sh",
+    "sha256": "f261df0edcb10a2c5cef33374174793a7dd795664f917a7632e5e4342d907b27",
+    "source": "C:\\BRCA_October26\\scripts\\30_gene_haplotype_blocks.sh",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/31_SNP_only_block_sensitivity.sh",
+    "sha256": "61429aeb194de14e1ad267b4d73c58af51ec512833f4bb717c2ffb53b6af63e4",
+    "source": "C:\\BRCA_October26\\scripts\\31_SNP_only_block_sensitivity.sh",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/32_summarise_gene_blocks.py",
+    "sha256": "9ef70a0ca5de45651ed8e4d8edc0d40e47090d94dc405cc9770c01bc17e7ce54",
+    "source": "C:\\BRCA_October26\\scripts\\32_summarise_gene_blocks.py",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/33_prepare_phased_gene_SNPs.sh",
+    "sha256": "cf559eadd9181256c91700d5d38c7622803dd8e8199d1058ec0139246be49e61",
+    "source": "C:\\BRCA_October26\\scripts\\33_prepare_phased_gene_SNPs.sh",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/34_count_block_haplotypes.py",
+    "sha256": "08bc23f2110e8feb6478aa4f4adbb785acf8798015c82deabeea381df884b097",
+    "source": "C:\\BRCA_October26\\scripts\\34_count_block_haplotypes.py",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/35_compare_common_haplotypes.py",
+    "sha256": "2868dfdf0be19c7d61f5b6e673a826596fc77b78f93747aa66e6577ba9655375",
+    "source": "C:\\BRCA_October26\\scripts\\35_compare_common_haplotypes.py",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/36_review_leading_haplotypes.py",
+    "sha256": "eb67390719f554840fe9d65c9066eebaaec5daf686688f923631e051a8df7c39",
+    "source": "C:\\BRCA_October26\\scripts\\36_review_leading_haplotypes.py",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/37_prepare_annotation_input.py",
+    "sha256": "0389b83c3f0b9c81a93bc322933c6dec68c2bd7e8834c859275f6480a20015d6",
+    "source": "C:\\BRCA_October26\\scripts\\37_prepare_annotation_input.py",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/38_install_VEP116_fresh.sh",
+    "sha256": "129eb859f3df4731a25b30e732071c0265b4207f15e2af2483ff18be412d5b8f",
+    "source": "C:\\BRCA_October26\\scripts\\38_install_VEP116_fresh.sh",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/39_download_VEP116_cache_fresh.sh",
+    "sha256": "d09f14d6f63148f788b495ef84ac3d909ad64c9830445f59923db8f1cad3ef6c",
+    "source": "C:\\BRCA_October26\\scripts\\39_download_VEP116_cache_fresh.sh",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/40_extract_VEP116_cache.sh",
+    "sha256": "584bda4b6fd97ca8937f3544d965d0bc06e93b81b1d9a61a6ec4fdcbd294989d",
+    "source": "C:\\BRCA_October26\\scripts\\40_extract_VEP116_cache.sh",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/41_prepare_VEP116_reference.sh",
+    "sha256": "daaebbac7a38bdf37f86b7ac2e730f4a78840ed5cdda37ff249b0319e435ef22",
+    "source": "C:\\BRCA_October26\\scripts\\41_prepare_VEP116_reference.sh",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/42_test_VEP116.sh",
+    "sha256": "e4b67a4c3d617b18f89a67a57c295d55360f49417ad0a6a897ce804cb742106a",
+    "source": "C:\\BRCA_October26\\scripts\\42_test_VEP116.sh",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/43_run_full_VEP116.sh",
+    "sha256": "6e5d2aefd172d2ca16e9fcb911b0c45a0a133f5ef6ab55312a1cbfd0f4d9f0da",
+    "source": "C:\\BRCA_October26\\scripts\\43_run_full_VEP116.sh",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/44_summarise_VEP.py",
+    "sha256": "c25bcba7f46c0f40ce99e06198b212262bc48e8caf26289cb4860fb7d4a0ef31",
+    "source": "C:\\BRCA_October26\\scripts\\44_summarise_VEP.py",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/45_download_ClinVar_GRCh38.sh",
+    "sha256": "1bd32325c3b4d6ced5ecf46d90297daef559964243ef7435880b26d8aa088df6",
+    "source": "C:\\BRCA_October26\\scripts\\45_download_ClinVar_GRCh38.sh",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/46_match_ClinVar_GRCh38.sh",
+    "sha256": "296aee5d2a3ab7de70ef4eaa9112d765ef4f2c5a609936a38d9dba1d7b43f203",
+    "source": "C:\\BRCA_October26\\scripts\\46_match_ClinVar_GRCh38.sh",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/47_summarise_ClinVar.py",
+    "sha256": "4212922b0c2d04e573fd8c9d2bc9ecf54e8a85323221fe00ac2de963c7c0fa9b",
+    "source": "C:\\BRCA_October26\\scripts\\47_summarise_ClinVar.py",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/48_download_ENCODE_cCREs.sh",
+    "sha256": "c8af59bf33597c62b9b72cee5fa7a22ebeed3cd51c84ff7cf712fe6df2f99572",
+    "source": "C:\\BRCA_October26\\scripts\\48_download_ENCODE_cCREs.sh",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/49_overlap_ENCODE_cCREs.py",
+    "sha256": "0c024d309b8c260f110210edcb66b941b83d0354119e3cd18bd3674f0b49fc25",
+    "source": "C:\\BRCA_October26\\scripts\\49_overlap_ENCODE_cCREs.py",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/50_download_GTEx_v8.sh",
+    "sha256": "5e1ac5093a787ad385e43a558df12933a65fd06fffe9910cd27f4b5dc1778981",
+    "source": "C:\\BRCA_October26\\scripts\\50_download_GTEx_v8.sh",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/51_match_GTEx_v8.py",
+    "sha256": "9ab8fdfe6bb3688e84d2648ed2109b2ade4823af274cca3929e8006f07f0ce8a",
+    "source": "C:\\BRCA_October26\\scripts\\51_match_GTEx_v8.py",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/52_summarise_GTEx.py",
+    "sha256": "1cff8fd04929a5d863f486b20b9e10190bfd0a534f96ea1b0f8036fb05d30caa",
+    "source": "C:\\BRCA_October26\\scripts\\52_summarise_GTEx.py",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/53_map_GTEx_gene_names.sh",
+    "sha256": "168ae36fe4a544e5a1185833dd06fe181e2c39e284ae1b90afc4742c0017c6a7",
+    "source": "C:\\BRCA_October26\\scripts\\53_map_GTEx_gene_names.sh",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/54_update_GTEx_gene_tables.py",
+    "sha256": "75d68ad33c941df2a9a48fd8313312a8210c6ca7748c7b9237e6ee4ab5a69cbf",
+    "source": "C:\\BRCA_October26\\scripts\\54_update_GTEx_gene_tables.py",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/55_check_gnomAD_sources.sh",
+    "sha256": "70c6eab7c88646d83a6514c5fb73c878db715440c751981ed1104ca1b641d750",
+    "source": "C:\\BRCA_October26\\scripts\\55_check_gnomAD_sources.sh",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/56_extract_gnomAD_regions.sh",
+    "sha256": "89e8890b5db42f51357f114cce589b87af07db81744819b745303923f76f1cfa",
+    "source": "C:\\BRCA_October26\\scripts\\56_extract_gnomAD_regions.sh",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/56b_normalise_gnomAD.sh",
+    "sha256": "cae4b625e3c1ce11c0410c70d64e6b01b5bb509486aa74378c48666ac4bb5deb",
+    "source": "C:\\BRCA_October26\\scripts\\56b_normalise_gnomAD.sh",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/57_match_gnomAD.py",
+    "sha256": "14f27e308ffeb5e663938b5d3cd3e10562f771b2aa9d999a518de67d3e64d02c",
+    "source": "C:\\BRCA_October26\\scripts\\57_match_gnomAD.py",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/58_summarise_gnomAD.py",
+    "sha256": "5c2d4a0f48e795220c3eae4725b1cfbd34adc00163e31c4e3def23f5ec4b8e97",
+    "source": "C:\\BRCA_October26\\scripts\\58_summarise_gnomAD.py",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/59_integrate_annotations.py",
+    "sha256": "54efc6d1afdb31d93cd84ceee7524a313a59594b28afe278c7a00c29eca93e20",
+    "source": "C:\\BRCA_October26\\scripts\\59_integrate_annotations.py",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/60_check_PCA_ML_inputs.py",
+    "sha256": "419e3f6768fe01ff7a8e67af58e4aa535ab4a151ba281dbc8c2c627308ef938a",
+    "source": "C:\\BRCA_October26\\scripts\\60_check_PCA_ML_inputs.py",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/61_run_regional_PCA.sh",
+    "sha256": "dccad8f698a64de96b00ba4de13fffb8c6d054af28c1e6f8009b5ceda02096b6",
+    "source": "C:\\BRCA_October26\\scripts\\61_run_regional_PCA.sh",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/62_PCA_sensitivity.sh",
+    "sha256": "d6bac06062911d2e6e9d5c054512648bd83e93881ab6768c1e95303905f420c0",
+    "source": "C:\\BRCA_October26\\scripts\\62_PCA_sensitivity.sh",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/63_summarise_PCA.py",
+    "sha256": "9547065235a54a18897f8770a5402c78f35b70d1be2a4856934742b43e7bbe69",
+    "source": "C:\\BRCA_October26\\scripts\\63_summarise_PCA.py",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/64_prepare_family_groups.py",
+    "sha256": "4fc27a35b94529b6e43828a3b6c126ab02751592ea832a83333e0295fc0b4894",
+    "source": "C:\\BRCA_October26\\scripts\\64_prepare_family_groups.py",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/65_make_grouped_splits.py",
+    "sha256": "859c599ec0597ef23860aa89dcb9faa7a29e3d955f87de922d82ae5d736a9692",
+    "source": "C:\\BRCA_October26\\scripts\\65_make_grouped_splits.py",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/66_export_ML_genotypes.sh",
+    "sha256": "e967d77e22fa239d8949f506cccd66d714edd7e1cc3a462319d33f65aa70a2a6",
+    "source": "C:\\BRCA_October26\\scripts\\66_export_ML_genotypes.sh",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/67_check_genotype_exports.py",
+    "sha256": "eac40804c610a3af31a3ec61f4587e2e3c2249c81d46a7a2bb14771813f433f8",
+    "source": "C:\\BRCA_October26\\scripts\\67_check_genotype_exports.py",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/68_setup_ML_environment.sh",
+    "sha256": "e40249a7b2bf5268c4d2a18dfdc299f7da25aa87db84e449413a26c6bcd23313",
+    "source": "C:\\BRCA_October26\\scripts\\68_setup_ML_environment.sh",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/69_training_only_CV.py",
+    "sha256": "30bfd9001fc06c0250ccfa9948ddffdf71ee980fdd131105cd012d8a9d0fba39",
+    "source": "C:\\BRCA_October26\\scripts\\69_training_only_CV.py",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/70_verify_CV_results.py",
+    "sha256": "98ab8cf23af8b29f5bd5d40a5c079a2e996d410ba8c0cf9e42750b0cf0e8c7dc",
+    "source": "C:\\BRCA_October26\\scripts\\70_verify_CV_results.py",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/71_evaluate_frozen_models.py",
+    "sha256": "216779e3582fe66d5df48ac064158df79496ed690f3d635320a28ddc6b5ea468",
+    "source": "C:\\BRCA_October26\\scripts\\71_evaluate_frozen_models.py",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/72_bootstrap_heldout.py",
+    "sha256": "7132795526c43a4fc53bdab4457d4748aa2fde4d612c7cef8eb5e3454a42a6b5",
+    "source": "C:\\BRCA_October26\\scripts\\72_bootstrap_heldout.py",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/73_TreeSHAP_frozen_XGBoost.py",
+    "sha256": "a3774646ae380a1b7794908d224cc13d44393a60c6dee1de387fe2266ea940f6",
+    "source": "C:\\BRCA_October26\\scripts\\73_TreeSHAP_frozen_XGBoost.py",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/74_verify_annotate_TreeSHAP.py",
+    "sha256": "2e0fc56f7042be8568ea6e7628e48ee48c229951d0b3247f6976f076a9cfcae2",
+    "source": "C:\\BRCA_October26\\scripts\\74_verify_annotate_TreeSHAP.py",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/75_training_fold_SHAP_stability.py",
+    "sha256": "37718049b34f314b40804ddb9eb724ff82d3f2683588a7ad80e0b6435609741f",
+    "source": "C:\\BRCA_October26\\scripts\\75_training_fold_SHAP_stability.py",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/76_verify_SHAP_stability.py",
+    "sha256": "13649f568b1143b6c270834ee44521fe6c981a027f2ba1301fe32fe242b9da1c",
+    "source": "C:\\BRCA_October26\\scripts\\76_verify_SHAP_stability.py",
+    "byte_identical": true
+  },
+  {
+    "file": "analysis_scripts/77_prepare_variant_presentation.py",
+    "sha256": "d0d86ea2c235b88dd434f97077ecffa3dcfc9efb96a388448372c9b925594c6c",
+    "source": "C:\\BRCA_October26\\scripts\\77_prepare_variant_presentation.py",
+    "byte_identical": true
+  }
+]

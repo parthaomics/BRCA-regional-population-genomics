@@ -1,0 +1,15 @@
+{
+  "outer_seed": 20261009,
+  "training_cv_seed": 20261010,
+  "fixed_outer_test_bin": 0,
+  "allocation": "Within each super-population, shuffle groups with the fixed seed, sort descending by selected group size, then allocate each intact group to a currently smallest bin; tied bins selected randomly using the same generator.",
+  "outer_design": "Five balanced bins; bin 0 is the held-out test set, specified before model evaluation. Other bins form training cohort.",
+  "cross_validation": "Five new bins of training groups only. Each bin is validation once; remaining training bins are used for fitting.",
+  "participants": 2503,
+  "training_participants": 2002,
+  "test_participants": 501,
+  "test_fraction": 0.20015980823012386,
+  "family_groups": 1822,
+  "source_SHA256": "1027ae19c4d0af27702dd366f54d027e60daeaefcade5e22a8b81339af80e908",
+  "interpretation": "Conservative pedigree grouping does not establish genetic unrelatedness. No model fitted and no test-set performance examined. Reuse assignments across models; all learned preprocessing and tuning must occur within each training fold."
+}

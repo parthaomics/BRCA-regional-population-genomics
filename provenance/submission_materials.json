@@ -1,0 +1,172 @@
+[
+  {
+    "file": "Final_Version_15_10_2026.docx",
+    "sha256": "7d5ad48f5f18668de16f41d28bb929738cd4e6e4503b156cd8e5aaeb409ab989"
+  },
+  {
+    "file": "Supplementary_Table_S1.xlsx",
+    "sha256": "0f824654789601f5dc9526df632d0dfd4b732523f90a21ba91da2d86a0b14b1b",
+    "sheets": [
+      {
+        "sheet": "S1A Genomic intervals",
+        "nonempty_rows": 10
+      },
+      {
+        "sheet": "S1B Population composition",
+        "nonempty_rows": 31
+      },
+      {
+        "sheet": "S1C FST sensitivity",
+        "nonempty_rows": 12
+      }
+    ]
+  },
+  {
+    "file": "Supplementary_Table_S2.xlsx",
+    "sha256": "55d17149808e5824d55b8ce7937ff5da730fd120be782a342094cc857b64bfca",
+    "sheets": [
+      {
+        "sheet": "Supplementary_Table_S2",
+        "nonempty_rows": 51
+      }
+    ]
+  },
+  {
+    "file": "Supplementary_Table_S3.xlsx",
+    "sha256": "407036be9b0dd6bebb5a9a03b76ee34150095554b669f0fa4039497850efbccd",
+    "sheets": [
+      {
+        "sheet": "Read me",
+        "nonempty_rows": 14
+      },
+      {
+        "sheet": "LD decay",
+        "nonempty_rows": 1133
+      },
+      {
+        "sheet": "LD pair counts",
+        "nonempty_rows": 23
+      },
+      {
+        "sheet": "Block sensitivity",
+        "nonempty_rows": 23
+      },
+      {
+        "sheet": "All block details",
+        "nonempty_rows": 97
+      },
+      {
+        "sheet": "Block definitions",
+        "nonempty_rows": 23
+      },
+      {
+        "sheet": "Marker order",
+        "nonempty_rows": 1861
+      },
+      {
+        "sheet": "All haplotypes",
+        "nonempty_rows": 3448
+      },
+      {
+        "sheet": "Phase checks",
+        "nonempty_rows": 5
+      }
+    ]
+  },
+  {
+    "file": "Supplementary_Table_S4.xlsx",
+    "sha256": "0fb54c4205ae690a2a937e9165105400ed1177cb3f485b133fe25e3e5119c421",
+    "sheets": [
+      {
+        "sheet": "Annotation summary",
+        "nonempty_rows": 7
+      },
+      {
+        "sheet": "Integrated inventory",
+        "nonempty_rows": 20946
+      },
+      {
+        "sheet": "Read me",
+        "nonempty_rows": 14
+      }
+    ]
+  },
+  {
+    "file": "Supplementary_Table_S5.xlsx",
+    "sha256": "5ffd635494ddedb4d3cd20475ba8924ae36d33667c0eeda92d9690503d7b0b1c",
+    "sheets": [
+      {
+        "sheet": "PCA runs",
+        "nonempty_rows": 11
+      },
+      {
+        "sheet": "PCA comparisons",
+        "nonempty_rows": 15
+      },
+      {
+        "sheet": "PCA eigenvalues",
+        "nonempty_rows": 83
+      },
+      {
+        "sheet": "Sample assignments",
+        "nonempty_rows": 2506
+      },
+      {
+        "sheet": "CV configurations",
+        "nonempty_rows": 27
+      },
+      {
+        "sheet": "CV fold scores",
+        "nonempty_rows": 123
+      },
+      {
+        "sheet": "Heldout intervals",
+        "nonempty_rows": 51
+      },
+      {
+        "sheet": "Population performance",
+        "nonempty_rows": 63
+      },
+      {
+        "sheet": "Confusion matrices",
+        "nonempty_rows": 303
+      },
+      {
+        "sheet": "Paired model differences",
+        "nonempty_rows": 27
+      },
+      {
+        "sheet": "SHAP stability",
+        "nonempty_rows": 9
+      },
+      {
+        "sheet": "Fold overlaps",
+        "nonempty_rows": 63
+      },
+      {
+        "sheet": "Candidate evidence",
+        "nonempty_rows": 532
+      },
+      {
+        "sheet": "Representative 20 variants",
+        "nonempty_rows": 23
+      },
+      {
+        "sheet": "Definitions and methods",
+        "nonempty_rows": 16
+      }
+    ]
+  },
+  {
+    "file": "Supplementary_Figure_S1_PCA_Pruning.png",
+    "sha256": "5be0af24a2753586196275dc0c2d901ce1355c3aa30147fd00335f9066ce6c95"
+  },
+  {
+    "file": "Supplementary_Figure_S2_Separate_Loci_PCA.png",
+    "sha256": "94990d5840399bc9fd08ff28b28c30ca717fb34feece94fd08229962cd5b202e"
+  },
+  {
+    "file": "Supplementary_Figure_S3_SHAP_Stability.png",
+    "sha256": "fa18643c094f5899fad7a666b141c5192ec4f90931561c29063e6b498d395bc7"
+  }
+]

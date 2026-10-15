@@ -1,0 +1,1 @@
+/mnt/c/BRCA_October26/reference/VEP116_fresh/fasta/Homo_sapiens.GRCh38.dna.primary_assembly.fa
