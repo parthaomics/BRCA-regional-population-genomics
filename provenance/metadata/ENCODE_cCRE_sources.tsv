@@ -1,0 +1,9 @@
+class	source_URL
+PLS	https://downloads.wenglab.org/Registry-V4/GRCh38-cCREs.PLS.bed
+pELS	https://downloads.wenglab.org/Registry-V4/GRCh38-cCREs.pELS.bed
+dELS	https://downloads.wenglab.org/Registry-V4/GRCh38-cCREs.dELS.bed
+CA-CTCF	https://downloads.wenglab.org/Registry-V4/GRCh38-cCREs.CA-CTCF.bed
+CA-H3K4me3	https://downloads.wenglab.org/Registry-V4/GRCh38-cCREs.CA-H3K4me3.bed
+CA-TF	https://downloads.wenglab.org/Registry-V4/GRCh38-cCREs.CA-TF.bed
+CA	https://downloads.wenglab.org/Registry-V4/GRCh38-cCREs.CA.bed
+TF	https://downloads.wenglab.org/Registry-V4/GRCh38-cCREs.TF.bed

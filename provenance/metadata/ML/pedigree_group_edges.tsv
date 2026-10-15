@@ -1,0 +1,2263 @@
+sample_1	sample_2	evidence_fields	both_selected
+HG00119	HG00124	Second Order	0
+HG00144	HG00155	Children;Maternal ID;Shared Family ID	0
+HG00146	HG00147	Siblings	0
+HG00153	HG00158	Children;Maternal ID;Shared Family ID	0
+HG00247	HG00248	Children;Maternal ID;Shared Family ID	0
+HG00403	HG00404	Shared Family ID	1
+HG00403	HG00405	Children;Paternal ID;Shared Family ID	0
+HG00404	HG00405	Children;Maternal ID	0
+HG00406	HG00407	Shared Family ID	1
+HG00406	HG00408	Children;Paternal ID;Shared Family ID	0
+HG00407	HG00408	Children;Maternal ID	0
+HG00409	HG00410	Shared Family ID	1
+HG00409	HG00411	Children;Paternal ID;Shared Family ID	0
+HG00410	HG00411	Children;Maternal ID	0
+HG00418	HG00419	Shared Family ID	0
+HG00418	HG00420	Children;Paternal ID;Shared Family ID	0
+HG00418	HG00427	Second Order	0
+HG00419	HG00420	Children;Maternal ID	0
+HG00421	HG00422	Shared Family ID	1
+HG00421	HG00423	Children;Paternal ID;Shared Family ID	0
+HG00422	HG00423	Children;Maternal ID	0
+HG00427	HG00428	Shared Family ID	0
+HG00427	HG00429	Children;Paternal ID;Shared Family ID	0
+HG00428	HG00429	Children;Maternal ID	0
+HG00436	HG00437	Shared Family ID	1
+HG00436	HG00438	Children;Paternal ID;Shared Family ID	0
+HG00437	HG00438	Children;Maternal ID	0
+HG00442	HG00443	Shared Family ID	1
+HG00442	HG00444	Children;Paternal ID;Shared Family ID	0
+HG00443	HG00444	Children;Maternal ID	0
+HG00445	HG00446	Shared Family ID	1
+HG00445	HG00447	Children;Paternal ID;Shared Family ID	0
+HG00446	HG00447	Children;Maternal ID	0
+HG00448	HG00449	Shared Family ID	1
+HG00448	HG00450	Children;Paternal ID;Shared Family ID	0
+HG00449	HG00450	Children;Maternal ID	0
+HG00451	HG00452	Shared Family ID	1
+HG00451	HG00453	Children;Paternal ID;Shared Family ID	0
+HG00452	HG00453	Children;Maternal ID	0
+HG00457	HG00458	Shared Family ID	1
+HG00457	HG00459	Children;Paternal ID;Shared Family ID	0
+HG00458	HG00459	Children;Maternal ID	0
+HG00463	HG00464	Shared Family ID	1
+HG00463	HG00465	Children;Paternal ID;Shared Family ID	0
+HG00464	HG00465	Children;Maternal ID	0
+HG00472	HG00473	Shared Family ID	1
+HG00472	HG00474	Children;Paternal ID;Shared Family ID	0
+HG00473	HG00474	Children;Maternal ID	0
+HG00475	HG00476	Shared Family ID	1
+HG00475	HG00477	Children;Paternal ID;Shared Family ID	0
+HG00476	HG00477	Children;Maternal ID	0
+HG00478	HG00479	Shared Family ID	1
+HG00478	HG00480	Children;Paternal ID;Shared Family ID	0
+HG00479	HG00480	Children;Maternal ID	0
+HG00500	HG00501	Shared Family ID	0
+HG00500	HG00502	Children;Paternal ID;Shared Family ID	0
+HG00501	HG00502	Children;Maternal ID	0
+HG00501	HG00512	Siblings	0
+HG00501	HG00514	Second Order	0
+HG00501	HG00524	Siblings	0
+HG00501	HG00526	Second Order	0
+HG00502	HG00512	Second Order	0
+HG00502	HG00524	Second Order	0
+HG00512	HG00513	Shared Family ID	0
+HG00512	HG00514	Children;Paternal ID;Shared Family ID	0
+HG00512	HG00524	Siblings	0
+HG00512	HG00526	Second Order	0
+HG00513	HG00514	Children;Maternal ID	0
+HG00514	HG00524	Second Order	0
+HG00524	HG00525	Shared Family ID	1
+HG00524	HG00526	Children;Paternal ID;Shared Family ID	0
+HG00525	HG00526	Children;Maternal ID	0
+HG00530	HG00531	Shared Family ID	1
+HG00530	HG00532	Children;Paternal ID;Shared Family ID	0
+HG00531	HG00532	Children;Maternal ID	0
+HG00533	HG00534	Shared Family ID	1
+HG00533	HG00535	Children;Paternal ID;Shared Family ID	0
+HG00534	HG00535	Children;Maternal ID	0
+HG00536	HG00537	Shared Family ID	1
+HG00536	HG00538	Children;Paternal ID;Shared Family ID	0
+HG00537	HG00538	Children;Maternal ID	0
+HG00542	HG00543	Shared Family ID	1
+HG00542	HG00544	Children;Paternal ID;Shared Family ID	0
+HG00543	HG00544	Children;Maternal ID	0
+HG00551	HG00552	Children;Maternal ID;Shared Family ID	0
+HG00551	HG01075	Shared Family ID	1
+HG00552	HG01075	Children;Paternal ID	0
+HG00553	HG00554	Shared Family ID	1
+HG00553	HG00555	Children;Paternal ID;Shared Family ID	0
+HG00554	HG00555	Children;Maternal ID	0
+HG00556	HG00557	Shared Family ID	1
+HG00556	HG00558	Children;Paternal ID;Shared Family ID	0
+HG00557	HG00558	Children;Maternal ID	0
+HG00559	HG00560	Shared Family ID	1
+HG00559	HG00561	Children;Paternal ID;Shared Family ID	0
+HG00560	HG00561	Children;Maternal ID	0
+HG00565	HG00566	Shared Family ID	1
+HG00565	HG00567	Children;Paternal ID;Shared Family ID	0
+HG00566	HG00567	Children;Maternal ID	0
+HG00577	HG00578	Shared Family ID	0
+HG00577	HG00579	Children;Paternal ID;Shared Family ID	0
+HG00577	HG00584	Siblings	0
+HG00577	HG00585	Second Order	0
+HG00578	HG00579	Children;Maternal ID	0
+HG00578	HG00581	Siblings	0
+HG00578	HG00582	Second Order	0
+HG00578	HG00635	Siblings	0
+HG00578	HG00636	Second Order	0
+HG00579	HG00581	Second Order	0
+HG00579	HG00584	Second Order	0
+HG00579	HG00635	Second Order	0
+HG00580	HG00581	Shared Family ID	1
+HG00580	HG00582	Children;Paternal ID;Shared Family ID	0
+HG00581	HG00582	Children;Maternal ID	0
+HG00581	HG00635	Siblings	0
+HG00581	HG00636	Second Order	0
+HG00582	HG00635	Second Order	0
+HG00583	HG00584	Shared Family ID	1
+HG00583	HG00585	Children;Paternal ID;Shared Family ID	0
+HG00584	HG00585	Children;Maternal ID	0
+HG00589	HG00590	Shared Family ID	1
+HG00589	HG00591	Children;Paternal ID;Shared Family ID	0
+HG00590	HG00591	Children;Maternal ID	0
+HG00592	HG00593	Shared Family ID	1
+HG00592	HG00594	Children;Paternal ID;Shared Family ID	0
+HG00593	HG00594	Children;Maternal ID	0
+HG00595	HG00596	Shared Family ID	1
+HG00595	HG00597	Children;Paternal ID;Shared Family ID	0
+HG00596	HG00597	Children;Maternal ID	0
+HG00598	HG00599	Shared Family ID	1
+HG00598	HG00600	Children;Paternal ID;Shared Family ID	0
+HG00599	HG00600	Children;Maternal ID	0
+HG00607	HG00608	Shared Family ID	1
+HG00607	HG00609	Children;Paternal ID;Shared Family ID	0
+HG00608	HG00609	Children;Maternal ID	0
+HG00610	HG00611	Shared Family ID	1
+HG00610	HG00612	Children;Paternal ID;Shared Family ID	0
+HG00611	HG00612	Children;Maternal ID	0
+HG00613	HG00614	Shared Family ID	1
+HG00613	HG00615	Children;Paternal ID;Shared Family ID	0
+HG00614	HG00615	Children;Maternal ID	0
+HG00619	HG00620	Shared Family ID	1
+HG00619	HG00621	Children;Paternal ID;Shared Family ID	0
+HG00620	HG00621	Children;Maternal ID	0
+HG00622	HG00623	Shared Family ID	1
+HG00622	HG00624	Children;Paternal ID;Shared Family ID	0
+HG00623	HG00624	Children;Maternal ID	0
+HG00625	HG00626	Shared Family ID	1
+HG00625	HG00627	Children;Paternal ID;Shared Family ID	0
+HG00626	HG00627	Children;Maternal ID	0
+HG00628	HG00629	Shared Family ID	1
+HG00628	HG00630	Children;Paternal ID;Shared Family ID	0
+HG00629	HG00630	Children;Maternal ID	0
+HG00631	HG00632	Shared Family ID	1
+HG00631	HG00633	Children;Paternal ID;Shared Family ID	0
+HG00632	HG00633	Children;Maternal ID	0
+HG00634	HG00635	Shared Family ID	0
+HG00634	HG00636	Children;Paternal ID;Shared Family ID	0
+HG00635	HG00636	Children;Maternal ID	0
+HG00637	HG00638	Shared Family ID	1
+HG00637	HG00639	Children;Paternal ID;Shared Family ID	0
+HG00638	HG00639	Children;Maternal ID	0
+HG00640	HG00641	Shared Family ID	1
+HG00640	HG00642	Children;Paternal ID;Shared Family ID	0
+HG00641	HG00642	Children;Maternal ID	0
+HG00650	HG00651	Shared Family ID	1
+HG00650	HG00652	Children;Paternal ID;Shared Family ID	0
+HG00651	HG00652	Children;Maternal ID	0
+HG00653	HG00654	Shared Family ID	1
+HG00653	HG00655	Children;Paternal ID;Shared Family ID	0
+HG00654	HG00655	Children;Maternal ID	0
+HG00656	HG00657	Shared Family ID	1
+HG00656	HG00658	Children;Paternal ID;Shared Family ID	0
+HG00656	HG00702	Children;Paternal ID	0
+HG00656	HG00703	Second Order	0
+HG00657	HG00658	Children;Maternal ID	0
+HG00657	HG00702	Children;Maternal ID	0
+HG00657	HG00703	Second Order	0
+HG00658	HG00702	Siblings	0
+HG00658	HG00703	Second Order	0
+HG00662	HG00663	Shared Family ID	1
+HG00662	HG00664	Children;Paternal ID;Shared Family ID	0
+HG00663	HG00664	Children;Maternal ID	0
+HG00671	HG00672	Shared Family ID	1
+HG00671	HG00673	Children;Paternal ID;Shared Family ID	0
+HG00672	HG00673	Children;Maternal ID	0
+HG00674	HG00675	Shared Family ID	1
+HG00674	HG00676	Children;Paternal ID;Shared Family ID	0
+HG00675	HG00676	Children;Maternal ID	0
+HG00683	HG00684	Shared Family ID	1
+HG00683	HG00685	Children;Paternal ID;Shared Family ID	0
+HG00684	HG00685	Children;Maternal ID	0
+HG00689	HG00690	Shared Family ID	1
+HG00689	HG00691	Children;Paternal ID;Shared Family ID	0
+HG00690	HG00691	Children;Maternal ID	0
+HG00692	HG00693	Shared Family ID	1
+HG00692	HG00694	Children;Paternal ID;Shared Family ID	0
+HG00693	HG00694	Children;Maternal ID	0
+HG00698	HG00699	Shared Family ID	1
+HG00698	HG00700	Children;Paternal ID;Shared Family ID	0
+HG00699	HG00700	Children;Maternal ID	0
+HG00701	HG00702	Shared Family ID	0
+HG00701	HG00703	Children;Paternal ID;Shared Family ID	0
+HG00702	HG00703	Children;Maternal ID	0
+HG00704	HG00705	Shared Family ID	1
+HG00704	HG00706	Children;Paternal ID;Shared Family ID	0
+HG00705	HG00706	Children;Maternal ID	0
+HG00707	HG00708	Shared Family ID	1
+HG00707	HG00709	Children;Paternal ID;Shared Family ID	0
+HG00708	HG00709	Children;Maternal ID	0
+HG00716	HG00717	Shared Family ID	0
+HG00716	HG00718	Children;Paternal ID;Shared Family ID	0
+HG00717	HG00718	Children;Maternal ID	0
+HG00728	HG00729	Shared Family ID	1
+HG00728	HG00730	Children;Paternal ID;Shared Family ID	0
+HG00729	HG00730	Children;Maternal ID	0
+HG00731	HG00732	Shared Family ID	1
+HG00731	HG00733	Children;Paternal ID;Shared Family ID	0
+HG00732	HG00733	Children;Maternal ID	0
+HG00734	HG00735	Children;Maternal ID;Shared Family ID	0
+HG00734	HG01047	Shared Family ID	1
+HG00735	HG01047	Children;Paternal ID	0
+HG00736	HG00737	Shared Family ID	1
+HG00736	HG00738	Children;Paternal ID;Shared Family ID	0
+HG00737	HG00738	Children;Maternal ID	0
+HG00739	HG00740	Shared Family ID	1
+HG00739	HG00741	Children;Paternal ID;Shared Family ID	0
+HG00740	HG00741	Children;Maternal ID	0
+HG00742	HG00743	Shared Family ID	1
+HG00866	HG00867	Children;Paternal ID;Shared Family ID	0
+HG00978	HG00983	Siblings	0
+HG01048	HG01049	Shared Family ID	1
+HG01048	HG01050	Children;Paternal ID;Shared Family ID	0
+HG01049	HG01050	Children;Maternal ID	0
+HG01051	HG01052	Shared Family ID	1
+HG01051	HG01053	Children;Paternal ID;Shared Family ID	0
+HG01052	HG01053	Children;Maternal ID	0
+HG01054	HG01055	Shared Family ID	1
+HG01054	HG01056	Children;Paternal ID;Shared Family ID	0
+HG01055	HG01056	Children;Maternal ID	0
+HG01060	HG01061	Shared Family ID	1
+HG01060	HG01062	Children;Paternal ID;Shared Family ID	0
+HG01061	HG01062	Children;Maternal ID	0
+HG01063	HG01064	Shared Family ID	1
+HG01066	HG01067	Shared Family ID	1
+HG01066	HG01068	Children;Paternal ID;Shared Family ID	0
+HG01067	HG01068	Children;Maternal ID	0
+HG01069	HG01070	Shared Family ID	1
+HG01069	HG01071	Children;Paternal ID;Shared Family ID	0
+HG01070	HG01071	Children;Maternal ID	0
+HG01072	HG01073	Shared Family ID	1
+HG01072	HG01074	Children;Paternal ID;Shared Family ID	0
+HG01073	HG01074	Children;Maternal ID	0
+HG01079	HG01080	Shared Family ID	1
+HG01079	HG01081	Children;Paternal ID;Shared Family ID	0
+HG01080	HG01081	Children;Maternal ID	0
+HG01082	HG01083	Shared Family ID	1
+HG01082	HG01084	Children;Paternal ID;Shared Family ID	0
+HG01083	HG01084	Children;Maternal ID	0
+HG01085	HG01086	Shared Family ID	1
+HG01085	HG01087	Children;Paternal ID;Shared Family ID	0
+HG01086	HG01087	Children;Maternal ID	0
+HG01088	HG01089	Shared Family ID	1
+HG01088	HG01090	Children;Paternal ID;Shared Family ID	0
+HG01089	HG01090	Children;Maternal ID	0
+HG01094	HG01095	Shared Family ID	1
+HG01094	HG01096	Children;Paternal ID;Shared Family ID	0
+HG01095	HG01096	Children;Maternal ID	0
+HG01097	HG01098	Shared Family ID	1
+HG01097	HG01099	Children;Paternal ID;Shared Family ID	0
+HG01098	HG01099	Children;Maternal ID	0
+HG01100	HG01247	Children;Paternal ID;Shared Family ID	0
+HG01100	HG01248	Children;Maternal ID;Shared Family ID	0
+HG01101	HG01102	Shared Family ID	1
+HG01101	HG01103	Children;Paternal ID;Shared Family ID	0
+HG01102	HG01103	Children;Maternal ID	0
+HG01104	HG01105	Shared Family ID	1
+HG01104	HG01106	Children;Paternal ID;Shared Family ID	0
+HG01105	HG01106	Children;Maternal ID	0
+HG01107	HG01108	Shared Family ID	1
+HG01107	HG01109	Children;Paternal ID;Shared Family ID	0
+HG01108	HG01109	Children;Maternal ID	0
+HG01110	HG01111	Shared Family ID	1
+HG01110	HG01249	Children;Paternal ID;Shared Family ID	0
+HG01111	HG01249	Children;Maternal ID	0
+HG01112	HG01113	Shared Family ID	1
+HG01112	HG01114	Children;Paternal ID;Shared Family ID	0
+HG01113	HG01114	Children;Maternal ID	0
+HG01121	HG01122	Shared Family ID	1
+HG01121	HG01123	Children;Paternal ID;Shared Family ID	0
+HG01122	HG01123	Children;Maternal ID	0
+HG01124	HG01125	Shared Family ID	1
+HG01124	HG01126	Children;Paternal ID;Shared Family ID	0
+HG01125	HG01126	Children;Maternal ID	0
+HG01130	HG01131	Shared Family ID	1
+HG01133	HG01134	Shared Family ID	1
+HG01133	HG01135	Children;Paternal ID;Shared Family ID	0
+HG01134	HG01135	Children;Maternal ID	0
+HG01136	HG01137	Shared Family ID	1
+HG01136	HG01138	Children;Paternal ID;Shared Family ID	0
+HG01137	HG01138	Children;Maternal ID	0
+HG01139	HG01140	Shared Family ID	1
+HG01139	HG01141	Children;Paternal ID;Shared Family ID	0
+HG01140	HG01141	Children;Maternal ID	0
+HG01148	HG01149	Shared Family ID	1
+HG01148	HG01150	Children;Paternal ID;Shared Family ID	0
+HG01149	HG01150	Children;Maternal ID	0
+HG01161	HG01162	Shared Family ID	1
+HG01167	HG01168	Shared Family ID	1
+HG01167	HG01169	Children;Paternal ID;Shared Family ID	0
+HG01168	HG01169	Children;Maternal ID	0
+HG01170	HG01171	Shared Family ID	1
+HG01170	HG01172	Children;Paternal ID;Shared Family ID	0
+HG01171	HG01172	Children;Maternal ID	0
+HG01173	HG01174	Shared Family ID	1
+HG01173	HG01175	Children;Paternal ID;Shared Family ID	0
+HG01174	HG01175	Children;Maternal ID	0
+HG01176	HG01177	Shared Family ID	1
+HG01176	HG01178	Children;Paternal ID;Shared Family ID	0
+HG01177	HG01178	Children;Maternal ID	0
+HG01182	HG01183	Shared Family ID	1
+HG01182	HG01184	Children;Paternal ID;Shared Family ID	0
+HG01183	HG01184	Children;Maternal ID	0
+HG01187	HG01188	Shared Family ID	1
+HG01187	HG01189	Children;Paternal ID;Shared Family ID	0
+HG01188	HG01189	Children;Maternal ID	0
+HG01190	HG01191	Shared Family ID	1
+HG01190	HG01192	Children;Paternal ID;Shared Family ID	0
+HG01191	HG01192	Children;Maternal ID	0
+HG01197	HG01198	Shared Family ID	1
+HG01197	HG01199	Children;Paternal ID;Shared Family ID	0
+HG01198	HG01199	Children;Maternal ID	0
+HG01204	HG01205	Shared Family ID	1
+HG01204	HG01206	Children;Paternal ID;Shared Family ID	0
+HG01205	HG01206	Children;Maternal ID	0
+HG01241	HG01242	Shared Family ID	1
+HG01241	HG01243	Children;Paternal ID;Shared Family ID	0
+HG01242	HG01243	Children;Maternal ID	0
+HG01250	HG01251	Shared Family ID	1
+HG01250	HG01252	Children;Paternal ID;Shared Family ID	0
+HG01251	HG01252	Children;Maternal ID	0
+HG01253	HG01254	Shared Family ID	1
+HG01253	HG01255	Children;Paternal ID;Shared Family ID	0
+HG01254	HG01255	Children;Maternal ID	0
+HG01256	HG01257	Shared Family ID	1
+HG01256	HG01258	Children;Paternal ID;Shared Family ID	0
+HG01257	HG01258	Children;Maternal ID	0
+HG01259	HG01260	Shared Family ID	1
+HG01259	HG01261	Children;Paternal ID;Shared Family ID	0
+HG01260	HG01261	Children;Maternal ID	0
+HG01271	HG01272	Shared Family ID	1
+HG01271	HG01273	Children;Paternal ID;Shared Family ID	0
+HG01272	HG01273	Children;Maternal ID	0
+HG01274	HG01275	Shared Family ID	0
+HG01274	HG01276	Children;Paternal ID;Shared Family ID	0
+HG01275	HG01276	Children;Maternal ID	0
+HG01277	HG01278	Shared Family ID	0
+HG01277	HG01279	Children;Paternal ID;Shared Family ID	0
+HG01278	HG01279	Children;Maternal ID	0
+HG01280	HG01281	Shared Family ID	1
+HG01301	HG01302	Children;Paternal ID;Shared Family ID	0
+HG01301	HG01303	Children;Maternal ID;Shared Family ID	0
+HG01311	HG01312	Shared Family ID	1
+HG01311	HG01411	Children;Paternal ID;Shared Family ID	0
+HG01312	HG01411	Children;Maternal ID	0
+HG01322	HG01323	Shared Family ID	0
+HG01322	HG01324	Children;Paternal ID;Shared Family ID	0
+HG01323	HG01324	Children;Maternal ID	0
+HG01325	HG01326	Shared Family ID	1
+HG01325	HG01327	Children;Paternal ID;Shared Family ID	0
+HG01326	HG01327	Children;Maternal ID	0
+HG01341	HG01342	Shared Family ID	1
+HG01341	HG01343	Children;Paternal ID;Shared Family ID	0
+HG01342	HG01343	Children;Maternal ID	0
+HG01344	HG01345	Shared Family ID	1
+HG01344	HG01346	Children;Paternal ID;Shared Family ID	0
+HG01345	HG01346	Children;Maternal ID	0
+HG01347	HG01348	Shared Family ID	0
+HG01347	HG01349	Children;Paternal ID;Shared Family ID	0
+HG01348	HG01349	Children;Maternal ID	0
+HG01350	HG01351	Shared Family ID	1
+HG01350	HG01352	Children;Paternal ID;Shared Family ID	0
+HG01351	HG01352	Children;Maternal ID	0
+HG01353	HG01354	Shared Family ID	1
+HG01353	HG01355	Children;Paternal ID;Shared Family ID	0
+HG01354	HG01355	Children;Maternal ID	0
+HG01356	HG01357	Shared Family ID	1
+HG01356	HG01358	Children;Paternal ID;Shared Family ID	0
+HG01357	HG01358	Children;Maternal ID	0
+HG01359	HG01360	Shared Family ID	1
+HG01359	HG01361	Children;Paternal ID;Shared Family ID	0
+HG01360	HG01361	Children;Maternal ID	0
+HG01362	HG01363	Shared Family ID	1
+HG01362	HG01364	Children;Paternal ID;Shared Family ID	0
+HG01363	HG01364	Children;Maternal ID	0
+HG01365	HG01366	Shared Family ID	1
+HG01365	HG01367	Children;Paternal ID;Shared Family ID	0
+HG01366	HG01367	Children;Maternal ID	0
+HG01374	HG01375	Shared Family ID	1
+HG01374	HG01376	Children;Paternal ID;Shared Family ID	0
+HG01375	HG01376	Children;Maternal ID	0
+HG01377	HG01378	Shared Family ID	1
+HG01377	HG01379	Children;Paternal ID;Shared Family ID	0
+HG01378	HG01379	Children;Maternal ID	0
+HG01383	HG01384	Shared Family ID	1
+HG01383	HG01385	Children;Paternal ID;Shared Family ID	0
+HG01384	HG01385	Children;Maternal ID	0
+HG01389	HG01390	Shared Family ID	1
+HG01389	HG01391	Children;Paternal ID;Shared Family ID	0
+HG01390	HG01391	Children;Maternal ID	0
+HG01392	HG01393	Shared Family ID	1
+HG01392	HG01394	Children;Paternal ID;Shared Family ID	0
+HG01393	HG01394	Children;Maternal ID	0
+HG01395	HG01396	Shared Family ID	1
+HG01395	HG01397	Children;Paternal ID;Shared Family ID	0
+HG01396	HG01397	Children;Maternal ID	0
+HG01402	HG01403	Shared Family ID	1
+HG01402	HG01404	Children;Paternal ID;Shared Family ID	0
+HG01403	HG01404	Children;Maternal ID	0
+HG01413	HG01414	Shared Family ID	1
+HG01413	HG01415	Children;Paternal ID;Shared Family ID	0
+HG01414	HG01415	Children;Maternal ID	0
+HG01431	HG01432	Shared Family ID	1
+HG01431	HG01433	Children;Paternal ID;Shared Family ID	0
+HG01432	HG01433	Children;Maternal ID	0
+HG01437	HG01438	Shared Family ID	1
+HG01437	HG01439	Children;Paternal ID;Shared Family ID	0
+HG01438	HG01439	Children;Maternal ID	0
+HG01440	HG01442	Second Order	0
+HG01441	HG01442	Children;Maternal ID;Shared Family ID	0
+HG01443	HG01444	Shared Family ID	1
+HG01443	HG01445	Children;Paternal ID;Shared Family ID	0
+HG01444	HG01445	Children;Maternal ID	0
+HG01452	HG01453	Shared Family ID	0
+HG01452	HG01454	Children;Paternal ID;Shared Family ID	0
+HG01453	HG01454	Children;Maternal ID	0
+HG01455	HG01456	Shared Family ID	1
+HG01455	HG01457	Children;Paternal ID;Shared Family ID	0
+HG01456	HG01457	Children;Maternal ID	0
+HG01461	HG01462	Shared Family ID	1
+HG01461	HG01463	Children;Paternal ID;Shared Family ID	0
+HG01462	HG01463	Children;Maternal ID	0
+HG01464	HG01465	Shared Family ID	1
+HG01464	HG01466	Children;Paternal ID;Shared Family ID	0
+HG01465	HG01466	Children;Maternal ID	0
+HG01473	HG01474	Shared Family ID	0
+HG01479	HG01480	Shared Family ID	0
+HG01479	HG01481	Children;Paternal ID;Shared Family ID	0
+HG01480	HG01481	Children;Maternal ID	0
+HG01482	HG01483	Shared Family ID	0
+HG01482	HG01484	Children;Paternal ID;Shared Family ID	0
+HG01483	HG01484	Children;Maternal ID	0
+HG01485	HG01486	Shared Family ID	1
+HG01485	HG01487	Children;Paternal ID;Shared Family ID	0
+HG01486	HG01487	Children;Maternal ID	0
+HG01488	HG01489	Shared Family ID	1
+HG01488	HG01490	Children;Paternal ID;Shared Family ID	0
+HG01489	HG01490	Children;Maternal ID	0
+HG01491	HG01492	Shared Family ID	1
+HG01491	HG01493	Children;Paternal ID;Shared Family ID	0
+HG01492	HG01493	Children;Maternal ID	0
+HG01494	HG01495	Shared Family ID	1
+HG01494	HG01496	Children;Paternal ID;Shared Family ID	0
+HG01495	HG01496	Children;Maternal ID	0
+HG01497	HG01498	Shared Family ID	1
+HG01497	HG01499	Children;Paternal ID;Shared Family ID	0
+HG01498	HG01499	Children;Maternal ID	0
+HG01500	HG01501	Shared Family ID	1
+HG01500	HG01502	Children;Paternal ID;Shared Family ID	0
+HG01501	HG01502	Children;Maternal ID	0
+HG01503	HG01504	Shared Family ID	1
+HG01503	HG01505	Children;Paternal ID;Shared Family ID	0
+HG01504	HG01505	Children;Maternal ID	0
+HG01506	HG01507	Shared Family ID	1
+HG01506	HG01508	Children;Paternal ID;Shared Family ID	0
+HG01507	HG01508	Children;Maternal ID	0
+HG01509	HG01510	Shared Family ID	1
+HG01509	HG01511	Children;Paternal ID;Shared Family ID	0
+HG01510	HG01511	Children;Maternal ID	0
+HG01512	HG01513	Shared Family ID	1
+HG01512	HG01514	Children;Paternal ID;Shared Family ID	0
+HG01513	HG01514	Children;Maternal ID	0
+HG01515	HG01516	Shared Family ID	1
+HG01515	HG01517	Children;Paternal ID;Shared Family ID	0
+HG01516	HG01517	Children;Maternal ID	0
+HG01518	HG01519	Shared Family ID	1
+HG01518	HG01520	Children;Paternal ID;Shared Family ID	0
+HG01519	HG01520	Children;Maternal ID	0
+HG01521	HG01522	Shared Family ID	1
+HG01521	HG01523	Children;Paternal ID;Shared Family ID	0
+HG01522	HG01523	Children;Maternal ID	0
+HG01524	HG01525	Shared Family ID	1
+HG01524	HG01526	Children;Paternal ID;Shared Family ID	0
+HG01525	HG01526	Children;Maternal ID	0
+HG01527	HG01528	Shared Family ID	1
+HG01527	HG01529	Children;Paternal ID;Shared Family ID	0
+HG01528	HG01529	Children;Maternal ID	0
+HG01530	HG01531	Shared Family ID	1
+HG01530	HG01532	Children;Paternal ID;Shared Family ID	0
+HG01531	HG01532	Children;Maternal ID	0
+HG01536	HG01537	Shared Family ID	1
+HG01536	HG01538	Children;Paternal ID;Shared Family ID	0
+HG01537	HG01538	Children;Maternal ID	0
+HG01550	HG01551	Shared Family ID	1
+HG01550	HG01552	Children;Paternal ID;Shared Family ID	0
+HG01551	HG01552	Children;Maternal ID	0
+HG01565	HG01566	Shared Family ID	1
+HG01565	HG01567	Children;Paternal ID;Shared Family ID	0
+HG01566	HG01567	Children;Maternal ID	0
+HG01571	HG01572	Shared Family ID	1
+HG01571	HG01573	Children;Paternal ID;Shared Family ID	0
+HG01572	HG01573	Children;Maternal ID	0
+HG01577	HG01578	Shared Family ID	1
+HG01577	HG01579	Children;Paternal ID;Shared Family ID	0
+HG01578	HG01579	Children;Maternal ID	0
+HG01589	HG01590	Shared Family ID	0
+HG01593	HG01594	Children;Maternal ID;Shared Family ID	0
+HG01601	HG01602	Children;Maternal ID;Shared Family ID	0
+HG01601	HG01603	Children;Paternal ID;Shared Family ID	0
+HG01604	HG01605	Children;Maternal ID;Shared Family ID	0
+HG01604	HG01606	Children;Paternal ID;Shared Family ID	0
+HG01607	HG01608	Shared Family ID	1
+HG01607	HG01609	Children;Maternal ID;Shared Family ID	0
+HG01608	HG01609	Children;Paternal ID	0
+HG01610	HG01611	Children;Paternal ID;Shared Family ID	0
+HG01610	HG01612	Shared Family ID	1
+HG01611	HG01612	Children;Maternal ID	0
+HG01613	HG01614	Children;Maternal ID;Shared Family ID	0
+HG01613	HG01615	Shared Family ID	1
+HG01614	HG01615	Children;Paternal ID	0
+HG01616	HG01617	Children;Paternal ID;Shared Family ID	0
+HG01616	HG01618	Children;Maternal ID;Shared Family ID	0
+HG01619	HG01620	Shared Family ID	1
+HG01619	HG01621	Children;Paternal ID;Shared Family ID	0
+HG01620	HG01621	Children;Maternal ID	0
+HG01622	HG01623	Children;Maternal ID;Shared Family ID	0
+HG01622	HG01624	Children;Paternal ID;Shared Family ID	0
+HG01625	HG01626	Shared Family ID	1
+HG01625	HG01627	Children;Paternal ID;Shared Family ID	0
+HG01626	HG01627	Children;Maternal ID	0
+HG01628	HG01629	Children;Maternal ID;Shared Family ID	0
+HG01628	HG01630	Shared Family ID	1
+HG01629	HG01630	Children;Paternal ID	0
+HG01631	HG01632	Shared Family ID	1
+HG01631	HG01633	Children;Paternal ID;Shared Family ID	0
+HG01632	HG01633	Children;Maternal ID	0
+HG01667	HG01668	Children;Maternal ID;Shared Family ID	0
+HG01667	HG01669	Children;Paternal ID;Shared Family ID	0
+HG01670	HG01671	Children;Maternal ID;Shared Family ID	0
+HG01670	HG01672	Shared Family ID	1
+HG01671	HG01672	Children;Paternal ID	0
+HG01673	HG01674	Children;Maternal ID;Shared Family ID	0
+HG01673	HG01675	Shared Family ID	1
+HG01674	HG01675	Children;Paternal ID	0
+HG01676	HG01677	Children;Maternal ID;Shared Family ID	0
+HG01676	HG01678	Shared Family ID	1
+HG01677	HG01678	Children;Paternal ID	0
+HG01679	HG01680	Shared Family ID	1
+HG01679	HG01681	Children;Maternal ID;Shared Family ID	0
+HG01680	HG01681	Children;Paternal ID	0
+HG01682	HG01683	Children;Paternal ID;Shared Family ID	0
+HG01682	HG01684	Shared Family ID	1
+HG01683	HG01684	Children;Maternal ID	0
+HG01685	HG01686	Shared Family ID	1
+HG01685	HG01687	Children;Maternal ID;Shared Family ID	0
+HG01686	HG01687	Children;Paternal ID	0
+HG01694	HG01695	Shared Family ID	1
+HG01694	HG01696	Children;Paternal ID;Shared Family ID	0
+HG01695	HG01696	Children;Maternal ID	0
+HG01697	HG01698	Children;Maternal ID;Shared Family ID	0
+HG01697	HG01699	Shared Family ID	1
+HG01698	HG01699	Children;Paternal ID	0
+HG01700	HG01701	Children;Paternal ID;Shared Family ID	0
+HG01700	HG01702	Shared Family ID	1
+HG01701	HG01702	Children;Maternal ID	0
+HG01703	HG01704	Children;Maternal ID;Shared Family ID	0
+HG01703	HG01705	Children;Paternal ID;Shared Family ID	0
+HG01706	HG01707	Children;Maternal ID;Shared Family ID	0
+HG01706	HG01708	Children;Paternal ID;Shared Family ID	0
+HG01709	HG01710	Shared Family ID	1
+HG01709	HG01711	Children;Paternal ID;Shared Family ID	0
+HG01710	HG01711	Children;Maternal ID	0
+HG01746	HG01747	Shared Family ID	1
+HG01746	HG01748	Children;Maternal ID;Shared Family ID	0
+HG01747	HG01748	Children;Paternal ID	0
+HG01755	HG01756	Children;Paternal ID;Shared Family ID	0
+HG01755	HG01757	Children;Maternal ID;Shared Family ID	0
+HG01761	HG01762	Shared Family ID	1
+HG01761	HG01763	Children;Paternal ID;Shared Family ID	0
+HG01762	HG01763	Children;Maternal ID	0
+HG01764	HG01765	Children;Paternal ID;Shared Family ID	0
+HG01764	HG01766	Children;Maternal ID;Shared Family ID	0
+HG01767	HG01768	Shared Family ID	1
+HG01767	HG01769	Children;Paternal ID;Shared Family ID	0
+HG01768	HG01769	Children;Maternal ID	0
+HG01770	HG01771	Shared Family ID	1
+HG01770	HG01772	Children;Maternal ID;Shared Family ID	0
+HG01771	HG01772	Children;Paternal ID	0
+HG01773	HG01774	Children;Maternal ID;Shared Family ID	0
+HG01773	HG01775	Shared Family ID	1
+HG01774	HG01775	Children;Paternal ID	0
+HG01776	HG01777	Shared Family ID	1
+HG01776	HG01778	Children;Maternal ID;Shared Family ID	0
+HG01777	HG01778	Children;Paternal ID	0
+HG01779	HG01780	Children;Maternal ID;Shared Family ID	0
+HG01779	HG01781	Shared Family ID	1
+HG01780	HG01781	Children;Paternal ID	0
+HG01782	HG01783	Children;Paternal ID;Shared Family ID	0
+HG01782	HG01784	Children;Maternal ID;Shared Family ID	0
+HG01785	HG01786	Shared Family ID	1
+HG01785	HG01787	Children;Paternal ID;Shared Family ID	0
+HG01786	HG01787	Children;Maternal ID	0
+HG01879	HG01880	Shared Family ID	1
+HG01879	HG01881	Children;Paternal ID;Shared Family ID	0
+HG01880	HG01881	Children;Maternal ID	0
+HG01882	HG01883	Shared Family ID	1
+HG01882	HG01888	Children;Paternal ID;Shared Family ID	0
+HG01883	HG01888	Children;Maternal ID	0
+HG01884	HG01885	Children;Paternal ID;Shared Family ID	0
+HG01884	HG01956	Children;Maternal ID;Shared Family ID	0
+HG01886	HG01887	Children;Maternal ID;Shared Family ID	0
+HG01886	HG02014	Shared Family ID	1
+HG01887	HG02014	Children;Paternal ID	0
+HG01889	HG01890	Shared Family ID	1
+HG01889	HG01891	Children;Maternal ID;Shared Family ID	0
+HG01890	HG01891	Children;Paternal ID	0
+HG01892	HG01893	Shared Family ID	1
+HG01892	HG01898	Children;Paternal ID;Shared Family ID	0
+HG01893	HG01898	Children;Maternal ID	0
+HG01894	HG01895	Children;Maternal ID;Shared Family ID	0
+HG01894	HG01912	Shared Family ID	1
+HG01895	HG01912	Children;Paternal ID	0
+HG01896	HG01897	Children;Maternal ID;Shared Family ID	0
+HG01896	HG02013	Shared Family ID	1
+HG01897	HG02013	Children;Paternal ID	0
+HG01914	HG01915	Shared Family ID	1
+HG01914	HG01916	Children;Paternal ID;Shared Family ID	0
+HG01915	HG01916	Children;Maternal ID	0
+HG01917	HG01918	Shared Family ID	1
+HG01917	HG01919	Children;Paternal ID;Shared Family ID	0
+HG01918	HG01919	Children;Maternal ID	0
+HG01920	HG01921	Shared Family ID	1
+HG01920	HG01922	Children;Paternal ID;Shared Family ID	0
+HG01921	HG01922	Children;Maternal ID	0
+HG01923	HG01924	Shared Family ID	1
+HG01923	HG01925	Children;Paternal ID;Shared Family ID	0
+HG01924	HG01925	Children;Maternal ID	0
+HG01926	HG01927	Shared Family ID	1
+HG01926	HG01928	Children;Paternal ID;Shared Family ID	0
+HG01927	HG01928	Children;Maternal ID	0
+HG01932	HG01933	Shared Family ID	1
+HG01932	HG01934	Children;Paternal ID;Shared Family ID	0
+HG01933	HG01934	Children;Maternal ID	0
+HG01935	HG01936	Shared Family ID	1
+HG01935	HG01937	Children;Paternal ID;Shared Family ID	0
+HG01936	HG01937	Children;Maternal ID	0
+HG01936	HG01983	Second Order	0
+HG01938	HG01939	Shared Family ID	1
+HG01938	HG01940	Children;Paternal ID;Shared Family ID	0
+HG01939	HG01940	Children;Maternal ID	0
+HG01941	HG01942	Shared Family ID	1
+HG01941	HG01943	Children;Paternal ID;Shared Family ID	0
+HG01942	HG01943	Children;Maternal ID	0
+HG01944	HG01945	Shared Family ID	1
+HG01944	HG01946	Children;Paternal ID;Shared Family ID	0
+HG01945	HG01946	Children;Maternal ID	0
+HG01947	HG01948	Shared Family ID	1
+HG01947	HG01949	Children;Paternal ID;Shared Family ID	0
+HG01948	HG01949	Children;Maternal ID	0
+HG01950	HG01951	Shared Family ID	1
+HG01950	HG01952	Children;Paternal ID;Shared Family ID	0
+HG01951	HG01952	Children;Maternal ID	0
+HG01953	HG01954	Shared Family ID	1
+HG01953	HG01955	Children;Paternal ID;Shared Family ID	0
+HG01954	HG01955	Children;Maternal ID	0
+HG01958	HG01959	Children;Maternal ID;Shared Family ID	0
+HG01958	HG01986	Shared Family ID	1
+HG01959	HG01986	Children;Paternal ID	0
+HG01960	HG01988	Children;Paternal ID;Shared Family ID	0
+HG01960	HG01989	Children;Maternal ID;Shared Family ID	0
+HG01967	HG01968	Shared Family ID	1
+HG01967	HG01969	Children;Paternal ID;Shared Family ID	0
+HG01968	HG01969	Children;Maternal ID	0
+HG01970	HG01971	Shared Family ID	1
+HG01970	HG01972	Children;Paternal ID;Shared Family ID	0
+HG01971	HG01972	Children;Maternal ID	0
+HG01973	HG01974	Shared Family ID	1
+HG01973	HG01975	Children;Maternal ID;Shared Family ID	0
+HG01974	HG01975	Children;Paternal ID	0
+HG01976	HG01977	Shared Family ID	1
+HG01976	HG01978	Children;Maternal ID;Shared Family ID	0
+HG01977	HG01978	Children;Paternal ID	0
+HG01979	HG01980	Shared Family ID	1
+HG01979	HG01981	Children;Paternal ID;Shared Family ID	0
+HG01980	HG01981	Children;Maternal ID	0
+HG01982	HG01983	Shared Family ID	0
+HG01982	HG01984	Children;Paternal ID;Shared Family ID	0
+HG01983	HG01984	Children;Maternal ID	0
+HG01987	HG01990	Children;Paternal ID;Shared Family ID	0
+HG01987	HG02012	Children;Maternal ID;Shared Family ID	0
+HG01991	HG01992	Shared Family ID	1
+HG01991	HG01993	Children;Paternal ID;Shared Family ID	0
+HG01992	HG01993	Children;Maternal ID	0
+HG01997	HG01998	Children;Maternal ID;Shared Family ID	0
+HG01997	HG02008	Shared Family ID	1
+HG01998	HG02008	Children;Paternal ID	0
+HG02002	HG02003	Shared Family ID	1
+HG02002	HG02004	Children;Paternal ID;Shared Family ID	0
+HG02003	HG02004	Children;Maternal ID	0
+HG02009	HG02010	Shared Family ID	1
+HG02009	HG02011	Children;Paternal ID;Shared Family ID	0
+HG02010	HG02011	Children;Maternal ID	0
+HG02015	HG02016	Children;Maternal ID;Shared Family ID	0
+HG02015	HG02017	Children;Paternal ID;Shared Family ID	0
+HG02018	HG02019	Children;Maternal ID;Shared Family ID	0
+HG02018	HG02020	Children;Paternal ID;Shared Family ID	0
+HG02021	HG02023	Children;Paternal ID;Shared Family ID	0
+HG02024	HG02025	Children;Maternal ID;Shared Family ID	0
+HG02024	HG02026	Children;Paternal ID;Shared Family ID	0
+HG02027	HG02028	Children;Maternal ID;Shared Family ID	0
+HG02027	HG02029	Children;Paternal ID;Shared Family ID	0
+HG02030	HG02031	Children;Maternal ID;Shared Family ID	0
+HG02030	HG02032	Children;Paternal ID;Shared Family ID	0
+HG02046	HG02047	Shared Family ID	0
+HG02046	HG02067	Siblings	0
+HG02051	HG02052	Shared Family ID	1
+HG02053	HG02054	Shared Family ID	1
+HG02053	HG02055	Children;Paternal ID;Shared Family ID	0
+HG02054	HG02055	Children;Maternal ID	0
+HG02056	HG02057	Children;Maternal ID;Shared Family ID	0
+HG02056	HG02058	Children;Paternal ID;Shared Family ID	0
+HG02059	HG02060	Children;Maternal ID;Shared Family ID	0
+HG02059	HG02061	Children;Paternal ID;Shared Family ID	0
+HG02068	HG02069	Children;Maternal ID;Shared Family ID	0
+HG02068	HG02070	Children;Paternal ID;Shared Family ID	0
+HG02071	HG02072	Children;Maternal ID;Shared Family ID	0
+HG02071	HG02073	Children;Paternal ID;Shared Family ID	0
+HG02074	HG02075	Children;Maternal ID;Shared Family ID	0
+HG02074	HG02076	Children;Paternal ID;Shared Family ID	0
+HG02077	HG02078	Children;Maternal ID;Shared Family ID	0
+HG02077	HG02079	Children;Paternal ID;Shared Family ID	0
+HG02080	HG02081	Children;Maternal ID;Shared Family ID	0
+HG02080	HG02082	Children;Paternal ID;Shared Family ID	0
+HG02083	HG02084	Children;Maternal ID;Shared Family ID	0
+HG02083	HG02085	Children;Paternal ID;Shared Family ID	0
+HG02089	HG02090	Shared Family ID	1
+HG02089	HG02091	Children;Maternal ID;Shared Family ID	0
+HG02090	HG02091	Children;Paternal ID	0
+HG02095	HG02332	Shared Family ID	1
+HG02104	HG02105	Shared Family ID	1
+HG02104	HG02106	Children;Paternal ID;Shared Family ID	0
+HG02105	HG02106	Children;Maternal ID	0
+HG02107	HG02108	Shared Family ID	1
+HG02120	HG02121	Children;Maternal ID;Shared Family ID	0
+HG02120	HG02122	Children;Paternal ID;Shared Family ID	0
+HG02126	HG02127	Children;Maternal ID;Shared Family ID	0
+HG02126	HG02128	Children;Paternal ID;Shared Family ID	0
+HG02129	HG02130	Children;Maternal ID;Shared Family ID	0
+HG02129	HG02131	Children;Paternal ID;Shared Family ID	0
+HG02132	HG02133	Children;Maternal ID;Shared Family ID	0
+HG02132	HG02134	Children;Paternal ID;Shared Family ID	0
+HG02135	HG02136	Children;Maternal ID;Shared Family ID	0
+HG02135	HG02137	Children;Paternal ID;Shared Family ID	0
+HG02143	HG02144	Shared Family ID	1
+HG02143	HG02145	Children;Paternal ID;Shared Family ID	0
+HG02144	HG02145	Children;Maternal ID	0
+HG02146	HG02147	Shared Family ID	1
+HG02146	HG02148	Children;Paternal ID;Shared Family ID	0
+HG02147	HG02148	Children;Maternal ID	0
+HG02217	HG02218	Children;Maternal ID;Shared Family ID	0
+HG02217	HG02219	Children;Paternal ID;Shared Family ID	0
+HG02220	HG02221	Shared Family ID	1
+HG02220	HG02222	Children;Maternal ID;Shared Family ID	0
+HG02221	HG02222	Children;Paternal ID	0
+HG02223	HG02224	Shared Family ID	1
+HG02223	HG02225	Children;Maternal ID;Shared Family ID	0
+HG02224	HG02225	Children;Paternal ID	0
+HG02229	HG02230	Children;Maternal ID;Shared Family ID	0
+HG02229	HG02231	Children;Paternal ID;Shared Family ID	0
+HG02232	HG02233	Shared Family ID	1
+HG02232	HG02234	Children;Maternal ID;Shared Family ID	0
+HG02233	HG02234	Children;Paternal ID	0
+HG02235	HG02236	Shared Family ID	1
+HG02235	HG02237	Children;Maternal ID;Shared Family ID	0
+HG02236	HG02237	Children;Paternal ID	0
+HG02238	HG02239	Shared Family ID	1
+HG02238	HG02240	Children;Paternal ID;Shared Family ID	0
+HG02239	HG02240	Children;Maternal ID	0
+HG02250	HG02377	Second Order	0
+HG02252	HG02253	Shared Family ID	1
+HG02252	HG02254	Children;Maternal ID;Shared Family ID	0
+HG02253	HG02254	Children;Paternal ID	0
+HG02255	HG02256	Shared Family ID	1
+HG02255	HG02257	Children;Paternal ID;Shared Family ID	0
+HG02256	HG02257	Children;Maternal ID	0
+HG02258	HG02314	Children;Paternal ID;Shared Family ID	0
+HG02258	HG02315	Children;Maternal ID;Shared Family ID	0
+HG02259	HG02260	Shared Family ID	1
+HG02259	HG02261	Children;Paternal ID;Shared Family ID	0
+HG02260	HG02261	Children;Maternal ID	0
+HG02265	HG02266	Shared Family ID	1
+HG02265	HG02267	Children;Paternal ID;Shared Family ID	0
+HG02266	HG02267	Children;Maternal ID	0
+HG02271	HG02272	Shared Family ID	1
+HG02271	HG02273	Children;Paternal ID;Shared Family ID	0
+HG02272	HG02273	Children;Maternal ID	0
+HG02274	HG02275	Shared Family ID	1
+HG02274	HG02276	Children;Paternal ID;Shared Family ID	0
+HG02275	HG02276	Children;Maternal ID	0
+HG02277	HG02278	Shared Family ID	1
+HG02277	HG02279	Children;Paternal ID;Shared Family ID	0
+HG02278	HG02279	Children;Maternal ID	0
+HG02280	HG02307	Children;Paternal ID;Shared Family ID	0
+HG02280	HG02308	Children;Maternal ID;Shared Family ID	0
+HG02281	HG02282	Shared Family ID	1
+HG02281	HG02321	Children;Paternal ID;Shared Family ID	0
+HG02282	HG02321	Children;Maternal ID	0
+HG02283	HG02309	Shared Family ID	1
+HG02285	HG02286	Shared Family ID	1
+HG02285	HG02287	Children;Paternal ID;Shared Family ID	0
+HG02286	HG02287	Children;Maternal ID	0
+HG02291	HG02292	Shared Family ID	1
+HG02291	HG02293	Children;Paternal ID;Shared Family ID	0
+HG02292	HG02293	Children;Maternal ID	0
+HG02298	HG02299	Shared Family ID	1
+HG02298	HG02300	Children;Maternal ID;Shared Family ID	0
+HG02298	HG02302	Siblings	0
+HG02298	HG02303	Second Order	0
+HG02299	HG02300	Children;Paternal ID	0
+HG02300	HG02302	Second Order;Siblings	0
+HG02301	HG02302	Shared Family ID	0
+HG02301	HG02303	Children;Maternal ID;Shared Family ID	0
+HG02302	HG02303	Children;Paternal ID	0
+HG02316	HG02317	Children;Paternal ID;Shared Family ID	0
+HG02316	HG02318	Children;Maternal ID;Shared Family ID	0
+HG02344	HG02345	Shared Family ID	0
+HG02347	HG02348	Shared Family ID	0
+HG02353	HG02363	Second Order	0
+HG02371	HG02372	Children;Paternal ID;Shared Family ID	0
+HG02373	HG02381	Siblings	0
+HG02375	HG02388	Second Order	0
+HG02386	HG02387	Second Order	0
+HG02420	HG02427	Shared Family ID	1
+HG02420	HG02428	Children;Paternal ID;Shared Family ID	0
+HG02427	HG02428	Children;Maternal ID	0
+HG02449	HG02450	Shared Family ID	1
+HG02449	HG02451	Children;Paternal ID;Shared Family ID	0
+HG02450	HG02451	Children;Maternal ID	0
+HG02461	HG02462	Shared Family ID	1
+HG02461	HG02463	Children;Paternal ID;Shared Family ID	0
+HG02462	HG02463	Children;Maternal ID	0
+HG02464	HG02465	Shared Family ID	1
+HG02464	HG02466	Children;Paternal ID;Shared Family ID	0
+HG02465	HG02466	Children;Maternal ID	0
+HG02470	HG02471	Shared Family ID	1
+HG02478	HG02479	Shared Family ID	0
+HG02478	HG02480	Children;Paternal ID;Shared Family ID	0
+HG02479	HG02480	Children;Maternal ID	0
+HG02484	HG02485	Shared Family ID	1
+HG02484	HG02486	Children;Paternal ID;Shared Family ID	0
+HG02485	HG02486	Children;Maternal ID	0
+HG02490	HG02491	Shared Family ID	1
+HG02490	HG02492	Children;Paternal ID;Shared Family ID	0
+HG02491	HG02492	Children;Maternal ID	0
+HG02493	HG02494	Shared Family ID	1
+HG02493	HG02495	Children;Paternal ID;Shared Family ID	0
+HG02494	HG02495	Children;Maternal ID	0
+HG02496	HG02497	Shared Family ID	1
+HG02501	HG02502	Shared Family ID	1
+HG02512	HG02513	Shared Family ID	1
+HG02512	HG02514	Children;Paternal ID;Shared Family ID	0
+HG02513	HG02514	Children;Maternal ID	0
+HG02521	HG02522	Shared Family ID	1
+HG02521	HG02523	Children;Paternal ID;Shared Family ID	0
+HG02522	HG02523	Children;Maternal ID	0
+HG02524	HG02525	Shared Family ID	0
+HG02524	HG02526	Children;Paternal ID;Shared Family ID	0
+HG02525	HG02526	Children;Maternal ID	0
+HG02536	HG02537	Shared Family ID	1
+HG02545	HG02546	Shared Family ID	1
+HG02545	HG02547	Children;Paternal ID;Shared Family ID	0
+HG02546	HG02547	Children;Maternal ID	0
+HG02554	HG02555	Shared Family ID	1
+HG02557	HG02558	Shared Family ID	1
+HG02557	HG02559	Children;Paternal ID;Shared Family ID	0
+HG02558	HG02559	Children;Maternal ID	0
+HG02561	HG02562	Shared Family ID	1
+HG02561	HG02563	Children;Paternal ID;Shared Family ID	0
+HG02562	HG02563	Children;Maternal ID	0
+HG02567	HG02568	Shared Family ID	0
+HG02567	HG02569	Children;Paternal ID;Shared Family ID	0
+HG02568	HG02569	Children;Maternal ID	0
+HG02570	HG02571	Shared Family ID	1
+HG02570	HG02572	Children;Paternal ID;Shared Family ID	0
+HG02571	HG02572	Children;Maternal ID	0
+HG02573	HG02574	Shared Family ID	1
+HG02573	HG02575	Children;Paternal ID;Shared Family ID	0
+HG02574	HG02575	Children;Maternal ID	0
+HG02582	HG02583	Shared Family ID	1
+HG02582	HG02584	Children;Paternal ID;Shared Family ID	0
+HG02583	HG02584	Children;Maternal ID	0
+HG02585	HG02586	Shared Family ID	1
+HG02585	HG02587	Children;Paternal ID;Shared Family ID	0
+HG02586	HG02587	Children;Maternal ID	0
+HG02588	HG02589	Shared Family ID	1
+HG02588	HG02590	Children;Paternal ID;Shared Family ID	0
+HG02589	HG02590	Children;Maternal ID	0
+HG02594	HG02595	Shared Family ID	1
+HG02594	HG02596	Children;Paternal ID;Shared Family ID	0
+HG02595	HG02596	Children;Maternal ID	0
+HG02597	HG02599	Children;Paternal ID;Shared Family ID	0
+HG02600	HG02601	Shared Family ID	1
+HG02600	HG02602	Children;Paternal ID;Shared Family ID	0
+HG02601	HG02602	Children;Maternal ID	0
+HG02603	HG02604	Shared Family ID	1
+HG02603	HG02605	Children;Paternal ID;Shared Family ID	0
+HG02604	HG02605	Children;Maternal ID	0
+HG02610	HG02611	Shared Family ID	1
+HG02610	HG02612	Children;Paternal ID;Shared Family ID	0
+HG02610	HG02623	Third Order	1
+HG02610	HG02624	Third Order	1
+HG02611	HG02612	Children;Maternal ID	0
+HG02613	HG02614	Shared Family ID	1
+HG02613	HG02615	Children;Paternal ID;Shared Family ID	0
+HG02614	HG02615	Children;Maternal ID	0
+HG02620	HG02621	Shared Family ID	1
+HG02620	HG02622	Children;Paternal ID;Shared Family ID	0
+HG02621	HG02622	Children;Maternal ID	0
+HG02623	HG02624	Shared Family ID;Third Order	1
+HG02623	HG02625	Children;Paternal ID;Shared Family ID	0
+HG02623	HG02666	Third Order	1
+HG02624	HG02625	Children;Maternal ID	0
+HG02624	HG02666	Third Order	1
+HG02628	HG02629	Shared Family ID	1
+HG02628	HG02630	Children;Paternal ID;Shared Family ID	0
+HG02629	HG02630	Children;Maternal ID	0
+HG02634	HG02635	Shared Family ID	1
+HG02634	HG02636	Children;Paternal ID;Shared Family ID	0
+HG02635	HG02636	Children;Maternal ID	0
+HG02642	HG02643	Shared Family ID	1
+HG02642	HG02644	Children;Paternal ID;Shared Family ID	0
+HG02643	HG02644	Children;Maternal ID	0
+HG02645	HG02646	Shared Family ID	1
+HG02645	HG02647	Children;Paternal ID;Shared Family ID	0
+HG02646	HG02647	Children;Maternal ID	0
+HG02648	HG02649	Shared Family ID	1
+HG02648	HG02650	Children;Paternal ID;Shared Family ID	0
+HG02649	HG02650	Children;Maternal ID	0
+HG02651	HG02652	Shared Family ID	1
+HG02651	HG02653	Children;Paternal ID;Shared Family ID	0
+HG02652	HG02653	Children;Maternal ID	0
+HG02654	HG02655	Shared Family ID	1
+HG02654	HG02656	Children;Paternal ID;Shared Family ID	0
+HG02655	HG02656	Children;Maternal ID	0
+HG02657	HG02658	Shared Family ID	1
+HG02657	HG02659	Children;Paternal ID;Shared Family ID	0
+HG02658	HG02659	Children;Maternal ID	0
+HG02660	HG02661	Shared Family ID	1
+HG02660	HG02662	Children;Paternal ID;Shared Family ID	0
+HG02661	HG02662	Children;Maternal ID	0
+HG02666	HG02667	Shared Family ID	1
+HG02666	HG02668	Children;Paternal ID;Shared Family ID	0
+HG02667	HG02668	Children;Maternal ID	0
+HG02675	HG02676	Shared Family ID	1
+HG02675	HG02677	Children;Paternal ID;Shared Family ID	0
+HG02676	HG02677	Children;Maternal ID	0
+HG02678	HG02679	Shared Family ID	1
+HG02678	HG02680	Children;Paternal ID;Shared Family ID	0
+HG02679	HG02680	Children;Maternal ID	0
+HG02681	HG02682	Shared Family ID;Third Order	1
+HG02681	HG02683	Children;Paternal ID;Shared Family ID	0
+HG02682	HG02683	Children;Maternal ID	0
+HG02684	HG02685	Shared Family ID	1
+HG02684	HG02686	Children;Paternal ID;Shared Family ID	0
+HG02685	HG02686	Children;Maternal ID	0
+HG02687	HG02688	Shared Family ID	1
+HG02687	HG02689	Children;Paternal ID;Shared Family ID	0
+HG02687	HG03705	Third Order	1
+HG02688	HG02689	Children;Maternal ID	0
+HG02690	HG02691	Shared Family ID	1
+HG02690	HG02692	Children;Paternal ID;Shared Family ID	0
+HG02691	HG02692	Children;Maternal ID	0
+HG02696	HG02697	Shared Family ID	1
+HG02696	HG02698	Children;Paternal ID;Shared Family ID	0
+HG02697	HG02698	Children;Maternal ID	0
+HG02699	HG02700	Shared Family ID;Third Order	1
+HG02699	HG02701	Children;Paternal ID;Shared Family ID	0
+HG02700	HG02701	Children;Maternal ID	0
+HG02702	HG02703	Shared Family ID	1
+HG02702	HG02704	Children;Paternal ID;Shared Family ID	0
+HG02703	HG02704	Children;Maternal ID	0
+HG02715	HG02716	Shared Family ID	1
+HG02715	HG02717	Children;Paternal ID;Shared Family ID	0
+HG02716	HG02717	Children;Maternal ID	0
+HG02721	HG02722	Shared Family ID	1
+HG02721	HG02723	Children;Paternal ID;Shared Family ID	0
+HG02722	HG02723	Children;Maternal ID	0
+HG02724	HG02725	Shared Family ID	1
+HG02724	HG02726	Children;Paternal ID;Shared Family ID	0
+HG02725	HG02726	Children;Maternal ID	0
+HG02727	HG02728	Shared Family ID	1
+HG02727	HG02729	Children;Paternal ID;Shared Family ID	0
+HG02728	HG02729	Children;Maternal ID	0
+HG02733	HG02734	Shared Family ID	1
+HG02733	HG02735	Children;Paternal ID;Shared Family ID	0
+HG02734	HG02735	Children;Maternal ID	0
+HG02736	HG02737	Shared Family ID	1
+HG02736	HG02738	Children;Paternal ID;Shared Family ID	0
+HG02737	HG02738	Children;Maternal ID	0
+HG02756	HG02757	Shared Family ID	1
+HG02756	HG02758	Children;Paternal ID;Shared Family ID	0
+HG02757	HG02758	Children;Maternal ID	0
+HG02759	HG02760	Shared Family ID	1
+HG02759	HG02761	Children;Paternal ID;Shared Family ID	0
+HG02760	HG02761	Children;Maternal ID	0
+HG02762	HG02763	Shared Family ID	0
+HG02762	HG02764	Children;Paternal ID;Shared Family ID	0
+HG02763	HG02764	Children;Maternal ID	0
+HG02768	HG02769	Shared Family ID	1
+HG02768	HG02770	Children;Paternal ID;Shared Family ID	0
+HG02769	HG02770	Children;Maternal ID	0
+HG02771	HG02772	Shared Family ID	1
+HG02771	HG02773	Children;Paternal ID;Shared Family ID	0
+HG02772	HG02773	Children;Maternal ID	0
+HG02774	HG02775	Shared Family ID	1
+HG02774	HG02776	Children;Paternal ID;Shared Family ID	0
+HG02775	HG02776	Children;Maternal ID	0
+HG02778	HG02779	Children;Maternal ID;Shared Family ID	0
+HG02780	HG02781	Shared Family ID	0
+HG02783	HG02784	Shared Family ID	1
+HG02783	HG02785	Children;Paternal ID;Shared Family ID	0
+HG02784	HG02785	Children;Maternal ID	0
+HG02786	HG02787	Shared Family ID	1
+HG02786	HG02788	Children;Paternal ID;Shared Family ID	0
+HG02787	HG02788	Children;Maternal ID	0
+HG02789	HG02790	Shared Family ID	1
+HG02789	HG02791	Children;Paternal ID;Shared Family ID	0
+HG02790	HG02791	Children;Maternal ID	0
+HG02792	HG02793	Shared Family ID	1
+HG02792	HG02794	Children;Paternal ID;Shared Family ID	0
+HG02793	HG02794	Children;Maternal ID	0
+HG02798	HG02799	Shared Family ID	1
+HG02798	HG02800	Children;Paternal ID;Shared Family ID	0
+HG02799	HG02800	Children;Maternal ID	0
+HG02804	HG02805	Shared Family ID	1
+HG02804	HG02806	Children;Paternal ID;Shared Family ID	0
+HG02805	HG02806	Children;Maternal ID	0
+HG02807	HG02808	Shared Family ID	1
+HG02807	HG02809	Children;Paternal ID;Shared Family ID	0
+HG02808	HG02809	Children;Maternal ID	0
+HG02810	HG02811	Shared Family ID	1
+HG02810	HG02812	Children;Paternal ID;Shared Family ID	0
+HG02811	HG02812	Children;Maternal ID	0
+HG02813	HG02814	Shared Family ID	1
+HG02813	HG02815	Children;Paternal ID;Shared Family ID	0
+HG02814	HG02815	Children;Maternal ID	0
+HG02816	HG02817	Shared Family ID	1
+HG02816	HG02818	Children;Paternal ID;Shared Family ID	0
+HG02817	HG02818	Children;Maternal ID	0
+HG02819	HG02820	Shared Family ID	1
+HG02819	HG02821	Children;Paternal ID;Shared Family ID	0
+HG02820	HG02821	Children;Maternal ID	0
+HG02836	HG02837	Shared Family ID	1
+HG02836	HG02838	Children;Paternal ID;Shared Family ID	0
+HG02837	HG02838	Children;Maternal ID	0
+HG02839	HG02840	Shared Family ID	1
+HG02839	HG02841	Children;Paternal ID;Shared Family ID	0
+HG02840	HG02841	Children;Maternal ID	0
+HG02851	HG02852	Shared Family ID	1
+HG02851	HG02853	Children;Paternal ID;Shared Family ID	0
+HG02852	HG02853	Children;Maternal ID	0
+HG02854	HG02855	Shared Family ID	1
+HG02854	HG02856	Children;Paternal ID;Shared Family ID	0
+HG02855	HG02856	Children;Maternal ID	0
+HG02860	HG02861	Shared Family ID	1
+HG02860	HG02862	Children;Paternal ID;Shared Family ID	0
+HG02861	HG02862	Children;Maternal ID	0
+HG02869	HG02870	Shared Family ID	0
+HG02869	HG02871	Children;Paternal ID;Shared Family ID	0
+HG02870	HG02871	Children;Maternal ID	0
+HG02878	HG02879	Shared Family ID	1
+HG02878	HG02880	Children;Paternal ID;Shared Family ID	0
+HG02879	HG02880	Children;Maternal ID	0
+HG02881	HG02882	Shared Family ID	1
+HG02881	HG02883	Children;Paternal ID;Shared Family ID	0
+HG02882	HG02883	Children;Maternal ID	0
+HG02884	HG02885	Shared Family ID	1
+HG02884	HG02886	Children;Paternal ID;Shared Family ID	0
+HG02885	HG02886	Children;Maternal ID	0
+HG02887	HG02888	Shared Family ID	1
+HG02887	HG02889	Children;Paternal ID;Shared Family ID	0
+HG02888	HG02889	Children;Maternal ID	0
+HG02890	HG02891	Shared Family ID	1
+HG02890	HG02892	Children;Paternal ID;Shared Family ID	0
+HG02891	HG02892	Children;Maternal ID	0
+HG02895	HG02896	Shared Family ID	1
+HG02895	HG02897	Children;Paternal ID;Shared Family ID	0
+HG02896	HG02897	Children;Maternal ID	0
+HG02922	HG02923	Shared Family ID	1
+HG02922	HG02924	Children;Maternal ID;Shared Family ID	0
+HG02923	HG02924	Children;Paternal ID	0
+HG02938	HG02939	Children;Paternal ID;Shared Family ID	0
+HG02941	HG02942	Children;Paternal ID;Shared Family ID	0
+HG02943	HG02944	Shared Family ID	1
+HG02943	HG02945	Children;Maternal ID;Shared Family ID	0
+HG02944	HG02945	Children;Paternal ID	0
+HG02946	HG02947	Shared Family ID	1
+HG02946	HG02948	Children;Maternal ID;Shared Family ID	0
+HG02947	HG02948	Children;Paternal ID	0
+HG02952	HG02953	Shared Family ID	1
+HG02952	HG02954	Children;Maternal ID;Shared Family ID	0
+HG02953	HG02954	Children;Paternal ID	0
+HG02964	HG02965	Shared Family ID	0
+HG02964	HG02966	Children;Maternal ID;Shared Family ID	0
+HG02965	HG02966	Children;Paternal ID	0
+HG02968	HG02969	Children;Paternal ID;Shared Family ID	0
+HG02970	HG02971	Shared Family ID	1
+HG02970	HG02972	Children;Maternal ID;Shared Family ID	0
+HG02971	HG02972	Children;Paternal ID	0
+HG02973	HG02974	Shared Family ID	1
+HG02973	HG02975	Children;Paternal ID;Shared Family ID	0
+HG02974	HG02975	Children;Maternal ID	0
+HG02976	HG02977	Shared Family ID	1
+HG02976	HG02978	Children;Maternal ID;Shared Family ID	0
+HG02977	HG02978	Children;Paternal ID	0
+HG02979	HG02980	Children;Maternal ID;Shared Family ID	0
+HG02979	HG02981	Shared Family ID	1
+HG02980	HG02981	Children;Paternal ID	0
+HG02982	HG02983	Shared Family ID	1
+HG02982	HG02984	Children;Paternal ID;Shared Family ID	0
+HG02983	HG02984	Children;Maternal ID	0
+HG03006	HG03007	Shared Family ID	1
+HG03006	HG03008	Children;Paternal ID;Shared Family ID	0
+HG03007	HG03008	Children;Maternal ID	0
+HG03015	HG03016	Shared Family ID	1
+HG03015	HG03017	Children;Paternal ID;Shared Family ID	0
+HG03016	HG03017	Children;Maternal ID	0
+HG03018	HG03019	Shared Family ID	1
+HG03021	HG03023	Children;Paternal ID;Shared Family ID	0
+HG03024	HG03025	Shared Family ID	1
+HG03024	HG03026	Children;Paternal ID;Shared Family ID	0
+HG03025	HG03026	Children;Maternal ID	0
+HG03027	HG03028	Shared Family ID	1
+HG03027	HG03029	Children;Paternal ID;Shared Family ID	0
+HG03028	HG03029	Children;Maternal ID	0
+HG03033	HG03034	Shared Family ID	0
+HG03033	HG03035	Children;Paternal ID;Shared Family ID	0
+HG03034	HG03035	Children;Maternal ID	0
+HG03039	HG03040	Shared Family ID	1
+HG03039	HG03041	Children;Paternal ID;Shared Family ID	0
+HG03040	HG03041	Children;Maternal ID	0
+HG03045	HG03046	Shared Family ID	1
+HG03045	HG03047	Children;Paternal ID;Shared Family ID	0
+HG03046	HG03047	Children;Maternal ID	0
+HG03048	HG03049	Shared Family ID	1
+HG03048	HG03050	Children;Paternal ID;Shared Family ID	0
+HG03049	HG03050	Children;Maternal ID	0
+HG03052	HG03053	Children;Maternal ID;Shared Family ID	0
+HG03054	HG03055	Shared Family ID	1
+HG03054	HG03056	Children;Paternal ID;Shared Family ID	0
+HG03055	HG03056	Children;Maternal ID	0
+HG03058	HG03059	Children;Maternal ID;Shared Family ID	0
+HG03061	HG03062	Children;Maternal ID;Shared Family ID	0
+HG03063	HG03064	Shared Family ID	1
+HG03063	HG03065	Children;Paternal ID;Shared Family ID	0
+HG03064	HG03065	Children;Maternal ID	0
+HG03072	HG03073	Shared Family ID	1
+HG03073	HG03097	Third Order	1
+HG03079	HG03080	Children;Maternal ID;Shared Family ID	0
+HG03081	HG03082	Shared Family ID	1
+HG03096	HG03097	Shared Family ID	1
+HG03096	HG03098	Children;Paternal ID;Shared Family ID	0
+HG03097	HG03098	Children;Maternal ID	0
+HG03099	HG03100	Shared Family ID	1
+HG03099	HG03101	Children;Maternal ID;Shared Family ID	0
+HG03100	HG03101	Children;Paternal ID	0
+HG03103	HG03104	Children;Paternal ID;Shared Family ID	0
+HG03105	HG03107	Children;Maternal ID;Shared Family ID	0
+HG03108	HG03109	Shared Family ID	1
+HG03108	HG03110	Children;Maternal ID;Shared Family ID	0
+HG03109	HG03110	Children;Paternal ID	0
+HG03111	HG03112	Shared Family ID	1
+HG03111	HG03113	Children;Maternal ID;Shared Family ID	0
+HG03112	HG03113	Children;Paternal ID	0
+HG03114	HG03115	Shared Family ID	1
+HG03114	HG03116	Children;Maternal ID;Shared Family ID	0
+HG03115	HG03116	Children;Paternal ID	0
+HG03117	HG03118	Shared Family ID	1
+HG03117	HG03119	Children;Maternal ID;Shared Family ID	0
+HG03118	HG03119	Children;Paternal ID	0
+HG03120	HG03121	Shared Family ID	1
+HG03120	HG03122	Children;Paternal ID;Shared Family ID	0
+HG03121	HG03122	Children;Maternal ID	0
+HG03123	HG03124	Shared Family ID	1
+HG03123	HG03125	Children;Maternal ID;Shared Family ID	0
+HG03124	HG03125	Children;Paternal ID	0
+HG03126	HG03127	Shared Family ID	1
+HG03126	HG03128	Children;Maternal ID;Shared Family ID	0
+HG03127	HG03128	Children;Paternal ID	0
+HG03129	HG03130	Shared Family ID	1
+HG03129	HG03131	Children;Maternal ID;Shared Family ID	0
+HG03130	HG03131	Children;Paternal ID	0
+HG03132	HG03133	Shared Family ID	1
+HG03132	HG03134	Children;Maternal ID;Shared Family ID	0
+HG03133	HG03134	Children;Paternal ID	0
+HG03135	HG03136	Shared Family ID	1
+HG03135	HG03137	Children;Maternal ID;Shared Family ID	0
+HG03136	HG03137	Children;Paternal ID	0
+HG03139	HG03140	Children;Paternal ID;Shared Family ID	0
+HG03157	HG03158	Children;Paternal ID;Shared Family ID	0
+HG03159	HG03160	Shared Family ID	1
+HG03159	HG03161	Children;Maternal ID;Shared Family ID	0
+HG03160	HG03161	Children;Paternal ID	0
+HG03162	HG03163	Shared Family ID	1
+HG03162	HG03164	Children;Maternal ID;Shared Family ID	0
+HG03163	HG03164	Children;Paternal ID	0
+HG03166	HG03167	Children;Paternal ID;Shared Family ID	0
+HG03168	HG03169	Shared Family ID	1
+HG03168	HG03170	Children;Maternal ID;Shared Family ID	0
+HG03169	HG03170	Children;Paternal ID	0
+HG03172	HG03173	Children;Paternal ID;Shared Family ID	0
+HG03175	HG03176	Children;Paternal ID;Shared Family ID	0
+HG03189	HG03190	Shared Family ID	1
+HG03189	HG03191	Children;Maternal ID;Shared Family ID	0
+HG03190	HG03191	Children;Paternal ID	0
+HG03193	HG03194	Children;Paternal ID;Shared Family ID	0
+HG03195	HG03196	Shared Family ID	1
+HG03195	HG03197	Children;Maternal ID;Shared Family ID	0
+HG03196	HG03197	Children;Paternal ID	0
+HG03198	HG03199	Shared Family ID	1
+HG03198	HG03200	Children;Maternal ID;Shared Family ID	0
+HG03199	HG03200	Children;Paternal ID	0
+HG03202	HG03203	Children;Paternal ID;Shared Family ID	0
+HG03228	HG03229	Shared Family ID;Third Order	1
+HG03228	HG03230	Children;Paternal ID;Shared Family ID	0
+HG03229	HG03230	Children;Maternal ID	0
+HG03234	HG03235	Shared Family ID	1
+HG03234	HG03236	Children;Paternal ID;Shared Family ID	0
+HG03235	HG03236	Children;Maternal ID	0
+HG03237	HG03238	Shared Family ID	1
+HG03237	HG03239	Children;Paternal ID;Shared Family ID	0
+HG03238	HG03239	Children;Maternal ID	0
+HG03240	HG03241	Shared Family ID	1
+HG03240	HG03242	Children;Paternal ID;Shared Family ID	0
+HG03241	HG03242	Children;Maternal ID	0
+HG03246	HG03247	Shared Family ID	1
+HG03246	HG03248	Children;Paternal ID;Shared Family ID	0
+HG03247	HG03248	Children;Maternal ID	0
+HG03249	HG03250	Shared Family ID	0
+HG03249	HG03251	Children;Paternal ID;Shared Family ID	0
+HG03250	HG03251	Children;Maternal ID	0
+HG03258	HG03259	Shared Family ID	1
+HG03258	HG03260	Children;Paternal ID;Shared Family ID	0
+HG03259	HG03260	Children;Maternal ID	0
+HG03265	HG03266	Children;Paternal ID;Shared Family ID	0
+HG03267	HG03268	Shared Family ID	1
+HG03267	HG03269	Children;Maternal ID;Shared Family ID	0
+HG03268	HG03269	Children;Paternal ID	0
+HG03268	HG03271	Third Order	1
+HG03270	HG03271	Shared Family ID	1
+HG03270	HG03272	Children;Maternal ID;Shared Family ID	0
+HG03271	HG03272	Children;Paternal ID	0
+HG03279	HG03280	Shared Family ID	1
+HG03291	HG03293	Children;Maternal ID;Shared Family ID	0
+HG03294	HG03295	Shared Family ID	1
+HG03294	HG03296	Children;Maternal ID;Shared Family ID	0
+HG03295	HG03296	Children;Paternal ID	0
+HG03297	HG03298	Shared Family ID	1
+HG03297	HG03299	Children;Maternal ID;Shared Family ID	0
+HG03298	HG03299	Children;Paternal ID	0
+HG03300	HG03301	Shared Family ID	1
+HG03300	HG03302	Children;Maternal ID;Shared Family ID	0
+HG03301	HG03302	Children;Paternal ID	0
+HG03301	HG03372	Third Order	1
+HG03303	HG03304	Shared Family ID	1
+HG03303	HG03305	Children;Maternal ID;Shared Family ID	0
+HG03304	HG03305	Children;Paternal ID	0
+HG03306	HG03307	Shared Family ID	0
+HG03306	HG03308	Children;Maternal ID;Shared Family ID	0
+HG03307	HG03308	Children;Paternal ID	0
+HG03309	HG03310	Children;Maternal ID;Shared Family ID	0
+HG03309	HG03311	Shared Family ID	0
+HG03310	HG03311	Children;Paternal ID	0
+HG03312	HG03313	Shared Family ID	0
+HG03312	HG03314	Children;Maternal ID;Shared Family ID	0
+HG03313	HG03314	Children;Paternal ID	0
+HG03339	HG03341	Children;Maternal ID;Shared Family ID	0
+HG03342	HG03343	Shared Family ID	1
+HG03342	HG03344	Children;Maternal ID;Shared Family ID	0
+HG03343	HG03344	Children;Paternal ID	0
+HG03343	HG03352	Third Order	1
+HG03350	HG03351	Children;Maternal ID;Shared Family ID	0
+HG03350	HG03352	Children;Paternal ID;Shared Family ID	0
+HG03352	HG03366	Third Order	1
+HG03361	HG03362	Children;Paternal ID;Shared Family ID	0
+HG03363	HG03365	Children;Maternal ID;Shared Family ID	0
+HG03366	HG03367	Shared Family ID	1
+HG03366	HG03368	Children;Maternal ID;Shared Family ID	0
+HG03367	HG03368	Children;Paternal ID	0
+HG03369	HG03370	Shared Family ID	1
+HG03369	HG03371	Children;Maternal ID;Shared Family ID	0
+HG03370	HG03371	Children;Paternal ID	0
+HG03372	HG03373	Shared Family ID	0
+HG03372	HG03374	Children;Maternal ID;Shared Family ID	0
+HG03373	HG03374	Children;Paternal ID	0
+HG03376	HG03402	Second Order	0
+HG03380	HG03383	Third Order	0
+HG03381	HG03394	Children;Paternal ID;Shared Family ID	0
+HG03382	HG03384	Children;Paternal ID;Shared Family ID	0
+HG03382	HG03399	Children;Paternal ID;Shared Family ID	0
+HG03388	HG03390	Children;Paternal ID;Shared Family ID	0
+HG03401	HG03402	Children;Maternal ID;Shared Family ID	0
+HG03410	HG03411	Children;Maternal ID;Shared Family ID	0
+HG03428	HG03457	Third Order	1
+HG03438	HG03469	Children;Paternal ID	0
+HG03438	HG03470	Children;Maternal ID;Shared Family ID	0
+HG03438	HG03471	Second Order	0
+HG03449	HG03450	Children;Maternal ID;Shared Family ID	0
+HG03451	HG03452	Shared Family ID	1
+HG03451	HG03453	Children;Paternal ID;Shared Family ID	0
+HG03451	HG03466	Children;Paternal ID	0
+HG03451	HG03468	Siblings	0
+HG03452	HG03453	Children;Maternal ID	0
+HG03454	HG03455	Shared Family ID	0
+HG03454	HG03456	Children;Paternal ID;Shared Family ID	0
+HG03454	HG03457	Third Order	0
+HG03455	HG03456	Children;Maternal ID	0
+HG03455	HG03457	Third Order	1
+HG03457	HG03459	Third Order	0
+HG03458	HG03459	Children;Maternal ID;Shared Family ID	0
+HG03464	HG03465	Children;Maternal ID;Shared Family ID	0
+HG03464	HG03484	Third Order	1
+HG03466	HG03468	Children;Paternal ID;Shared Family ID	0
+HG03469	HG03471	Children;Paternal ID;Shared Family ID	0
+HG03469	HG03480	Third Order	0
+HG03469	HG03484	Third Order	1
+HG03470	HG03480	Third Order	0
+HG03470	HG03484	Third Order	1
+HG03473	HG03474	Children;Maternal ID;Shared Family ID	0
+HG03476	HG03477	Children;Maternal ID;Shared Family ID	0
+HG03478	HG03479	Shared Family ID	1
+HG03478	HG03480	Children;Paternal ID;Shared Family ID	0
+HG03478	HG03484	Third Order	1
+HG03479	HG03480	Children;Maternal ID	0
+HG03480	HG03484	Third Order	0
+HG03484	HG03485	Shared Family ID	1
+HG03484	HG03486	Children;Paternal ID;Shared Family ID	0
+HG03485	HG03486	Children;Maternal ID	0
+HG03487	HG03488	Shared Family ID	0
+HG03487	HG03489	Children;Paternal ID;Shared Family ID	0
+HG03488	HG03489	Children;Maternal ID	0
+HG03490	HG03491	Shared Family ID	1
+HG03490	HG03492	Children;Paternal ID;Shared Family ID	0
+HG03491	HG03492	Children;Maternal ID	0
+HG03508	HG03510	Children;Maternal ID;Shared Family ID	0
+HG03511	HG03513	Children;Maternal ID;Shared Family ID	0
+HG03514	HG03515	Shared Family ID	1
+HG03514	HG03516	Children;Maternal ID;Shared Family ID	0
+HG03515	HG03516	Children;Paternal ID	0
+HG03517	HG03518	Shared Family ID	1
+HG03517	HG03519	Children;Maternal ID;Shared Family ID	0
+HG03518	HG03519	Children;Paternal ID	0
+HG03520	HG03521	Shared Family ID	1
+HG03520	HG03522	Children;Maternal ID;Shared Family ID	0
+HG03521	HG03522	Children;Paternal ID	0
+HG03538	HG03539	Shared Family ID	1
+HG03538	HG03540	Children;Paternal ID;Shared Family ID	0
+HG03539	HG03540	Children;Maternal ID	0
+HG03547	HG03566	Third Order	0
+HG03556	HG03574	Third Order	0
+HG03563	HG03564	Children;Maternal ID;Shared Family ID	0
+HG03571	HG03572	Shared Family ID	1
+HG03574	HG03575	Shared Family ID	0
+HG03574	HG03576	Children;Paternal ID;Shared Family ID	0
+HG03575	HG03576	Children;Maternal ID	0
+HG03577	HG03578	Shared Family ID	1
+HG03577	HG03579	Children;Paternal ID;Shared Family ID	0
+HG03578	HG03579	Children;Maternal ID	0
+HG03582	HG03583	Shared Family ID	0
+HG03582	HG03584	Children;Paternal ID;Shared Family ID	0
+HG03583	HG03584	Children;Maternal ID	0
+HG03585	HG03587	Children;Paternal ID;Shared Family ID	0
+HG03589	HG03590	Children;Maternal ID;Shared Family ID	0
+HG03594	HG03595	Shared Family ID	1
+HG03594	HG03596	Children;Paternal ID;Shared Family ID	0
+HG03595	HG03596	Children;Maternal ID	0
+HG03598	HG03599	Children;Maternal ID;Shared Family ID	0
+HG03600	HG03602	Children;Paternal ID;Shared Family ID	0
+HG03603	HG03604	Shared Family ID	1
+HG03605	HG03606	Children;Paternal ID;Shared Family ID	0
+HG03605	HG03607	Children;Maternal ID;Shared Family ID	0
+HG03615	HG03616	Shared Family ID	1
+HG03615	HG03617	Children;Paternal ID;Shared Family ID	0
+HG03616	HG03617	Children;Maternal ID	0
+HG03618	HG03619	Shared Family ID	0
+HG03618	HG03620	Children;Paternal ID;Shared Family ID	0
+HG03619	HG03620	Children;Maternal ID	0
+HG03624	HG03625	Shared Family ID	1
+HG03624	HG03626	Children;Paternal ID;Shared Family ID	0
+HG03625	HG03626	Children;Maternal ID	0
+HG03633	HG03634	Shared Family ID	0
+HG03633	HG03635	Children;Paternal ID;Shared Family ID	0
+HG03634	HG03635	Children;Maternal ID	0
+HG03636	HG03638	Children;Paternal ID;Shared Family ID	0
+HG03639	HG03640	Shared Family ID	0
+HG03639	HG03641	Children;Paternal ID;Shared Family ID	0
+HG03640	HG03641	Children;Maternal ID	0
+HG03642	HG03679	Shared Family ID	1
+HG03642	HG04204	Children;Maternal ID;Shared Family ID	0
+HG03642	HG04215	Children;Maternal ID;Shared Family ID	0
+HG03643	HG03644	Shared Family ID	1
+HG03649	HG03650	Shared Family ID	0
+HG03649	HG03651	Children;Paternal ID;Shared Family ID	0
+HG03650	HG03651	Children;Maternal ID	0
+HG03652	HG03653	Shared Family ID	1
+HG03652	HG03654	Children;Paternal ID;Shared Family ID	0
+HG03653	HG03654	Children;Maternal ID	0
+HG03656	HG03657	Children;Maternal ID;Shared Family ID	0
+HG03667	HG03668	Shared Family ID	1
+HG03667	HG03669	Children;Paternal ID;Shared Family ID	0
+HG03668	HG03669	Children;Maternal ID	0
+HG03673	HG03948	Children;Maternal ID;Shared Family ID	0
+HG03673	HG04040	Children;Maternal ID;Shared Family ID	0
+HG03679	HG04204	Children;Paternal ID	0
+HG03679	HG04215	Children;Paternal ID	0
+HG03682	HG03683	Children;Paternal ID;Shared Family ID	0
+HG03682	HG03684	Shared Family ID	0
+HG03683	HG03684	Children;Maternal ID	0
+HG03685	HG03951	Shared Family ID	1
+HG03688	HG03885	Children;Paternal ID;Shared Family ID	0
+HG03688	HG03886	Children;Maternal ID;Shared Family ID	0
+HG03693	HG03995	Shared Family ID	1
+HG03696	HG03835	Children;Paternal ID;Shared Family ID	0
+HG03696	HG03840	Children;Paternal ID;Shared Family ID	0
+HG03699	HG03700	Shared Family ID	0
+HG03699	HG03701	Children;Paternal ID;Shared Family ID	0
+HG03700	HG03701	Children;Maternal ID	0
+HG03702	HG03703	Shared Family ID	1
+HG03702	HG03704	Children;Paternal ID;Shared Family ID	0
+HG03703	HG03704	Children;Maternal ID	0
+HG03705	HG03706	Shared Family ID	1
+HG03705	HG03707	Children;Paternal ID;Shared Family ID	0
+HG03706	HG03707	Children;Maternal ID	0
+HG03708	HG03709	Shared Family ID	1
+HG03708	HG03710	Children;Paternal ID;Shared Family ID	0
+HG03709	HG03710	Children;Maternal ID	0
+HG03713	HG03715	Children;Paternal ID;Shared Family ID	0
+HG03714	HG03716	Shared Family ID	1
+HG03717	HG03718	Shared Family ID	1
+HG03719	HG03722	Children;Maternal ID;Shared Family ID	0
+HG03719	HG03725	Children;Paternal ID;Shared Family ID	0
+HG03721	HG03727	Shared Family ID	0
+HG03721	HG03732	Children;Maternal ID;Shared Family ID	0
+HG03727	HG03732	Children;Paternal ID	0
+HG03729	HG03731	Shared Family ID	1
+HG03740	HG03741	Shared Family ID	1
+HG03743	HG03757	Shared Family ID	1
+HG03746	HG03888	Shared Family ID	1
+HG03750	HG03754	Shared Family ID	1
+HG03755	HG03756	Shared Family ID	1
+HG03761	HG03762	Shared Family ID	0
+HG03761	HG03763	Children;Paternal ID;Shared Family ID	0
+HG03762	HG03763	Children;Maternal ID	0
+HG03765	HG03766	Children;Maternal ID;Shared Family ID	0
+HG03767	HG03769	Children;Paternal ID;Shared Family ID	0
+HG03770	HG03771	Shared Family ID	1
+HG03772	HG03773	Shared Family ID	1
+HG03774	HG03775	Shared Family ID	1
+HG03782	HG03783	Children;Maternal ID;Shared Family ID	0
+HG03784	HG03786	Shared Family ID	1
+HG03788	HG03789	Shared Family ID	1
+HG03793	HG03794	Shared Family ID	0
+HG03793	HG03795	Children;Maternal ID;Shared Family ID	0
+HG03794	HG03795	Children;Paternal ID	0
+HG03796	HG03797	Shared Family ID	0
+HG03796	HG03798	Children;Maternal ID;Shared Family ID	0
+HG03797	HG03798	Children;Paternal ID	0
+HG03799	HG03800	Shared Family ID	0
+HG03799	HG03801	Children;Maternal ID;Shared Family ID	0
+HG03800	HG03801	Children;Paternal ID	0
+HG03802	HG03803	Shared Family ID	1
+HG03802	HG03804	Children;Maternal ID;Shared Family ID	0
+HG03803	HG03804	Children;Paternal ID	0
+HG03805	HG03806	Shared Family ID	0
+HG03805	HG03807	Children;Maternal ID;Shared Family ID	0
+HG03806	HG03807	Children;Paternal ID	0
+HG03808	HG03809	Shared Family ID	1
+HG03811	HG03813	Children;Maternal ID;Shared Family ID	0
+HG03814	HG03815	Shared Family ID	1
+HG03814	HG03816	Children;Maternal ID;Shared Family ID	0
+HG03815	HG03816	Children;Paternal ID	0
+HG03821	HG03822	Children;Paternal ID;Shared Family ID	0
+HG03823	HG03824	Shared Family ID	1
+HG03823	HG03825	Children;Maternal ID;Shared Family ID	0
+HG03824	HG03825	Children;Paternal ID	0
+HG03829	HG03830	Shared Family ID	1
+HG03829	HG03831	Children;Maternal ID;Shared Family ID	0
+HG03830	HG03831	Children;Paternal ID	0
+HG03832	HG03833	Shared Family ID	1
+HG03832	HG03834	Children;Maternal ID;Shared Family ID	0
+HG03833	HG03834	Children;Paternal ID	0
+HG03838	HG04006	Shared Family ID	1
+HG03842	HG03844	Shared Family ID	0
+HG03849	HG03850	Shared Family ID	1
+HG03854	HG04035	Shared Family ID	1
+HG03857	HG03982	Shared Family ID	0
+HG03858	HG03950	Shared Family ID	1
+HG03862	HG03869	Shared Family ID	1
+HG03866	HG03873	Shared Family ID	1
+HG03874	HG03876	Children;Maternal ID;Shared Family ID	0
+HG03874	HG03879	Children;Maternal ID;Shared Family ID	0
+HG03887	HG03986	Shared Family ID	1
+HG03894	HG03896	Shared Family ID	1
+HG03894	HG04115	Children;Maternal ID;Shared Family ID	0
+HG03896	HG04115	Children;Paternal ID	0
+HG03897	HG03900	Shared Family ID	1
+HG03898	HG03899	Shared Family ID	1
+HG03901	HG03903	Children;Maternal ID;Shared Family ID	0
+HG03904	HG03905	Shared Family ID	0
+HG03904	HG03906	Children;Maternal ID;Shared Family ID	0
+HG03905	HG03906	Children;Paternal ID	0
+HG03907	HG03908	Shared Family ID	1
+HG03907	HG03909	Children;Maternal ID;Shared Family ID	0
+HG03908	HG03909	Children;Paternal ID	0
+HG03910	HG03911	Shared Family ID	1
+HG03913	HG03914	Shared Family ID	1
+HG03913	HG03915	Children;Maternal ID;Shared Family ID	0
+HG03914	HG03915	Children;Paternal ID	0
+HG03919	HG03920	Shared Family ID	1
+HG03922	HG03924	Children;Maternal ID;Shared Family ID	0
+HG03925	HG03926	Shared Family ID	1
+HG03925	HG03927	Children;Maternal ID;Shared Family ID	0
+HG03926	HG03927	Children;Paternal ID	0
+HG03928	HG03929	Shared Family ID	0
+HG03928	HG03930	Children;Maternal ID;Shared Family ID	0
+HG03929	HG03930	Children;Paternal ID	0
+HG03937	HG03939	Children;Maternal ID;Shared Family ID	0
+HG03940	HG03941	Shared Family ID	1
+HG03940	HG03942	Children;Maternal ID;Shared Family ID	0
+HG03941	HG03942	Children;Paternal ID	0
+HG03943	HG03944	Shared Family ID	1
+HG03943	HG03992	Children;Paternal ID;Shared Family ID	0
+HG03943	HG04036	Children;Paternal ID;Shared Family ID	0
+HG03943	HG04067	Shared Family ID	0
+HG03944	HG03992	Children;Maternal ID	0
+HG03944	HG04036	Children;Maternal ID	0
+HG03944	HG04067	Children;Maternal ID	0
+HG03965	HG04070	Shared Family ID	1
+HG03968	HG03969	Shared Family ID	1
+HG03972	HG03974	Shared Family ID	0
+HG03973	HG03976	Shared Family ID	1
+HG03977	HG03978	Shared Family ID	1
+HG03988	HG03989	Shared Family ID	0
+HG04001	HG04002	Shared Family ID	1
+HG04014	HG04020	Shared Family ID	1
+HG04017	HG04026	Shared Family ID	1
+HG04019	HG04024	Shared Family ID	0
+HG04023	HG04025	Shared Family ID	1
+HG04029	HG04197	Children;Maternal ID;Shared Family ID	0
+HG04054	HG04056	Shared Family ID	1
+HG04058	HG04059	Shared Family ID	0
+HG04060	HG04063	Shared Family ID	1
+HG04061	HG04062	Shared Family ID	1
+HG04075	HG04122	Children;Maternal ID;Shared Family ID	0
+HG04075	HG04127	Shared Family ID	0
+HG04090	HG04093	Shared Family ID	1
+HG04099	HG04100	Shared Family ID	1
+HG04099	HG04199	Children;Maternal ID;Shared Family ID	0
+HG04100	HG04199	Children;Paternal ID	0
+HG04106	HG04107	Shared Family ID	1
+HG04122	HG04127	Children;Paternal ID	0
+HG04131	HG04132	Shared Family ID	0
+HG04131	HG04133	Children;Paternal ID;Shared Family ID	0
+HG04132	HG04133	Children;Maternal ID	0
+HG04134	HG04135	Shared Family ID	0
+HG04134	HG04136	Children;Paternal ID;Shared Family ID	0
+HG04135	HG04136	Children;Maternal ID	0
+HG04140	HG04141	Shared Family ID	1
+HG04140	HG04142	Children;Paternal ID;Shared Family ID	0
+HG04141	HG04142	Children;Maternal ID	0
+HG04146	HG04147	Shared Family ID	0
+HG04146	HG04148	Children;Paternal ID;Shared Family ID	0
+HG04147	HG04148	Children;Maternal ID	0
+HG04149	HG04150	Shared Family ID	0
+HG04149	HG04151	Children;Paternal ID;Shared Family ID	0
+HG04150	HG04151	Children;Maternal ID	0
+HG04152	HG04153	Shared Family ID	1
+HG04155	HG04156	Shared Family ID	1
+HG04155	HG04157	Children;Paternal ID;Shared Family ID	0
+HG04156	HG04157	Children;Maternal ID	0
+HG04158	HG04159	Shared Family ID	1
+HG04158	HG04160	Children;Paternal ID;Shared Family ID	0
+HG04159	HG04160	Children;Maternal ID	0
+HG04161	HG04162	Shared Family ID	1
+HG04173	HG04174	Shared Family ID	0
+HG04173	HG04175	Children;Paternal ID;Shared Family ID	0
+HG04174	HG04175	Children;Maternal ID	0
+HG04176	HG04177	Shared Family ID	1
+HG04180	HG04181	Children;Maternal ID;Shared Family ID	0
+HG04182	HG04183	Shared Family ID	1
+HG04182	HG04184	Children;Paternal ID;Shared Family ID	0
+HG04183	HG04184	Children;Maternal ID	0
+HG04185	HG04186	Shared Family ID	1
+HG04185	HG04187	Children;Paternal ID;Shared Family ID	0
+HG04186	HG04187	Children;Maternal ID	0
+HG04188	HG04189	Shared Family ID	1
+HG04191	HG04192	Shared Family ID	0
+HG04191	HG04193	Children;Paternal ID;Shared Family ID	0
+HG04192	HG04193	Children;Maternal ID	0
+HG04194	HG04195	Shared Family ID	1
+HG04198	HG04200	Shared Family ID	1
+HG04198	HG04217	Children;Paternal ID;Shared Family ID	0
+HG04200	HG04217	Children;Maternal ID	0
+HG04208	HG04210	Children;Paternal ID;Shared Family ID	0
+HG04211	HG04212	Shared Family ID	1
+HG04227	HG04228	Children;Maternal ID;Shared Family ID	0
+HG04227	HG04229	Shared Family ID	1
+HG04228	HG04229	Children;Paternal ID	0
+NA06984	NA06989	Shared Family ID	1
+NA06984	NA12329	Children;Paternal ID;Shared Family ID	0
+NA06985	NA06991	Children;Maternal ID;Shared Family ID	0
+NA06985	NA06993	Shared Family ID	0
+NA06985	NA07034	Shared Family ID	0
+NA06985	NA07048	Shared Family ID	1
+NA06985	NA07055	Shared Family ID	0
+NA06986	NA06995	Shared Family ID	0
+NA06986	NA06997	Children;Paternal ID;Shared Family ID	0
+NA06986	NA07037	Shared Family ID	1
+NA06986	NA07045	Shared Family ID	0
+NA06986	NA07435	Shared Family ID	0
+NA06989	NA12329	Children;Maternal ID	0
+NA06991	NA06993	Children;Paternal ID	0
+NA06993	NA07022	Third Order	0
+NA06993	NA07056	Third Order	0
+NA06994	NA07000	Shared Family ID	1
+NA06994	NA07019	Shared Family ID	0
+NA06994	NA07022	Shared Family ID	0
+NA06994	NA07029	Children;Paternal ID;Shared Family ID	0
+NA06994	NA07056	Shared Family ID	1
+NA06995	NA07037	Children;Maternal ID	0
+NA06995	NA07435	Children;Paternal ID	0
+NA06997	NA07045	Children;Maternal ID	0
+NA06997	NA12813	Second Order	0
+NA07000	NA07029	Children;Maternal ID	0
+NA07014	NA07031	Children;Maternal ID;Shared Family ID	0
+NA07014	NA07051	Children;Paternal ID;Shared Family ID	0
+NA07019	NA07022	Children;Paternal ID	0
+NA07019	NA07056	Children;Maternal ID	0
+NA07031	NA12045	Second Order	0
+NA07034	NA07048	Children;Paternal ID	0
+NA07045	NA12801	Second Order	0
+NA07045	NA12813	Siblings	0
+NA07048	NA07055	Children;Maternal ID	0
+NA07345	NA07346	Shared Family ID	0
+NA07345	NA07347	Shared Family ID	0
+NA07345	NA07348	Children;Maternal ID;Shared Family ID	0
+NA07345	NA07349	Shared Family ID	0
+NA07345	NA07357	Shared Family ID	0
+NA07346	NA07349	Children;Maternal ID	0
+NA07347	NA07349	Children;Paternal ID	0
+NA07348	NA07357	Children;Paternal ID	0
+NA10830	NA10831	Shared Family ID	0
+NA10830	NA12154	Children;Paternal ID;Shared Family ID	0
+NA10830	NA12155	Shared Family ID	0
+NA10830	NA12156	Shared Family ID	0
+NA10830	NA12236	Children;Maternal ID;Shared Family ID	0
+NA10831	NA12155	Children;Paternal ID	0
+NA10831	NA12156	Children;Maternal ID	0
+NA10835	NA12248	Children;Paternal ID;Shared Family ID	0
+NA10835	NA12249	Children;Maternal ID;Shared Family ID	0
+NA10836	NA10837	Shared Family ID	0
+NA10836	NA12272	Shared Family ID	0
+NA10836	NA12273	Shared Family ID	0
+NA10836	NA12274	Children;Paternal ID;Shared Family ID	0
+NA10836	NA12275	Children;Maternal ID;Shared Family ID	0
+NA10837	NA12272	Children;Paternal ID	0
+NA10837	NA12273	Children;Maternal ID	0
+NA10838	NA10839	Shared Family ID	0
+NA10838	NA12003	Children;Paternal ID;Shared Family ID	0
+NA10838	NA12004	Children;Maternal ID;Shared Family ID	0
+NA10838	NA12005	Shared Family ID	0
+NA10838	NA12006	Shared Family ID	0
+NA10839	NA12005	Children;Paternal ID	0
+NA10839	NA12006	Children;Maternal ID	0
+NA10840	NA12286	Children;Paternal ID;Shared Family ID	0
+NA10840	NA12287	Children;Maternal ID;Shared Family ID	0
+NA10842	NA10843	Shared Family ID	0
+NA10842	NA11917	Children;Paternal ID;Shared Family ID	0
+NA10842	NA11918	Children;Maternal ID;Shared Family ID	0
+NA10842	NA11919	Shared Family ID	0
+NA10842	NA11920	Shared Family ID	0
+NA10843	NA11919	Children;Paternal ID	0
+NA10843	NA11920	Children;Maternal ID	0
+NA10845	NA11930	Children;Paternal ID;Shared Family ID	0
+NA10845	NA11931	Children;Maternal ID;Shared Family ID	0
+NA10846	NA10847	Shared Family ID	0
+NA10846	NA12144	Children;Paternal ID;Shared Family ID	0
+NA10846	NA12145	Children;Maternal ID;Shared Family ID	0
+NA10846	NA12146	Shared Family ID	0
+NA10846	NA12239	Shared Family ID	0
+NA10847	NA12146	Children;Paternal ID	0
+NA10847	NA12239	Children;Maternal ID	0
+NA10850	NA10851	Shared Family ID	0
+NA10850	NA12056	Shared Family ID	0
+NA10850	NA12057	Shared Family ID	0
+NA10850	NA12058	Children;Maternal ID;Shared Family ID	0
+NA10851	NA12056	Children;Paternal ID	0
+NA10851	NA12057	Children;Maternal ID	0
+NA10852	NA10857	Shared Family ID	0
+NA10852	NA12043	Shared Family ID	0
+NA10852	NA12044	Shared Family ID	0
+NA10852	NA12045	Children;Paternal ID;Shared Family ID	0
+NA10852	NA12046	Children;Maternal ID;Shared Family ID	0
+NA10853	NA10854	Shared Family ID	0
+NA10853	NA11839	Shared Family ID	0
+NA10853	NA11840	Shared Family ID	0
+NA10853	NA11843	Children;Paternal ID;Shared Family ID	0
+NA10854	NA11839	Children;Paternal ID	0
+NA10854	NA11840	Children;Maternal ID	0
+NA10855	NA10856	Shared Family ID	0
+NA10855	NA11829	Shared Family ID	0
+NA10855	NA11830	Shared Family ID	0
+NA10855	NA11831	Children;Paternal ID;Shared Family ID	0
+NA10855	NA11832	Children;Maternal ID;Shared Family ID	0
+NA10856	NA11829	Children;Paternal ID	0
+NA10856	NA11830	Children;Maternal ID	0
+NA10857	NA12043	Children;Paternal ID	0
+NA10857	NA12044	Children;Maternal ID	0
+NA10859	NA11881	Children;Paternal ID;Shared Family ID	0
+NA10859	NA11882	Children;Maternal ID;Shared Family ID	0
+NA10860	NA10861	Shared Family ID	0
+NA10860	NA11992	Children;Paternal ID;Shared Family ID	0
+NA10860	NA11993	Children;Maternal ID;Shared Family ID	0
+NA10860	NA11994	Shared Family ID	0
+NA10860	NA11995	Shared Family ID	0
+NA10861	NA11994	Children;Paternal ID	0
+NA10861	NA11995	Children;Maternal ID	0
+NA10863	NA12234	Children;Maternal ID;Shared Family ID	0
+NA10863	NA12264	Children;Paternal ID;Shared Family ID	0
+NA10864	NA10865	Shared Family ID	0
+NA10864	NA11891	Shared Family ID	0
+NA10864	NA11892	Shared Family ID	0
+NA10864	NA11893	Children;Paternal ID;Shared Family ID	0
+NA10864	NA11894	Children;Maternal ID;Shared Family ID	0
+NA10865	NA11891	Children;Paternal ID	0
+NA10865	NA11892	Children;Maternal ID	0
+NA11932	NA11933	Shared Family ID	1
+NA12155	NA12264	Third Order	0
+NA12282	NA12283	Shared Family ID	1
+NA12335	NA12336	Shared Family ID	0
+NA12335	NA12340	Children;Paternal ID;Shared Family ID	0
+NA12335	NA12341	Children;Maternal ID;Shared Family ID	0
+NA12335	NA12342	Shared Family ID	0
+NA12335	NA12343	Shared Family ID	0
+NA12336	NA12342	Children;Paternal ID	0
+NA12336	NA12343	Children;Maternal ID	0
+NA12344	NA12347	Children;Paternal ID;Shared Family ID	0
+NA12344	NA12348	Children;Maternal ID;Shared Family ID	0
+NA12375	NA12376	Shared Family ID	0
+NA12375	NA12383	Children;Maternal ID;Shared Family ID	0
+NA12375	NA12489	Shared Family ID	0
+NA12375	NA12546	Shared Family ID	0
+NA12376	NA12489	Children;Maternal ID	0
+NA12376	NA12546	Children;Paternal ID	0
+NA12386	NA12399	Children;Paternal ID;Shared Family ID	0
+NA12386	NA12400	Children;Maternal ID;Shared Family ID	0
+NA12413	NA12414	Shared Family ID	1
+NA12413	NA12485	Children;Paternal ID;Shared Family ID	0
+NA12414	NA12485	Children;Maternal ID	0
+NA12707	NA12708	Shared Family ID	0
+NA12707	NA12716	Children;Paternal ID;Shared Family ID	0
+NA12707	NA12717	Children;Maternal ID;Shared Family ID	0
+NA12707	NA12718	Shared Family ID	0
+NA12708	NA12718	Children;Maternal ID	0
+NA12739	NA12740	Shared Family ID	0
+NA12739	NA12748	Children;Paternal ID;Shared Family ID	0
+NA12739	NA12749	Children;Maternal ID;Shared Family ID	0
+NA12739	NA12750	Shared Family ID	0
+NA12739	NA12751	Shared Family ID	0
+NA12740	NA12750	Children;Paternal ID	0
+NA12740	NA12751	Children;Maternal ID	0
+NA12752	NA12753	Shared Family ID	0
+NA12752	NA12760	Children;Paternal ID;Shared Family ID	0
+NA12752	NA12761	Children;Maternal ID;Shared Family ID	0
+NA12752	NA12762	Shared Family ID	0
+NA12752	NA12763	Shared Family ID	0
+NA12753	NA12762	Children;Paternal ID	0
+NA12753	NA12763	Children;Maternal ID	0
+NA12766	NA12767	Shared Family ID	0
+NA12766	NA12775	Children;Paternal ID;Shared Family ID	0
+NA12766	NA12776	Children;Maternal ID;Shared Family ID	0
+NA12766	NA12777	Shared Family ID	0
+NA12766	NA12778	Shared Family ID	0
+NA12767	NA12777	Children;Paternal ID	0
+NA12767	NA12778	Children;Maternal ID	0
+NA12801	NA12802	Shared Family ID	0
+NA12801	NA12812	Children;Paternal ID;Shared Family ID	0
+NA12801	NA12813	Children;Maternal ID;Shared Family ID	0
+NA12801	NA12814	Shared Family ID	0
+NA12801	NA12815	Shared Family ID	0
+NA12802	NA12814	Children;Paternal ID	0
+NA12802	NA12815	Children;Maternal ID	0
+NA12817	NA12818	Shared Family ID	0
+NA12817	NA12827	Children;Paternal ID;Shared Family ID	0
+NA12817	NA12828	Children;Maternal ID;Shared Family ID	0
+NA12817	NA12829	Shared Family ID	0
+NA12817	NA12830	Shared Family ID	0
+NA12818	NA12829	Children;Paternal ID	0
+NA12818	NA12830	Children;Maternal ID	0
+NA12832	NA12842	Children;Paternal ID;Shared Family ID	0
+NA12832	NA12843	Children;Maternal ID;Shared Family ID	0
+NA12864	NA12865	Shared Family ID	0
+NA12864	NA12872	Children;Paternal ID;Shared Family ID	0
+NA12864	NA12873	Children;Maternal ID;Shared Family ID	0
+NA12864	NA12874	Shared Family ID	0
+NA12864	NA12875	Shared Family ID	0
+NA12865	NA12874	Children;Paternal ID	0
+NA12865	NA12875	Children;Maternal ID	0
+NA12877	NA12878	Shared Family ID	0
+NA12877	NA12889	Children;Paternal ID;Shared Family ID	0
+NA12877	NA12890	Children;Maternal ID;Shared Family ID	0
+NA12877	NA12891	Shared Family ID	0
+NA12877	NA12892	Shared Family ID	0
+NA12878	NA12891	Children;Paternal ID	0
+NA12878	NA12892	Children;Maternal ID	0
+NA17976	NA18116	Children;Paternal ID;Shared Family ID	0
+NA17980	NA18150	Second Order	0
+NA17981	NA17986	Siblings	0
+NA18484	NA18486	Children;Paternal ID;Shared Family ID	0
+NA18484	NA18488	Children;Maternal ID;Shared Family ID	0
+NA18485	NA18487	Children;Paternal ID;Shared Family ID	0
+NA18485	NA18489	Children;Maternal ID;Shared Family ID	0
+NA18497	NA18498	Children;Paternal ID;Shared Family ID	0
+NA18497	NA18499	Children;Maternal ID;Shared Family ID	0
+NA18500	NA18501	Children;Paternal ID;Shared Family ID	0
+NA18500	NA18502	Children;Maternal ID;Shared Family ID	0
+NA18503	NA18504	Children;Paternal ID;Shared Family ID	0
+NA18503	NA18505	Children;Maternal ID;Shared Family ID	0
+NA18506	NA18507	Children;Paternal ID;Shared Family ID	0
+NA18506	NA18508	Children;Maternal ID;Shared Family ID	0
+NA18509	NA18511	Children;Maternal ID;Shared Family ID	0
+NA18515	NA18516	Children;Paternal ID;Shared Family ID	0
+NA18515	NA18517	Children;Maternal ID;Shared Family ID	0
+NA18518	NA18519	Children;Paternal ID;Shared Family ID	0
+NA18518	NA18520	Children;Maternal ID;Shared Family ID	0
+NA18521	NA18522	Children;Paternal ID;Shared Family ID	0
+NA18521	NA18523	Children;Maternal ID;Shared Family ID	0
+NA18852	NA18853	Shared Family ID	0
+NA18852	NA18854	Children;Maternal ID;Shared Family ID	0
+NA18853	NA18854	Children;Paternal ID	0
+NA18855	NA18856	Shared Family ID	0
+NA18855	NA18857	Children;Maternal ID;Shared Family ID	0
+NA18856	NA18857	Children;Paternal ID	0
+NA18858	NA18859	Shared Family ID	0
+NA18858	NA18860	Children;Maternal ID;Shared Family ID	0
+NA18859	NA18860	Children;Paternal ID	0
+NA18861	NA18862	Shared Family ID	0
+NA18861	NA18863	Children;Maternal ID;Shared Family ID	0
+NA18862	NA18863	Children;Paternal ID	0
+NA18862	NA19105	Children;Maternal ID	0
+NA18863	NA19105	Second Order	0
+NA18864	NA18865	Shared Family ID	1
+NA18867	NA18868	Shared Family ID	1
+NA18867	NA18869	Children;Maternal ID;Shared Family ID	0
+NA18868	NA18869	Children;Paternal ID	0
+NA18870	NA18871	Shared Family ID	1
+NA18870	NA18872	Children;Maternal ID;Shared Family ID	0
+NA18871	NA18872	Children;Paternal ID	0
+NA18873	NA18874	Shared Family ID	1
+NA18873	NA18875	Children;Maternal ID;Shared Family ID	0
+NA18874	NA18875	Children;Paternal ID	0
+NA18876	NA18877	Shared Family ID	1
+NA18876	NA18906	Children;Maternal ID;Shared Family ID	0
+NA18877	NA18906	Children;Paternal ID	0
+NA18878	NA18879	Shared Family ID	1
+NA18907	NA19252	Children;Maternal ID;Shared Family ID	0
+NA18909	NA18910	Shared Family ID	1
+NA18909	NA18911	Children;Maternal ID;Shared Family ID	0
+NA18910	NA18911	Children;Paternal ID	0
+NA18912	NA18913	Shared Family ID	0
+NA18912	NA18914	Children;Maternal ID;Shared Family ID	0
+NA18913	NA18914	Children;Paternal ID	0
+NA18913	NA19238	Children;Maternal ID	0
+NA18913	NA19240	Second Order	0
+NA18914	NA19238	Second Order	0
+NA18916	NA18917	Shared Family ID	1
+NA18916	NA18930	Children;Maternal ID;Shared Family ID	0
+NA18917	NA18930	Children;Paternal ID	0
+NA18923	NA18924	Shared Family ID	1
+NA18923	NA18925	Children;Paternal ID;Shared Family ID	0
+NA18924	NA18925	Children;Maternal ID	0
+NA18933	NA18934	Shared Family ID	1
+NA18933	NA18935	Children;Maternal ID;Shared Family ID	0
+NA18934	NA18935	Children;Paternal ID	0
+NA19022	NA19046	Third Order	0
+NA19025	NA19384	Third Order	1
+NA19027	NA19311	Second Order	0
+NA19037	NA19430	Third Order	1
+NA19039	NA19430	Third Order	0
+NA19045	NA19046	Siblings;Third Order	0
+NA19092	NA19093	Shared Family ID	1
+NA19092	NA19094	Children;Paternal ID;Shared Family ID	0
+NA19092	NA19101	Second Order	0
+NA19093	NA19094	Children;Maternal ID	0
+NA19095	NA19096	Shared Family ID	1
+NA19095	NA19097	Children;Maternal ID;Shared Family ID	0
+NA19096	NA19097	Children;Paternal ID	0
+NA19098	NA19099	Shared Family ID	1
+NA19098	NA19100	Children;Paternal ID;Shared Family ID	0
+NA19099	NA19100	Children;Maternal ID	0
+NA19101	NA19102	Shared Family ID	0
+NA19101	NA19103	Children;Paternal ID;Shared Family ID	0
+NA19102	NA19103	Children;Maternal ID	0
+NA19104	NA19105	Shared Family ID	0
+NA19104	NA19153	Siblings	0
+NA19104	NA19154	Second Order	0
+NA19107	NA19108	Shared Family ID	1
+NA19107	NA19109	Children;Paternal ID;Shared Family ID	0
+NA19108	NA19109	Children;Maternal ID	0
+NA19113	NA19114	Shared Family ID	1
+NA19113	NA19115	Children;Paternal ID;Shared Family ID	0
+NA19114	NA19115	Children;Maternal ID	0
+NA19116	NA19119	Shared Family ID	1
+NA19116	NA19120	Children;Maternal ID;Shared Family ID	0
+NA19117	NA19118	Shared Family ID	1
+NA19117	NA19174	Children;Paternal ID;Shared Family ID	0
+NA19118	NA19174	Children;Maternal ID	0
+NA19119	NA19120	Children;Paternal ID	0
+NA19121	NA19122	Shared Family ID	0
+NA19121	NA19123	Children;Paternal ID;Shared Family ID	0
+NA19122	NA19123	Children;Maternal ID	0
+NA19127	NA19128	Shared Family ID	0
+NA19127	NA19129	Children;Maternal ID;Shared Family ID	0
+NA19128	NA19129	Children;Paternal ID	0
+NA19130	NA19131	Shared Family ID	1
+NA19130	NA19132	Children;Paternal ID;Shared Family ID	0
+NA19130	NA19192	Second Order	0
+NA19131	NA19132	Children;Maternal ID	0
+NA19137	NA19138	Shared Family ID	1
+NA19137	NA19139	Children;Maternal ID;Shared Family ID	0
+NA19138	NA19139	Children;Paternal ID	0
+NA19140	NA19141	Shared Family ID	0
+NA19140	NA19142	Children;Maternal ID;Shared Family ID	0
+NA19141	NA19142	Children;Paternal ID	0
+NA19143	NA19144	Shared Family ID	1
+NA19143	NA19145	Children;Maternal ID;Shared Family ID	0
+NA19144	NA19145	Children;Paternal ID	0
+NA19146	NA19147	Shared Family ID	1
+NA19146	NA19148	Children;Paternal ID;Shared Family ID	0
+NA19147	NA19148	Children;Maternal ID	0
+NA19149	NA19150	Shared Family ID	0
+NA19149	NA19151	Children;Maternal ID;Shared Family ID	0
+NA19150	NA19151	Children;Paternal ID	0
+NA19152	NA19153	Shared Family ID	1
+NA19152	NA19154	Children;Maternal ID;Shared Family ID	0
+NA19153	NA19154	Children;Paternal ID	0
+NA19156	NA19157	Shared Family ID	0
+NA19159	NA19160	Shared Family ID	1
+NA19159	NA19161	Children;Maternal ID;Shared Family ID	0
+NA19160	NA19161	Children;Paternal ID	0
+NA19166	NA19184	Siblings	0
+NA19166	NA19186	Second Order	0
+NA19171	NA19172	Shared Family ID	1
+NA19171	NA19173	Children;Paternal ID;Shared Family ID	0
+NA19172	NA19173	Children;Maternal ID	0
+NA19175	NA19176	Shared Family ID	0
+NA19175	NA19177	Children;Paternal ID;Shared Family ID	0
+NA19176	NA19177	Children;Maternal ID	0
+NA19178	NA19200	Second Order;Third Order	0
+NA19181	NA19182	Shared Family ID	0
+NA19184	NA19185	Shared Family ID	1
+NA19184	NA19186	Children;Paternal ID;Shared Family ID	0
+NA19184	NA19203	Siblings	0
+NA19185	NA19186	Children;Maternal ID	0
+NA19186	NA19203	Second Order	0
+NA19187	NA19250	Shared Family ID	0
+NA19189	NA19190	Shared Family ID	1
+NA19189	NA19191	Children;Paternal ID;Shared Family ID	0
+NA19190	NA19191	Children;Maternal ID	0
+NA19195	NA19196	Children;Maternal ID;Shared Family ID	0
+NA19197	NA19198	Shared Family ID	1
+NA19197	NA19199	Children;Maternal ID;Shared Family ID	0
+NA19198	NA19199	Children;Paternal ID	0
+NA19200	NA19201	Shared Family ID	1
+NA19200	NA19202	Children;Paternal ID;Shared Family ID	0
+NA19201	NA19202	Children;Maternal ID	0
+NA19203	NA19204	Shared Family ID	0
+NA19203	NA19205	Children;Paternal ID;Shared Family ID	0
+NA19204	NA19205	Children;Maternal ID	0
+NA19206	NA19207	Shared Family ID	1
+NA19206	NA19208	Children;Maternal ID;Shared Family ID	0
+NA19207	NA19208	Children;Paternal ID	0
+NA19209	NA19210	Shared Family ID	1
+NA19209	NA19211	Children;Maternal ID;Shared Family ID	0
+NA19210	NA19211	Children;Paternal ID	0
+NA19213	NA19214	Shared Family ID	1
+NA19213	NA19215	Children;Paternal ID;Shared Family ID	0
+NA19213	NA19254	Siblings	0
+NA19214	NA19215	Children;Maternal ID	0
+NA19215	NA19254	Second Order	0
+NA19216	NA19217	Shared Family ID	0
+NA19221	NA19222	Children;Maternal ID;Shared Family ID	0
+NA19221	NA19223	Children;Paternal ID;Shared Family ID	0
+NA19224	NA19225	Children;Maternal ID;Shared Family ID	0
+NA19224	NA19226	Children;Paternal ID;Shared Family ID	0
+NA19235	NA19236	Shared Family ID	1
+NA19235	NA19237	Children;Maternal ID;Shared Family ID	0
+NA19236	NA19237	Children;Paternal ID	0
+NA19238	NA19239	Shared Family ID	1
+NA19238	NA19240	Children;Maternal ID;Shared Family ID	0
+NA19239	NA19240	Children;Paternal ID	0
+NA19247	NA19248	Shared Family ID	1
+NA19247	NA19249	Children;Maternal ID;Shared Family ID	0
+NA19248	NA19249	Children;Paternal ID	0
+NA19253	NA19254	Shared Family ID	0
+NA19256	NA19257	Shared Family ID	1
+NA19256	NA19258	Children;Paternal ID;Shared Family ID	0
+NA19257	NA19258	Children;Maternal ID	0
+NA19259	NA19260	Shared Family ID	0
+NA19313	NA19331	Children;Paternal ID;Shared Family ID	0
+NA19313	NA19334	Second Order	0
+NA19331	NA19334	Third Order	1
+NA19347	NA19352	Siblings	0
+NA19373	NA19374	Siblings	0
+NA19380	NA19382	Second Order	0
+NA19381	NA19382	Children;Paternal ID;Shared Family ID	0
+NA19396	NA19397	Siblings	0
+NA19432	NA19434	Children;Maternal ID;Shared Family ID	0
+NA19432	NA19444	Children;Maternal ID;Shared Family ID	0
+NA19434	NA19444	Siblings	0
+NA19434	NA19453	Second Order	0
+NA19443	NA19469	Second Order	0
+NA19443	NA19470	Siblings	0
+NA19444	NA19453	Second Order	0
+NA19445	NA19453	Children;Paternal ID;Shared Family ID	0
+NA19469	NA19470	Children;Maternal ID;Shared Family ID	0
+NA19625	NA20414	Second Order	0
+NA19648	NA19649	Shared Family ID	1
+NA19648	NA19650	Children;Maternal ID;Shared Family ID	0
+NA19649	NA19650	Children;Paternal ID	0
+NA19651	NA19652	Shared Family ID	1
+NA19651	NA19653	Children;Maternal ID;Shared Family ID	0
+NA19652	NA19653	Children;Paternal ID	0
+NA19654	NA19655	Shared Family ID	1
+NA19654	NA19656	Children;Maternal ID;Shared Family ID	0
+NA19655	NA19656	Children;Paternal ID	0
+NA19657	NA19658	Shared Family ID	1
+NA19657	NA19659	Children;Maternal ID;Shared Family ID	0
+NA19657	NA19753	Second Order	0
+NA19658	NA19659	Children;Paternal ID	0
+NA19660	NA19661	Shared Family ID	0
+NA19660	NA19662	Children;Maternal ID;Shared Family ID	0
+NA19660	NA19664	Second Order	0
+NA19660	NA19672	Siblings	0
+NA19660	NA19685	Children;Maternal ID	0
+NA19660	NA19686	Second Order	0
+NA19661	NA19662	Children;Paternal ID	0
+NA19661	NA19685	Children;Paternal ID	0
+NA19661	NA19686	Second Order	0
+NA19662	NA19672	Second Order	0
+NA19662	NA19685	Siblings	0
+NA19662	NA19686	Second Order	0
+NA19663	NA19664	Shared Family ID	1
+NA19663	NA19665	Children;Maternal ID;Shared Family ID	0
+NA19664	NA19665	Children;Paternal ID	0
+NA19664	NA19672	Second Order	0
+NA19669	NA19670	Shared Family ID	1
+NA19669	NA19671	Children;Maternal ID;Shared Family ID	0
+NA19670	NA19671	Children;Paternal ID	0
+NA19672	NA19674	Children;Maternal ID;Shared Family ID	0
+NA19672	NA19685	Second Order	0
+NA19675	NA19676	Shared Family ID	0
+NA19675	NA19677	Children;Maternal ID;Shared Family ID	0
+NA19675	NA19678	Children;Maternal ID	0
+NA19675	NA19679	Children;Paternal ID	0
+NA19675	NA19680	Siblings	0
+NA19676	NA19677	Children;Paternal ID	0
+NA19677	NA19678	Second Order	0
+NA19677	NA19679	Second Order	0
+NA19677	NA19680	Second Order	0
+NA19678	NA19679	Shared Family ID	1
+NA19678	NA19680	Children;Maternal ID;Shared Family ID	0
+NA19679	NA19680	Children;Paternal ID	0
+NA19681	NA19682	Shared Family ID	1
+NA19681	NA19683	Children;Maternal ID;Shared Family ID	0
+NA19682	NA19683	Children;Paternal ID	0
+NA19684	NA19685	Shared Family ID	0
+NA19684	NA19686	Children;Maternal ID;Shared Family ID	0
+NA19685	NA19686	Children;Paternal ID	0
+NA19700	NA19701	Shared Family ID	1
+NA19700	NA19702	Children;Paternal ID;Shared Family ID	0
+NA19701	NA19702	Children;Maternal ID	0
+NA19703	NA19704	Shared Family ID	1
+NA19703	NA19705	Children;Paternal ID;Shared Family ID	0
+NA19704	NA19705	Children;Maternal ID	0
+NA19707	NA19708	Children;Maternal ID;Shared Family ID	0
+NA19711	NA19712	Shared Family ID	1
+NA19713	NA19714	Second Order	0
+NA19713	NA19982	Shared Family ID	1
+NA19713	NA19983	Children;Maternal ID;Shared Family ID	0
+NA19713	NA19985	Siblings	0
+NA19714	NA19985	Children;Maternal ID;Shared Family ID	0
+NA19716	NA19717	Shared Family ID	1
+NA19716	NA19718	Children;Maternal ID;Shared Family ID	0
+NA19717	NA19718	Children;Paternal ID	0
+NA19719	NA19720	Shared Family ID	1
+NA19719	NA19721	Children;Maternal ID;Shared Family ID	0
+NA19720	NA19721	Children;Paternal ID	0
+NA19722	NA19723	Shared Family ID	1
+NA19722	NA19724	Children;Maternal ID;Shared Family ID	0
+NA19723	NA19724	Children;Paternal ID	0
+NA19725	NA19726	Shared Family ID	1
+NA19725	NA19727	Children;Maternal ID;Shared Family ID	0
+NA19726	NA19727	Children;Paternal ID	0
+NA19726	NA19738	Second Order	0
+NA19728	NA19729	Shared Family ID	1
+NA19728	NA19730	Children;Maternal ID;Shared Family ID	0
+NA19729	NA19730	Children;Paternal ID	0
+NA19731	NA19732	Shared Family ID	1
+NA19731	NA19733	Children;Maternal ID;Shared Family ID	0
+NA19732	NA19733	Children;Paternal ID	0
+NA19734	NA19735	Shared Family ID	1
+NA19737	NA19738	Shared Family ID	0
+NA19740	NA19741	Shared Family ID	1
+NA19740	NA19742	Children;Maternal ID;Shared Family ID	0
+NA19741	NA19742	Children;Paternal ID	0
+NA19746	NA19747	Shared Family ID	1
+NA19746	NA19748	Children;Maternal ID;Shared Family ID	0
+NA19747	NA19748	Children;Paternal ID	0
+NA19749	NA19750	Shared Family ID	1
+NA19749	NA19751	Children;Maternal ID;Shared Family ID	0
+NA19750	NA19751	Children;Paternal ID	0
+NA19752	NA19753	Shared Family ID	0
+NA19752	NA19754	Children;Maternal ID;Shared Family ID	0
+NA19753	NA19754	Children;Paternal ID	0
+NA19755	NA19756	Shared Family ID	1
+NA19755	NA19757	Children;Maternal ID;Shared Family ID	0
+NA19756	NA19757	Children;Paternal ID	0
+NA19758	NA19759	Shared Family ID	1
+NA19758	NA19760	Children;Maternal ID;Shared Family ID	0
+NA19759	NA19760	Children;Paternal ID	0
+NA19761	NA19762	Shared Family ID	1
+NA19761	NA19763	Children;Maternal ID;Shared Family ID	0
+NA19762	NA19763	Children;Paternal ID	0
+NA19764	NA19766	Children;Maternal ID;Shared Family ID	0
+NA19770	NA19771	Shared Family ID	1
+NA19770	NA19772	Children;Maternal ID;Shared Family ID	0
+NA19771	NA19772	Children;Paternal ID	0
+NA19773	NA19774	Shared Family ID	1
+NA19773	NA19775	Children;Maternal ID;Shared Family ID	0
+NA19774	NA19775	Children;Paternal ID	0
+NA19776	NA19777	Shared Family ID	1
+NA19776	NA19778	Children;Maternal ID;Shared Family ID	0
+NA19777	NA19778	Children;Paternal ID	0
+NA19779	NA19780	Shared Family ID	1
+NA19779	NA19781	Children;Maternal ID;Shared Family ID	0
+NA19780	NA19781	Children;Paternal ID	0
+NA19782	NA19783	Shared Family ID	1
+NA19782	NA19784	Children;Maternal ID;Shared Family ID	0
+NA19783	NA19784	Children;Paternal ID	0
+NA19785	NA19786	Shared Family ID	1
+NA19785	NA19787	Children;Maternal ID;Shared Family ID	0
+NA19786	NA19787	Children;Paternal ID	0
+NA19788	NA19789	Shared Family ID	1
+NA19788	NA19790	Children;Maternal ID;Shared Family ID	0
+NA19789	NA19790	Children;Paternal ID	0
+NA19794	NA19795	Shared Family ID	1
+NA19794	NA19796	Children;Maternal ID;Shared Family ID	0
+NA19795	NA19796	Children;Paternal ID	0
+NA19797	NA19798	Shared Family ID	0
+NA19818	NA19819	Shared Family ID	1
+NA19818	NA19828	Children;Paternal ID;Shared Family ID	0
+NA19819	NA19828	Children;Maternal ID	0
+NA19834	NA19835	Shared Family ID	1
+NA19834	NA19836	Children;Paternal ID;Shared Family ID	0
+NA19835	NA19836	Children;Maternal ID	0
+NA19900	NA19901	Shared Family ID	1
+NA19900	NA19902	Children;Paternal ID;Shared Family ID	0
+NA19901	NA19902	Children;Maternal ID	0
+NA19904	NA19905	Children;Paternal ID;Shared Family ID	0
+NA19908	NA19909	Shared Family ID	1
+NA19908	NA19919	Children;Paternal ID;Shared Family ID	0
+NA19909	NA19919	Children;Maternal ID	0
+NA19914	NA19915	Children;Maternal ID;Shared Family ID	0
+NA19916	NA19917	Shared Family ID	1
+NA19916	NA19918	Children;Paternal ID;Shared Family ID	0
+NA19917	NA19918	Children;Maternal ID	0
+NA19920	NA19921	Shared Family ID	1
+NA19920	NA20129	Children;Paternal ID;Shared Family ID	0
+NA19921	NA20129	Children;Maternal ID	0
+NA19922	NA19923	Shared Family ID	1
+NA19922	NA19924	Children;Paternal ID;Shared Family ID	0
+NA19923	NA19924	Children;Maternal ID	0
+NA19982	NA19983	Children;Paternal ID	0
+NA19983	NA19985	Second Order	0
+NA20126	NA20127	Shared Family ID	1
+NA20126	NA20128	Children;Paternal ID;Shared Family ID	0
+NA20127	NA20128	Children;Maternal ID	0
+NA20276	NA20277	Children;Maternal ID;Shared Family ID	0
+NA20278	NA20279	Children;Paternal ID;Shared Family ID	0
+NA20279	NA20282	Children;Maternal ID	0
+NA20279	NA20284	Second Order	0
+NA20279	NA20285	Second Order	0
+NA20279	NA20301	Second Order	0
+NA20282	NA20284	Children;Maternal ID;Shared Family ID	0
+NA20282	NA20285	Children;Maternal ID;Shared Family ID	0
+NA20282	NA20301	Siblings	0
+NA20282	NA20302	Second Order	0
+NA20282	NA20313	Second Order	0
+NA20284	NA20285	Siblings	0
+NA20284	NA20301	Second Order	0
+NA20287	NA20288	Children;Maternal ID;Shared Family ID	0
+NA20289	NA20290	Children;Maternal ID;Shared Family ID	0
+NA20289	NA20341	Siblings	0
+NA20290	NA20341	Second Order	0
+NA20291	NA20292	Children;Paternal ID;Shared Family ID	0
+NA20294	NA20295	Children;Maternal ID;Shared Family ID	0
+NA20296	NA20297	Children;Maternal ID;Shared Family ID	0
+NA20299	NA20300	Children;Maternal ID;Shared Family ID	0
+NA20301	NA20302	Children;Maternal ID;Shared Family ID	0
+NA20302	NA20313	Second Order	0
+NA20312	NA20313	Siblings	0
+NA20314	NA20316	Children;Maternal ID;Shared Family ID	0
+NA20317	NA20318	Maternal ID;Shared Family ID	0
+NA20317	NA20319	Children;Maternal ID;Shared Family ID	0
+NA20318	NA20319	Siblings	0
+NA20321	NA20322	Shared Family ID;Siblings	0
+NA20332	NA20333	Children;Maternal ID;Shared Family ID	0
+NA20332	NA20343	Second Order	0
+NA20334	NA20335	Children;Maternal ID;Shared Family ID	0
+NA20334	NA20336	Siblings	0
+NA20334	NA20337	Second Order	0
+NA20334	NA20344	Siblings	0
+NA20335	NA20336	Second Order	0
+NA20336	NA20337	Children;Maternal ID;Shared Family ID	0
+NA20336	NA20344	Siblings	0
+NA20340	NA20341	Shared Family ID	0
+NA20342	NA20343	Children;Paternal ID;Shared Family ID	0
+NA20344	NA20345	Children;Maternal ID;Shared Family ID	0
+NA20344	NA20349	Siblings	0
+NA20344	NA20350	Second Order	0
+NA20345	NA20349	Second Order	0
+NA20346	NA20347	Children;Paternal ID;Shared Family ID	0
+NA20347	NA20363	Second Order	0
+NA20349	NA20350	Children;Paternal ID;Shared Family ID	0
+NA20356	NA20357	Shared Family ID	1
+NA20356	NA20358	Children;Paternal ID;Shared Family ID	0
+NA20357	NA20358	Children;Maternal ID	0
+NA20359	NA20360	Children;Maternal ID;Shared Family ID	0
+NA20359	NA20361	Children;Maternal ID;Shared Family ID	0
+NA20359	NA20363	Second Order	0
+NA20360	NA20361	Siblings	0
+NA20363	NA20364	Children;Maternal ID;Shared Family ID	0
+NA20412	NA20413	Children;Maternal ID;Shared Family ID	0
+NA20526	NA20792	Siblings	0
+NA20868	NA20871	Children;Maternal ID;Shared Family ID	0
+NA20874	NA20879	Siblings	0
+NA20886	NA20898	Children;Maternal ID;Shared Family ID	0
+NA20891	NA20907	Second Order	0
+NA20893	NA20895	Second Order	0
+NA20909	NA20910	Children;Paternal ID;Shared Family ID	0
+NA21114	NA21134	Third Order	0
