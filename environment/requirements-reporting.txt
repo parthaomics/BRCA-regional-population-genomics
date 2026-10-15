@@ -1,0 +1,8 @@
+# Reporting dependencies; versions were not all recorded in the analysis environment.
+numpy
+matplotlib
+openpyxl
+reportlab
+pypdfium2
+pypdf
+python-docx
