@@ -1,0 +1,2 @@
+# Preserve original bytes and SHA256 fingerprints across Git platforms.
+* -text

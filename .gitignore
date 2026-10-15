@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+/.venv/
+/software/
+/raw/
+/prepared/
+/qc/
+/reference/
+/analysis/
+/generated/
+*.pgen
+*.bed
+*.vcf
+*.vcf.gz
+*.joblib
+*.ubj
