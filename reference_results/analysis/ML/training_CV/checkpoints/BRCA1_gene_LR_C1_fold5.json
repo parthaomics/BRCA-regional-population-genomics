@@ -1,0 +1,15 @@
+{
+  "dataset": "BRCA1_gene",
+  "model": "logistic",
+  "configuration": "LR_C1",
+  "fold": 5,
+  "fitting_samples": 1601,
+  "validation_samples": 401,
+  "candidate_features": 579,
+  "retained_features": 579,
+  "accuracy": 0.7780548628428927,
+  "balanced_accuracy": 0.7526644512021871,
+  "macro_F1": 0.7510734851507512,
+  "weighted_F1": 0.7748818826345033,
+  "elapsed_seconds": 0.51
+}

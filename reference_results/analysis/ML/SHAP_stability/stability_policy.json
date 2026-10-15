@@ -1,0 +1,16 @@
+{
+  "CV_policy_sha256": "fc0a35a5a9ea8627a4a38c0c54e2956897437d73a15fd680b8fd3dbde461d2d7",
+  "frozen_settings_sha256": "0ea5aae8b8b15a615201658509b358c48f91185085c708f8fa3a52b23c1c8e0b",
+  "heldout_policy": "Skip held-out genotype rows before dosage decoding; no held-out SHAP or performance enters these summaries.",
+  "interpretation": "Descriptive stability after training-CV parameter selection, not nested independent validation. Fitting folds overlap; correlated variants can exchange attribution.",
+  "method": "Refit frozen XGBoost settings in each training fitting fold; native exact TreeSHAP on that fold validation participants only.",
+  "packages": {
+    "numpy": "2.5.3",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1"
+  },
+  "preprocessing": "Remove training-constant features within each fitting fold; no missing calls permitted.",
+  "script_sha256": "37718049b34f314b40804ddb9eb724ff82d3f2683588a7ad80e0b6435609741f",
+  "seed": 20261009,
+  "top_rule": "First 50 nonzero global mean absolute contributions, ties ordered by variant ID."
+}

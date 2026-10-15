@@ -1,0 +1,22 @@
+{
+  "classes": [
+    "AFR",
+    "AMR",
+    "EAS",
+    "EUR",
+    "SAS"
+  ],
+  "frozen_selection_sha256": "0ea5aae8b8b15a615201658509b358c48f91185085c708f8fa3a52b23c1c8e0b",
+  "packages": {
+    "joblib": "1.6.0",
+    "numpy": "2.5.3",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1"
+  },
+  "policy": "Evaluate all 12 frozen settings. No tuning, early stopping, feature ranking or selection uses held-out outcomes.",
+  "preprocessing": "Fit constant-feature removal and logistic scaling on 2002 training participants only; no missing calls permitted.",
+  "script_sha256": "216779e3582fe66d5df48ac064158df79496ed690f3d635320a28ddc6b5ea468",
+  "split_sha256": "9a66f09e2e57eb6179b5b583c31618dc74cfd75c111d76083a2837afc4c7e56b",
+  "starting_inventory": "Pooled MAF filtering used the full 2503 cohort before ML splitting; this is disclosed.",
+  "uncertainty": "Point estimates only; confidence intervals have not been calculated."
+}

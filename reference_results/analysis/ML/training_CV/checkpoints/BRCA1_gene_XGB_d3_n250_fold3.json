@@ -1,0 +1,15 @@
+{
+  "dataset": "BRCA1_gene",
+  "model": "xgboost",
+  "configuration": "XGB_d3_n250",
+  "fold": 3,
+  "fitting_samples": 1603,
+  "validation_samples": 399,
+  "candidate_features": 579,
+  "retained_features": 579,
+  "accuracy": 0.7844611528822055,
+  "balanced_accuracy": 0.7512058928725596,
+  "macro_F1": 0.7555601060367954,
+  "weighted_F1": 0.780587824694293,
+  "elapsed_seconds": 0.9
+}

@@ -1,0 +1,15 @@
+{
+  "dataset": "BRCA2_flank1Mb",
+  "model": "logistic",
+  "configuration": "LR_C1",
+  "fold": 3,
+  "fitting_samples": 1603,
+  "validation_samples": 399,
+  "candidate_features": 10989,
+  "retained_features": 10989,
+  "accuracy": 0.8847117794486216,
+  "balanced_accuracy": 0.8658392225058892,
+  "macro_F1": 0.8687338717538031,
+  "weighted_F1": 0.8846796594164323,
+  "elapsed_seconds": 1.33
+}
