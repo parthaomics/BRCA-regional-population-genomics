@@ -1,0 +1,30 @@
+{
+  "active_participants": 2366,
+  "counts_sha256": "dc561a0c506d87aa2768e36e8bb37f4e8b4207a1d782cf782676789e4eeaf9a1",
+  "feasible_small_top_k": [
+    5,
+    10,
+    20,
+    50
+  ],
+  "fixed_explanation": 100,
+  "globally_excluded_family_members": 137,
+  "plink_version": "PLINK v2.0.0-a.6.9 AVX2 (29 Jan 2025)",
+  "policy_sha256": "d2bc17cbe5e4643db16d5431e7b2c15c79278913543ebcc495b22b557d921004",
+  "quotas": {
+    "small": {
+      "BRCA1": 38,
+      "BRCA2": 20
+    },
+    "unpruned_large": {
+      "BRCA1": 529,
+      "BRCA2": 272
+    }
+  },
+  "repeats": 10,
+  "status": "Repeated controlled inputs ready; no classifiers or SHAP fitted",
+  "total_features": {
+    "small": 58,
+    "unpruned_large": 801
+  }
+}

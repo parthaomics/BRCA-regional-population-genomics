@@ -1,0 +1,20 @@
+{
+  "files": {
+    "repeat05_BRCA1_gene_logistic.joblib": "43505a0c0fc714ee78f7507022bdc7c013a769085ad4ccc8760def38bbc57098",
+    "repeat05_BRCA1_gene_logistic_predictions.tsv": "31558273b0d55da1524644282c857201a94c7359bb5a76c80e73f0c017191a3e"
+  },
+  "policy_sha256": "2e70c564f1dfb92453e1181f1e4220bea7f9c42a6e4911002d00a21775d698e5",
+  "result": {
+    "accuracy": 0.8276553106212425,
+    "dataset": "BRCA1_gene",
+    "elapsed_seconds": 0.48,
+    "eligible_features": 568,
+    "evaluation_samples": 499,
+    "fitting_samples": 2004,
+    "macro_F1": 0.8055656265101476,
+    "model": "logistic",
+    "repeat": 5,
+    "retained_features": 568,
+    "seed": 20261214
+  }
+}

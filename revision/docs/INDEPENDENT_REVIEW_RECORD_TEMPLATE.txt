@@ -1,0 +1,15 @@
+Reviewer name:
+Reviewer role and independence from pipeline development:
+Date:
+Reviewed snapshot identifier:
+Snapshot-manifest SHA256:
+Operating system and software versions:
+Commands executed:
+Methods/code inspected:
+Checks performed and exact outputs reproduced:
+Discrepancies and resolution:
+Checks not performed (including model refitting, raw data and genomic kinship):
+Assessment of whether principal reported contrasts are supported:
+Reviewer confirmation:
+
+STATUS: NOT COMPLETED. This template is not evidence of an independent review.

@@ -1,0 +1,40 @@
+{
+  "status": "verified",
+  "contrasts": [
+    {
+      "model": "logistic",
+      "metric": "accuracy",
+      "difference": 0.03792415169660679,
+      "CI95_lower": 0.013806706114398489,
+      "CI95_upper": 0.06336704529348634
+    },
+    {
+      "model": "logistic",
+      "metric": "macro_F1",
+      "difference": 0.03783141136563317,
+      "CI95_lower": 0.0095550093543977,
+      "CI95_upper": 0.06652791698258685
+    },
+    {
+      "model": "xgboost",
+      "metric": "accuracy",
+      "difference": 0.05788423153692612,
+      "CI95_lower": 0.029821073558648048,
+      "CI95_upper": 0.0865214911516342
+    },
+    {
+      "model": "xgboost",
+      "metric": "macro_F1",
+      "difference": 0.06011334325951301,
+      "CI95_lower": 0.027568959060088893,
+      "CI95_upper": 0.09422441180836416
+    }
+  ],
+  "bootstrap_replicates": 10000,
+  "test_participants": 501,
+  "test_family_groups": 365,
+  "shared_weights_verified": true,
+  "original_prediction_metrics_and_saved_distributions_reproduced": true,
+  "models_refitted": 0,
+  "scope": "Original cohort-wide inventories, 877 versus 20943 predictors. Not count-matched or LD-controlled effects."
+}

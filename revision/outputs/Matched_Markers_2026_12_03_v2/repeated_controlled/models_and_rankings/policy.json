@@ -1,0 +1,44 @@
+{
+  "LD_group_SHAP": "Within each reference component, sum signed contributions of included panel members per participant/class, then average absolute values. Components may contain unmodelled members, be linked by chains, and differ across allocations.",
+  "SHAP": "Exact raw-margin native contributions, class/participant mean absolute importance; bias excluded. Margin additivity and probability reconstruction verified. Training-cover references vary.",
+  "classification": "Both logistic C=.1 and XGBoost depth3/250trees/lr.05/seed20261009 fit on outer training participants; test predictions only for same allocation. Frozen settings, no retuning.",
+  "cutoffs": "Fixed k5,10,20,50 if k<universe plus10%-of-universe floor with minimum1; positive importance only; record actual sizes, never pad zeros. Near-full top50of58 is a sensitivity result, not sufficient evidence of high stability.",
+  "draws_per_inventory_regime_repeat": 5,
+  "helpers": {
+    "brca_matched_markers.py": "3cdf2c796a0699a645b37d181c5e1e676b37a8423ecf3cd4d496a8dac18f9a11",
+    "prepare_repeated_controls.py": "235f0c1a6df54dd1e9dd072925a0d1c498cd40e657dffa77bf0c48efdb5e66af",
+    "run_ranking_controls.py": "45516fed219ea56ce5e802a6a7f436a2738ae17388c04ffba163fceeebb45f53"
+  },
+  "inference": "Jaccard and Nogueira descriptive stability within each fixed candidate/group universe. No list overlap between different panels or component identifiers across outer allocations. Summarise paired classification and stability contrasts within allocation first; repeats/panels/folds overlap and are not independent replications.",
+  "inputs": {
+    "repeat01/INPUTS_COMPLETE.json": "3b50674415fd7ec29c75e6c4a4a0881944de7bb4c6254ff58f9189e5be833587",
+    "repeat02/INPUTS_COMPLETE.json": "3331e773f6b6896736d761bfd548fba004d3c353e226e72ace25f22b4167d3da",
+    "repeat03/INPUTS_COMPLETE.json": "3d8277125b28496def244270baf167d5959a54af96afc033650df9fff97eb5ea",
+    "repeat04/INPUTS_COMPLETE.json": "54d63d5e83603035358f25ec55d2ba92d4b3a49a3529ad6c21fd0a9de7f363e8",
+    "repeat05/INPUTS_COMPLETE.json": "f9b188694ba7c1843d52e9b7d3fa1166da9386466dca061329d732c89e5d8018",
+    "repeat06/INPUTS_COMPLETE.json": "80542e7aa8af7722efe1cc2fbf8a22f5c44907ea4b28487ea765f335a651f8ba",
+    "repeat07/INPUTS_COMPLETE.json": "e744fca5d7ec26bbe23eeabf5fef19157e612d9629fb2bb27537021899c50d6f",
+    "repeat08/INPUTS_COMPLETE.json": "4ef78c460455d637af9f66f9bcbef4f8651238ec388ead439b9be3082e0af3aa",
+    "repeat09/INPUTS_COMPLETE.json": "6eaa5bf50a1f9439342b681536ba0cb57957dc4cc26a4c93fc7c5efc61b87f44",
+    "repeat10/INPUTS_COMPLETE.json": "8805d61a87eedc1a3e2929ef96c9a8ed6f2a504f0c3c2a70bc0c96ba54c6e1bd"
+  },
+  "limitations": "Conditional common eligibility from outer training and five inner fitting partitions; initial variant-type/cohort definition fixed. Pooled500kb LD pruning and reference1Mb r2>=.8 groups do not remove all LD or establish causal signals. Fixed originally developed hyperparameters; not external validation or fully nested tuning.",
+  "outer_repeats": 10,
+  "panel_plan_sha256": "0b89c3b15e2c0104e35f9d9710bf686c2e2459e66ce274725c091d02d07516db",
+  "panel_seed_rule": "20261250+10000*repeat+1000*regime_code+10*draw+inventory_code",
+  "panels": 450,
+  "preparation_complete_sha256": "d439bacfdc73b307f7f2622456a20b29e6dd2eab122f1a05fc11fcb8bd9814d4",
+  "quotas": {
+    "small": {
+      "BRCA1": 38,
+      "BRCA2": 20
+    },
+    "unpruned_large": {
+      "BRCA1": 529,
+      "BRCA2": 272
+    }
+  },
+  "rankings": "Five inner XGBoost refits per fixed candidate panel; same100 explanation participants for all repeats/fits; every member of their families excluded from fitting/test/LD. Fitting-only mean imputation and constant-feature removal; logistic fitting-only scaling.",
+  "scope": "Three regimes801 unpruned and58 unpruned/LD-pruned, all3 inventories,5 draws,10 allocations. Maximum2700 XGBoost fit references and450 additional outer logistic fits; identical panels reuse exact fitting checkpoints.",
+  "script_sha256": "4cc1b3b2e6529ea481b4af5aa436976e61ec5228762bf83558b3df3eb0a8cf44"
+}

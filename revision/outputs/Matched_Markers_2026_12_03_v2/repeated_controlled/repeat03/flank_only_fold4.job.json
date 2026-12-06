@@ -1,0 +1,8 @@
+{
+  "files": {
+    "flank_only_fold4.log": "63ed102781e09a814dabbd455b3102796c27296d1e62eb805f7f79cee69b8476",
+    "flank_only_fold4.prune.in": "c5d6d5eb853bb100af68c754c7488b55136a47ddc7b7b3469ce562a71a02f5f0",
+    "flank_only_fold4.prune.out": "990d4949ed0a1421069a1299d849ac7c9c0d0073762cf79f436e3adf66b63b75"
+  },
+  "policy_sha256": "d2bc17cbe5e4643db16d5431e7b2c15c79278913543ebcc495b22b557d921004"
+}

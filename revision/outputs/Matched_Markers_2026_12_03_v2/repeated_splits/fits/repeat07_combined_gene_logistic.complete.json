@@ -1,0 +1,20 @@
+{
+  "files": {
+    "repeat07_combined_gene_logistic.joblib": "07aa7f24752f7dc347586457d92934474c93896b8a7ee0a3822d96aef2e09245",
+    "repeat07_combined_gene_logistic_predictions.tsv": "119dae1285d9a4122686b2672319eb83ad488c5a486c5c30d5ba606096ad7ea4"
+  },
+  "policy_sha256": "2e70c564f1dfb92453e1181f1e4220bea7f9c42a6e4911002d00a21775d698e5",
+  "result": {
+    "accuracy": 0.8762475049900199,
+    "dataset": "combined_gene",
+    "elapsed_seconds": 0.53,
+    "eligible_features": 873,
+    "evaluation_samples": 501,
+    "fitting_samples": 2002,
+    "macro_F1": 0.8626139970850758,
+    "model": "logistic",
+    "repeat": 7,
+    "retained_features": 873,
+    "seed": 20261216
+  }
+}

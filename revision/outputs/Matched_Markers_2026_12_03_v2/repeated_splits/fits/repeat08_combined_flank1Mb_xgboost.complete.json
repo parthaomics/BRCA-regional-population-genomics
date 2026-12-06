@@ -1,0 +1,20 @@
+{
+  "files": {
+    "repeat08_combined_flank1Mb_xgboost.joblib": "9de95447021f0bc733cd9559c5162ec7b053177bea920e06d83088cc404811d5",
+    "repeat08_combined_flank1Mb_xgboost_predictions.tsv": "76c27a6edf26e7895732a7c39447301d406214ffdee5e2416dd942a73719c775"
+  },
+  "policy_sha256": "2e70c564f1dfb92453e1181f1e4220bea7f9c42a6e4911002d00a21775d698e5",
+  "result": {
+    "accuracy": 0.9301397205588823,
+    "dataset": "combined_flank1Mb",
+    "elapsed_seconds": 46.74,
+    "eligible_features": 20890,
+    "evaluation_samples": 501,
+    "fitting_samples": 2002,
+    "macro_F1": 0.9160681521253018,
+    "model": "xgboost",
+    "repeat": 8,
+    "retained_features": 20890,
+    "seed": 20261217
+  }
+}

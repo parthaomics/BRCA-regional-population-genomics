@@ -1,0 +1,23 @@
+{
+  "files": {
+    "BRCA2_gene_fold5_logistic.joblib": "2eff18ebab7c095cd274f332b0cb3e5388d25cc5dd91bbb9b11ff024214d3d75",
+    "BRCA2_gene_fold5_logistic_predictions.tsv": "e93fb52a07d053c5e1058ef46f395dfeb7801840cb4270c90f7cbc72554d0620"
+  },
+  "policy_sha256": "df0a6a9814bd9690d3dbd8987778080e08cb4c53f1bf5767e2dd1a6993039e34",
+  "result": {
+    "accuracy": 0.8204488778054863,
+    "accuracy_minus_original": -0.007481296758104716,
+    "dataset": "BRCA2_gene",
+    "elapsed_seconds": 0.2,
+    "eligible_features": 301,
+    "evaluation_samples": 401,
+    "fitting_samples": 1601,
+    "macro_F1": 0.7934682603904161,
+    "macro_F1_minus_original": -0.008560355105615258,
+    "model": "logistic",
+    "original_accuracy": 0.827930174563591,
+    "original_macro_F1": 0.8020286154960313,
+    "partition": "fold5",
+    "retained_features": 301
+  }
+}

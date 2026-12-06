@@ -1,0 +1,39 @@
+{
+  "LD": "Prune each inventory separately in each inner fitting partition at500kb/step1/r2=.2/order2. Common LD pool is intersection of five prune.in sets.",
+  "allocation": "Ten new population-stratified whole-family outer80/20 splits; inner5bins in each outer training set. They differ from completed full-cohort repeated splits and are not directly paired with them.",
+  "assignments_sha256": "2c867f4c4026c6721f6af8c590531b941e479057a4b6ceaf9bea498e1863da3b",
+  "assumptions": "Frozen original XGBoost depth3/250trees/lr.05/seed20261009. Preprocessing fitting-only. Same fixed explanation participants for all inner refits; training-cover SHAP references vary. Pooled LD does not ensure ancestry-specific independence or remove longer-range LD.",
+  "chance_and_lists": "Variant/group Jaccard and Nogueira correction within each fixed panel; top5/10/20/50 where feasible; no padding zero-importance features; actual selection sizes recorded; no independent-fold tests.",
+  "excluded_families_sha256": "bdecdebb99b390f5cb31c1affb23d94c7ea92a676f89a165e376dfb41331e225",
+  "export_manifests": {
+    "BRCA1": "50104169c3e6c5e02930e5968e6df3feab1a711c5c2867acb7e55701bbb38f33",
+    "BRCA2": "9dacaf63ffd4c6ad569a2ea4006d94f47c5c38552afdf31c890c7f89e7769f3d"
+  },
+  "filtering": "Pre-MAF candidates: each outer training and each of its five inner fitting partitions use called-genotype MAF>=.01 and variant missingness<=.05. Common eligibility is intersection of all six masks. Outer test/explanation genotypes never select eligibility.",
+  "fixed_explanation_sha256": "cc91019b997ee521a5ac1adea4bcb98faf0e358524108f5b5ec35642825de998",
+  "helpers": {
+    "brca_matched_markers.py": "3cdf2c796a0699a645b37d181c5e1e676b37a8423ecf3cd4d496a8dac18f9a11",
+    "run_repeated_splits.py": "0c7493626b5d54aea3adc214f21f9e2b193c17366cab5f79b221dcfb073522c1",
+    "run_training_ascertainment.py": "5e1cdc7b6d5fdd77cdc81ab88d199bf3393b78b37dd10af7d43d40da7bde848f"
+  },
+  "inner_seed_rule": "20261230+repeat",
+  "original_split_sha256": "9a66f09e2e57eb6179b5b583c31618dc74cfd75c111d76083a2837afc4c7e56b",
+  "outer_seeds": [
+    20261210,
+    20261211,
+    20261212,
+    20261213,
+    20261214,
+    20261215,
+    20261216,
+    20261217,
+    20261218,
+    20261219
+  ],
+  "planned_fitting": "5 random panels per inventory per regime per allocation; three regimes(unpruned-large,unpruned-small,LD-small); frozen XGBoost settings. Five inner refits for ranking plus one outer-training fit for paired test classification:2700 fit references before duplicate reuse.",
+  "population": "2366 participants in1722 documented families after globally excluding137 members of100 explanation families; fixed explanation100 balanced across super-populations.",
+  "quotas": "For each branch, choose largest common fraction of original579:298 locus quotas feasible across all10 repeats and3inventories. Large unpruned branch capped at877. LD-derived small quota also used for an unpruned-small control. Match counts across all repetitions; quota depends only on training-derived eligibility/LD.",
+  "reference_groups": "Per-allocation pooled LD reference from outer training only: unphased r2>=.8 within1Mb among common eligible variants. Interpretation by connected component; reference may use inner validation genotypes, but never outer test or explanation. No cross-allocation component-identity overlap claim.",
+  "scope": "Conditional within-cohort repeated sensitivity, not external validation or nested retuning. Common universes chosen using multiple inner partitions are for descriptive fixed-panel stability; do not present inner performance as unbiased model-selection evaluation.",
+  "script_sha256": "235f0c1a6df54dd1e9dd072925a0d1c498cd40e657dffa77bf0c48efdb5e66af"
+}

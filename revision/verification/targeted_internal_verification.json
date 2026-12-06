@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "fit_references": 3150,
+  "unique_prediction_files": 3150,
+  "stability_conditions": 4450,
+  "scope": "Internal numerical recalculation from packaged predictions and ranked identifiers. Does not rerun fitting, SHAP, bootstrap intervals or raw genotypes; not independent reviewer verification."
+}

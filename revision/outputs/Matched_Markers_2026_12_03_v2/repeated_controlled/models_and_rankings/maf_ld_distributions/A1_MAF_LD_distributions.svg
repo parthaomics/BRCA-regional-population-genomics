@@ -1,0 +1,488 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="720" height="850" preserveAspectRatio="xMinYMin meet" viewBox="0 0 720 850" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="720" height="850"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-850)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="40" y="818" style="font-family: Helvetica-Bold; font-size: 16px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1636) scale(1,-1)">Matched-panel allele-frequency and LD distributions</text>
+			<path d="M 45,790 L 69,790 Z" style="stroke: rgb(0%,44%,69%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="75" y="786" style="font-family: Helvetica; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1572) scale(1,-1)">Gene boundaries</text>
+			<path d="M 260,790 L 284,790 Z" style="stroke: rgb(83%,36%,0%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="290" y="786" style="font-family: Helvetica; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1572) scale(1,-1)">Extended regions</text>
+			<path d="M 475,790 L 499,790 Z" style="stroke: rgb(0%,61%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="505" y="786" style="font-family: Helvetica; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1572) scale(1,-1)">Flank-only</text>
+			<text x="30" y="740" style="font-family: Helvetica-Bold; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1480) scale(1,-1)">a</text>
+			<text x="50" y="740" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1480) scale(1,-1)">Unpruned: 801 variants</text>
+			<text x="50" y="724" style="font-family: Helvetica; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1448) scale(1,-1)">Cumulative proportion</text>
+			<g transform="">
+				<g transform="">
+					<g transform="">
+						<path d="M 50,580 L 310,580 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<path d="M 50,580 L 50,575 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 102,580 L 102,575 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 154,580 L 154,575 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 206,580 L 206,575 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 258,580 L 258,575 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 310,580 L 310,575 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<g transform=" matrix(1,0,0,1,50,575)">
+							<text x="-5.0" y="-8.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-16) scale(1,-1)">0.0</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,102,575)">
+							<text x="-5.0" y="-8.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-16) scale(1,-1)">0.1</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,154,575)">
+							<text x="-5.0" y="-8.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-16) scale(1,-1)">0.2</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,206,575)">
+							<text x="-5.0" y="-8.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-16) scale(1,-1)">0.3</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,258,575)">
+							<text x="-5.0" y="-8.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-16) scale(1,-1)">0.4</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,310,575)">
+							<text x="-5.0" y="-8.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-16) scale(1,-1)">0.5</text>
+						</g>
+					</g>
+				</g>
+				<g transform="">
+					<g transform="">
+						<path d="M 50,580 L 50,710 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<path d="M 50,580 L 45,580 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 50,606 L 45,606 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 50,632 L 45,632 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 50,658 L 45,658 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 50,684 L 45,684 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 50,710 L 45,710 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<g transform=" matrix(1,0,0,1,45,580)">
+							<text x="-10.0" y="-3.2" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-6) scale(1,-1)">0.0</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,45,606)">
+							<text x="-10.0" y="-3.2" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-6) scale(1,-1)">0.2</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,45,632)">
+							<text x="-10.0" y="-3.2" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-6) scale(1,-1)">0.4</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,45,658)">
+							<text x="-10.0" y="-3.2" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-6) scale(1,-1)">0.6</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,45,684)">
+							<text x="-10.0" y="-3.2" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-6) scale(1,-1)">0.8</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,45,710)">
+							<text x="-10.0" y="-3.2" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-6) scale(1,-1)">1.0</text>
+						</g>
+					</g>
+				</g>
+				<g transform="">
+					<polyline points="50 580, 52.6 580, 55.2 580, 57.8 592.9935, 60.4 607.6846, 63 613.4884, 65.6 616.4747, 68.2 619.4739, 70.8 621.0352, 73.4 624.2909, 76 626.3618, 78.6 627.1051, 81.2 628.0627, 83.8 629.3578, 86.4 631.6916, 89 636.6385, 91.6 638.7223, 94.2 639.1605, 96.8 639.2806, 99.4 639.2969, 102 639.6929, 104.6 640.0759, 107.2 640.433, 109.8 640.6245, 112.4 642.3935, 115 643.0492, 117.6 643.3024, 120.2 643.7698, 122.8 644.0262, 125.4 644.2177, 128 645.2727, 130.6 646.8307, 133.2 647.6617, 135.8 648.2297, 138.4 649.2814, 141 649.9533, 143.6 650.3915, 146.2 651.1316, 148.8 651.9398, 151.4 652.6085, 154 653.1895, 156.6 653.777, 159.2 655.0624, 161.8 655.9291, 164.4 656.3154, 167 657.3443, 169.6 658.9608, 172.2 659.808, 174.8 660.1813, 177.4 660.6844, 180 661.2816, 182.6 661.9276, 185.2 662.5443, 187.8 662.9923, 190.4 664.1089, 193 664.6931, 195.6 664.8035, 198.2 664.9528, 200.8 665.0469, 203.4 665.1865, 206 665.3553, 208.6 665.602, 211.2 665.7578, 213.8 666.0889, 216.4 666.5011, 219 668.5006, 221.6 669.5913, 224.2 676.0896, 226.8 678.1833, 229.4 681.7798, 232 687.5218, 234.6 693.0335, 237.2 695.6075, 239.8 695.9223, 242.4 695.9386, 245 695.971, 247.6 696.1333, 250.2 696.2112, 252.8 696.2762, 255.4 696.2924, 258 696.3865, 260.6 696.5456, 263.2 696.6851, 265.8 696.8377, 268.4 697.2272, 271 697.6719, 273.6 698.0387, 276.2 698.2886, 278.8 698.5775, 281.4 698.8015, 284 699.5026, 286.6 700.7588, 289.2 701.4924, 291.8 702.1448, 294.4 702.8265, 297 703.4075, 299.6 703.8554, 302.2 704.6474, 304.8 706.1049, 307.4 707.6207, 310 710" style="stroke: rgb(0%,44%,69%); stroke-linecap: round; stroke-width: 1.8; fill: None; fill-rule: evenodd;"/>
+					<polyline points="50 580, 52.6 580, 55.2 580, 57.8 596.4277, 60.4 609.7685, 63 618.2437, 65.6 623.8916, 68.2 628.6794, 70.8 632.2564, 73.4 635.4245, 76 638.5958, 78.6 641.6697, 81.2 643.7243, 83.8 645.6395, 86.4 647.4604, 89 649.1094, 91.6 650.6642, 94.2 651.8002, 96.8 653.024, 99.4 654.3191, 102 655.5785, 104.6 656.9223, 107.2 658.1363, 109.8 658.9251, 112.4 659.7041, 115 660.5383, 117.6 661.1843, 120.2 661.9958, 122.8 662.8462, 125.4 663.5765, 128 664.4854, 130.6 665.3618, 133.2 665.9655, 135.8 666.6342, 138.4 667.2704, 141 667.9099, 143.6 668.835, 146.2 669.5004, 148.8 670.3119, 151.4 671.1169, 154 671.8212, 156.6 672.4444, 159.2 673.1683, 161.8 673.9765, 164.4 674.7848, 167 675.4891, 169.6 676.2682, 172.2 677.0959, 174.8 677.9139, 177.4 678.6507, 180 679.235, 182.6 679.9393, 185.2 680.4846, 187.8 680.9456, 190.4 681.439, 193 682.033, 195.6 682.6075, 198.2 683.2404, 200.8 684.0097, 203.4 684.7076, 206 685.3471, 208.6 686.0287, 211.2 686.6487, 213.8 687.22, 216.4 687.8562, 219 688.5605, 221.6 689.2227, 224.2 690.6347, 226.8 691.3975, 229.4 692.3843, 232 693.3743, 234.6 694.5039, 237.2 695.364, 239.8 695.9938, 242.4 696.5748, 245 697.1623, 247.6 697.6005, 250.2 698.1361, 252.8 698.6814, 255.4 699.3176, 258 699.8272, 260.6 700.2881, 263.2 700.8367, 265.8 701.3366, 268.4 701.8202, 271 702.3363, 273.6 702.8654, 276.2 703.4042, 278.8 703.8717, 281.4 704.2385, 284 704.5468, 286.6 705.0045, 289.2 705.4265, 291.8 705.8744, 294.4 706.2639, 297 706.767, 299.6 707.3838, 302.2 708.1401, 304.8 708.8444, 307.4 709.3833, 310 710" style="stroke: rgb(83%,36%,0%); stroke-linecap: round; stroke-width: 1.8; fill: None; fill-rule: evenodd;"/>
+					<polyline points="50 580, 52.6 580, 55.2 580, 57.8 596.4569, 60.4 608.9928, 63 617.9516, 65.6 623.9988, 68.2 628.7184, 70.8 632.5875, 73.4 635.6322, 76 638.625, 78.6 642.0137, 81.2 644.0197, 83.8 646.0971, 86.4 647.7266, 89 649.3366, 91.6 650.966, 94.2 652.0924, 96.8 653.3583, 99.4 654.6794, 102 656.1044, 104.6 657.4352, 107.2 658.5518, 109.8 659.3438, 112.4 660.1164, 115 660.9798, 117.6 661.6257, 120.2 662.4729, 122.8 663.4207, 125.4 664.177, 128 665.0956, 130.6 666.037, 133.2 666.7024, 135.8 667.4165, 138.4 668.1208, 141 668.8901, 143.6 669.6497, 146.2 670.4027, 148.8 671.2434, 151.4 672.0387, 154 672.7561, 156.6 673.4539, 159.2 674.1064, 161.8 674.9308, 164.4 675.8137, 167 676.4434, 169.6 677.2419, 172.2 678.1605, 174.8 679.0077, 177.4 679.7803, 180 680.3645, 182.6 680.978, 185.2 681.5136, 187.8 682.0427, 190.4 682.5361, 193 683.182, 195.6 683.6981, 198.2 684.2824, 200.8 685.0484, 203.4 685.782, 206 686.363, 208.6 687.0577, 211.2 687.7296, 213.8 688.3203, 216.4 689.0345, 219 689.622, 221.6 690.2517, 224.2 691.3326, 226.8 692.0954, 229.4 692.79, 232 693.4879, 234.6 694.3805, 237.2 695.0687, 239.8 695.6821, 242.4 696.2534, 245 696.8864, 247.6 697.3733, 250.2 697.805, 252.8 698.36, 255.4 698.9605, 258 699.4442, 260.6 699.9895, 263.2 700.5348, 265.8 701.0542, 268.4 701.5605, 271 702.0507, 273.6 702.6057, 276.2 703.2322, 278.8 703.7678, 281.4 704.1378, 284 704.4884, 286.6 704.9136, 289.2 705.3778, 291.8 705.7413, 294.4 706.1925, 297 706.7865, 299.6 707.4584, 302.2 708.2894, 304.8 709.0262, 307.4 709.5196, 310 710" style="stroke: rgb(0%,61%,45%); stroke-linecap: round; stroke-width: 1.8; fill: None; fill-rule: evenodd;"/>
+				</g>
+			</g>
+			<text x="131.095" y="550" style="font-family: Helvetica; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1100) scale(1,-1)">Minor allele frequency</text>
+			<text x="380" y="740" style="font-family: Helvetica-Bold; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1480) scale(1,-1)">b</text>
+			<text x="400" y="740" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1480) scale(1,-1)">Unpruned: 801 variants</text>
+			<text x="400" y="724" style="font-family: Helvetica; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1448) scale(1,-1)">Cumulative proportion</text>
+			<g transform="">
+				<g transform="">
+					<g transform="">
+						<path d="M 400,580 L 660,580 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<path d="M 400,580 L 400,575 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 452,580 L 452,575 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 504,580 L 504,575 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 556,580 L 556,575 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 608,580 L 608,575 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 660,580 L 660,575 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<g transform=" matrix(1,0,0,1,400,575)">
+							<text x="-5.0" y="-8.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-16) scale(1,-1)">0.0</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,452,575)">
+							<text x="-5.0" y="-8.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-16) scale(1,-1)">0.2</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,504,575)">
+							<text x="-5.0" y="-8.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-16) scale(1,-1)">0.4</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,556,575)">
+							<text x="-5.0" y="-8.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-16) scale(1,-1)">0.6</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,608,575)">
+							<text x="-5.0" y="-8.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-16) scale(1,-1)">0.8</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,660,575)">
+							<text x="-5.0" y="-8.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-16) scale(1,-1)">1.0</text>
+						</g>
+					</g>
+				</g>
+				<g transform="">
+					<g transform="">
+						<path d="M 400,580 L 400,710 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<path d="M 400,580 L 395,580 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 400,606 L 395,606 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 400,632 L 395,632 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 400,658 L 395,658 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 400,684 L 395,684 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 400,710 L 395,710 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<g transform=" matrix(1,0,0,1,395,580)">
+							<text x="-10.0" y="-3.2" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-6) scale(1,-1)">0.0</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,395,606)">
+							<text x="-10.0" y="-3.2" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-6) scale(1,-1)">0.2</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,395,632)">
+							<text x="-10.0" y="-3.2" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-6) scale(1,-1)">0.4</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,395,658)">
+							<text x="-10.0" y="-3.2" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-6) scale(1,-1)">0.6</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,395,684)">
+							<text x="-10.0" y="-3.2" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-6) scale(1,-1)">0.8</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,395,710)">
+							<text x="-10.0" y="-3.2" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-6) scale(1,-1)">1.0</text>
+						</g>
+					</g>
+				</g>
+				<g transform="">
+					<polyline points="400 580, 402.6 622.5343, 405.2 642.2394, 407.8 651.9723, 410.4 658.9442, 413 661.7512, 415.6 664.1518, 418.2 666.486, 420.8 668.4559, 423.4 670.8973, 426 672.6292, 428.6 674.3048, 431.2 675.7172, 433.8 676.4612, 436.4 677.1106, 439 677.771, 441.6 678.3191, 444.2 678.7887, 446.8 679.2546, 449.4 679.7315, 452 680.217, 454.6 680.6509, 457.2 681.058, 459.8 681.4199, 462.4 681.8235, 465 682.283, 467.6 682.8718, 470.2 683.416, 472.8 683.8307, 475.4 684.2053, 478 684.7218, 480.6 685.4456, 483.2 686.0402, 485.8 686.4048, 488.4 686.6439, 491 686.9412, 493.6 687.1841, 496.2 687.5065, 498.8 688.0708, 501.4 688.486, 504 688.6658, 506.6 688.9223, 509.2 689.1724, 511.8 689.5362, 514.4 690.0783, 517 690.7382, 519.6 690.9872, 522.2 691.1199, 524.8 691.2458, 527.4 691.3255, 530 691.3859, 532.6 691.4406, 535.2 691.5182, 537.8 691.5912, 540.4 691.6889, 543 691.7915, 545.6 691.8594, 548.2 691.9198, 550.8 691.9899, 553.4 692.0669, 556 692.1671, 558.6 692.2446, 561.2 692.3543, 563.8 692.4841, 566.4 692.5663, 569 692.6459, 571.6 692.73, 574.2 692.8471, 576.8 692.9862, 579.4 693.1264, 582 693.2524, 584.6 693.3493, 587.2 693.4894, 589.8 693.6093, 592.4 693.7349, 595 693.8523, 597.6 693.987, 600.2 694.1607, 602.8 694.325, 605.4 694.4871, 608 694.6768, 610.6 694.8936, 613.2 695.1349, 615.8 695.3894, 618.4 695.7019, 621 695.9824, 623.6 696.1798, 626.2 696.6252, 628.8 697.4606, 631.4 698.0083, 634 698.4473, 636.6 699.4869, 639.2 701.4133, 641.8 702.5396, 644.4 702.9637, 647 703.601, 649.6 704.4959, 652.2 704.8557, 654.8 705.3698, 657.4 706.8517, 660 710" style="stroke: rgb(0%,44%,69%); stroke-linecap: round; stroke-width: 1.8; fill: None; fill-rule: evenodd;"/>
+					<polyline points="400 580, 402.6 661.2208, 405.2 677.7736, 407.8 686.061, 410.4 691.125, 413 694.5078, 415.6 696.9058, 418.2 698.6432, 420.8 699.971, 423.4 701.0078, 426 701.8539, 428.6 702.541, 431.2 703.1195, 433.8 703.6124, 436.4 704.059, 439 704.4547, 441.6 704.8009, 444.2 705.099, 446.8 705.3704, 449.4 705.6088, 452 705.8284, 454.6 706.0235, 457.2 706.1975, 459.8 706.3498, 462.4 706.4965, 465 706.6307, 467.6 706.7595, 470.2 706.8737, 472.8 706.9727, 475.4 707.0638, 478 707.1581, 480.6 707.2501, 483.2 707.3411, 485.8 707.416, 488.4 707.4893, 491 707.5543, 493.6 707.6206, 496.2 707.6904, 498.8 707.7584, 501.4 707.8163, 504 707.8696, 506.6 707.9256, 509.2 707.9809, 511.8 708.0361, 514.4 708.0894, 517 708.1417, 519.6 708.1855, 522.2 708.2217, 524.8 708.2557, 527.4 708.2876, 530 708.3203, 532.6 708.3544, 535.2 708.3858, 537.8 708.4183, 540.4 708.4487, 543 708.4772, 545.6 708.5048, 548.2 708.5333, 550.8 708.5607, 553.4 708.5846, 556 708.6132, 558.6 708.6415, 561.2 708.6675, 563.8 708.694, 566.4 708.7206, 569 708.7472, 571.6 708.7717, 574.2 708.7966, 576.8 708.8207, 579.4 708.8448, 582 708.8713, 584.6 708.896, 587.2 708.9219, 589.8 708.9458, 592.4 708.9712, 595 708.9951, 597.6 709.0192, 600.2 709.0445, 602.8 709.0685, 605.4 709.0954, 608 709.1224, 610.6 709.1454, 613.2 709.1708, 615.8 709.1951, 618.4 709.2213, 621 709.2469, 623.6 709.2776, 626.2 709.3189, 628.8 709.358, 631.4 709.3908, 634 709.4308, 636.6 709.4915, 639.2 709.5663, 641.8 709.6146, 644.4 709.6482, 647 709.6919, 649.6 709.7349, 652.2 709.7758, 654.8 709.8172, 657.4 709.8853, 660 710" style="stroke: rgb(83%,36%,0%); stroke-linecap: round; stroke-width: 1.8; fill: None; fill-rule: evenodd;"/>
+					<polyline points="400 580.0001, 402.6 662.1916, 405.2 678.4711, 407.8 686.6999, 410.4 691.7656, 413 695.1635, 415.6 697.5365, 418.2 699.2352, 420.8 700.5277, 423.4 701.5427, 426 702.3562, 428.6 703.0281, 431.2 703.5853, 433.8 704.0747, 436.4 704.5289, 439 704.9239, 441.6 705.2736, 444.2 705.5693, 446.8 705.8419, 449.4 706.0862, 452 706.308, 454.6 706.5009, 457.2 706.6759, 459.8 706.8218, 462.4 706.9602, 465 707.0875, 467.6 707.2031, 470.2 707.3121, 472.8 707.4091, 475.4 707.4964, 478 707.5819, 480.6 707.6616, 483.2 707.7404, 485.8 707.8158, 488.4 707.8843, 491 707.9515, 493.6 708.0109, 496.2 708.0738, 498.8 708.1336, 501.4 708.1881, 504 708.2377, 506.6 708.2888, 509.2 708.3378, 511.8 708.3873, 514.4 708.4325, 517 708.4779, 519.6 708.5213, 522.2 708.5598, 524.8 708.5953, 527.4 708.63, 530 708.6627, 532.6 708.6947, 535.2 708.7261, 537.8 708.7574, 540.4 708.7854, 543 708.8168, 545.6 708.8476, 548.2 708.876, 550.8 708.9032, 553.4 708.9296, 556 708.9554, 558.6 708.9811, 561.2 709.0064, 563.8 709.0316, 566.4 709.0591, 569 709.0829, 571.6 709.1094, 574.2 709.1339, 576.8 709.1575, 579.4 709.1813, 582 709.2074, 584.6 709.232, 587.2 709.2549, 589.8 709.2756, 592.4 709.2981, 595 709.3204, 597.6 709.3421, 600.2 709.361, 602.8 709.3816, 605.4 709.4018, 608 709.4247, 610.6 709.4473, 613.2 709.4674, 615.8 709.487, 618.4 709.506, 621 709.53, 623.6 709.5545, 626.2 709.5798, 628.8 709.6017, 631.4 709.6215, 634 709.6427, 636.6 709.6748, 639.2 709.7125, 641.8 709.7408, 644.4 709.7631, 647 709.7853, 649.6 709.8097, 652.2 709.8354, 654.8 709.8678, 657.4 709.9042, 660 710" style="stroke: rgb(0%,61%,45%); stroke-linecap: round; stroke-width: 1.8; fill: None; fill-rule: evenodd;"/>
+				</g>
+			</g>
+			<text x="474.425" y="550" style="font-family: Helvetica; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1100) scale(1,-1)">Genotype LD (r-squared)</text>
+			<text x="30" y="505" style="font-family: Helvetica-Bold; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1010) scale(1,-1)">c</text>
+			<text x="50" y="505" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1010) scale(1,-1)">Unpruned: 58 variants</text>
+			<text x="50" y="489" style="font-family: Helvetica; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,978) scale(1,-1)">Cumulative proportion</text>
+			<g transform="">
+				<g transform="">
+					<g transform="">
+						<path d="M 50,345 L 310,345 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<path d="M 50,345 L 50,340 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 102,345 L 102,340 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 154,345 L 154,340 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 206,345 L 206,340 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 258,345 L 258,340 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 310,345 L 310,340 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<g transform=" matrix(1,0,0,1,50,340)">
+							<text x="-5.0" y="-8.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-16) scale(1,-1)">0.0</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,102,340)">
+							<text x="-5.0" y="-8.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-16) scale(1,-1)">0.1</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,154,340)">
+							<text x="-5.0" y="-8.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-16) scale(1,-1)">0.2</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,206,340)">
+							<text x="-5.0" y="-8.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-16) scale(1,-1)">0.3</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,258,340)">
+							<text x="-5.0" y="-8.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-16) scale(1,-1)">0.4</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,310,340)">
+							<text x="-5.0" y="-8.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-16) scale(1,-1)">0.5</text>
+						</g>
+					</g>
+				</g>
+				<g transform="">
+					<g transform="">
+						<path d="M 50,345 L 50,475 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<path d="M 50,345 L 45,345 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 50,371 L 45,371 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 50,397 L 45,397 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 50,423 L 45,423 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 50,449 L 45,449 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 50,475 L 45,475 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<g transform=" matrix(1,0,0,1,45,345)">
+							<text x="-10.0" y="-3.2" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-6) scale(1,-1)">0.0</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,45,371)">
+							<text x="-10.0" y="-3.2" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-6) scale(1,-1)">0.2</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,45,397)">
+							<text x="-10.0" y="-3.2" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-6) scale(1,-1)">0.4</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,45,423)">
+							<text x="-10.0" y="-3.2" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-6) scale(1,-1)">0.6</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,45,449)">
+							<text x="-10.0" y="-3.2" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-6) scale(1,-1)">0.8</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,45,475)">
+							<text x="-10.0" y="-3.2" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-6) scale(1,-1)">1.0</text>
+						</g>
+					</g>
+				</g>
+				<g transform="">
+					<polyline points="50 345, 52.6 345, 55.2 345, 57.8 358.6276, 60.4 372.7034, 63 378.9345, 65.6 381.4, 68.2 384.1345, 70.8 385.4345, 73.4 389.1552, 76 391.0379, 78.6 391.6207, 81.2 392.6966, 83.8 393.9069, 86.4 396.3724, 89 402.1103, 91.6 404.1724, 94.2 404.3517, 96.8 404.5759, 99.4 404.5759, 102 404.9793, 104.6 405.4276, 107.2 405.6966, 109.8 405.7862, 112.4 407.1759, 115 407.9379, 117.6 408.2517, 120.2 408.5655, 122.8 408.6552, 125.4 409.0138, 128 409.9552, 130.6 410.8966, 133.2 411.4793, 135.8 412.0621, 138.4 413.1828, 141 413.9, 143.6 414.3931, 146.2 415.2448, 148.8 415.9172, 151.4 416.6345, 154 417.4862, 156.6 417.8897, 159.2 418.6517, 161.8 419.5034, 164.4 419.8621, 167 420.8931, 169.6 422.5966, 172.2 423.4483, 174.8 423.9414, 177.4 424.4345, 180 424.9724, 182.6 425.6448, 185.2 426.4517, 187.8 426.9448, 190.4 427.8862, 193 428.4241, 195.6 428.4241, 198.2 428.5586, 200.8 428.5586, 203.4 428.9172, 206 429.1414, 208.6 429.4103, 211.2 429.6345, 213.8 429.9931, 216.4 430.3966, 219 431.7862, 221.6 432.8621, 224.2 440.0793, 226.8 442.2759, 229.4 446.3552, 232 451.6897, 234.6 457.5621, 237.2 460.5207, 239.8 460.8793, 242.4 460.969, 245 460.969, 247.6 461.0586, 250.2 461.1483, 252.8 461.1931, 255.4 461.1931, 258 461.2828, 260.6 461.5966, 263.2 461.8207, 265.8 461.9552, 268.4 462.3586, 271 462.8517, 273.6 463.1655, 276.2 463.3448, 278.8 463.6138, 281.4 463.8379, 284 464.1517, 286.6 465.3621, 289.2 465.9448, 291.8 466.6621, 294.4 467.4241, 297 467.9172, 299.6 468.4552, 302.2 469.1724, 304.8 470.7414, 307.4 472.131, 310 475" style="stroke: rgb(0%,44%,69%); stroke-linecap: round; stroke-width: 1.8; fill: None; fill-rule: evenodd;"/>
+					<polyline points="50 345, 52.6 345, 55.2 345, 57.8 361.8103, 60.4 374.4517, 63 382.5207, 65.6 388.3931, 68.2 393.2345, 70.8 397.1345, 73.4 400.2724, 76 403.2759, 78.6 406.5483, 81.2 408.969, 83.8 410.6724, 86.4 412.869, 89 414.6172, 91.6 415.8724, 94.2 417.0379, 96.8 418.2034, 99.4 419.5931, 102 420.8034, 104.6 422.1034, 107.2 423.2241, 109.8 423.9862, 112.4 424.7483, 115 425.4655, 117.6 426.0483, 120.2 426.9, 122.8 427.5276, 125.4 428.2, 128 429.231, 130.6 430.1724, 133.2 430.7552, 135.8 431.2483, 138.4 431.6966, 141 432.369, 143.6 433.1759, 146.2 433.669, 148.8 434.5207, 151.4 435.5966, 154 436.5828, 156.6 437.1655, 159.2 438.2414, 161.8 439.2276, 164.4 440.0345, 167 440.3034, 169.6 441.0207, 172.2 441.9172, 174.8 442.769, 177.4 443.5759, 180 444.1586, 182.6 444.7414, 185.2 445.3241, 187.8 445.7276, 190.4 446.0414, 193 446.6241, 195.6 446.9379, 198.2 447.6552, 200.8 448.5966, 203.4 449.5379, 206 449.8966, 208.6 450.6586, 211.2 451.331, 213.8 451.9586, 216.4 452.631, 219 453.3483, 221.6 454.0655, 224.2 455.5, 226.8 456.4414, 229.4 457.3828, 232 458.1, 234.6 459.2655, 237.2 460.2966, 239.8 460.8793, 242.4 461.5517, 245 462.0897, 247.6 462.8517, 250.2 463.3, 252.8 463.8379, 255.4 464.5103, 258 465.1828, 260.6 465.7207, 263.2 466.0793, 265.8 466.3483, 268.4 466.8862, 271 467.3793, 273.6 467.8724, 276.2 468.5, 278.8 468.9034, 281.4 469.3069, 284 469.4862, 286.6 470.2034, 289.2 470.6517, 291.8 471.0552, 294.4 471.4586, 297 471.9966, 299.6 472.6241, 302.2 473.3414, 304.8 473.7448, 307.4 474.6414, 310 475" style="stroke: rgb(83%,36%,0%); stroke-linecap: round; stroke-width: 1.8; fill: None; fill-rule: evenodd;"/>
+					<polyline points="50 345, 52.6 345, 55.2 345, 57.8 361.4966, 60.4 372.8828, 63 381.5345, 65.6 387.7655, 68.2 392.3828, 70.8 396.7759, 73.4 399.9586, 76 403.6793, 78.6 406.9517, 81.2 408.8793, 83.8 411.569, 86.4 413.4517, 89 415.1552, 91.6 416.6793, 94.2 417.531, 96.8 419.0552, 99.4 420.2655, 102 421.6552, 104.6 422.9103, 107.2 424.1655, 109.8 425.0621, 112.4 425.7345, 115 426.5414, 117.6 427.169, 120.2 428.2897, 122.8 429.7241, 125.4 430.531, 128 431.5172, 130.6 432.6828, 133.2 433.0414, 135.8 433.4448, 138.4 434.2517, 141 434.8793, 143.6 435.5517, 146.2 436.5379, 148.8 436.8517, 151.4 437.9276, 154 438.5552, 156.6 439.4069, 159.2 440.169, 161.8 440.6172, 164.4 441.1103, 167 441.6483, 169.6 442.4103, 172.2 443.6655, 174.8 444.4724, 177.4 445.369, 180 446.0414, 182.6 446.7586, 185.2 447.3862, 187.8 448.1483, 190.4 448.5069, 193 449, 195.6 449.7621, 198.2 450.2103, 200.8 451.4655, 203.4 451.9138, 206 452.5862, 208.6 452.9448, 211.2 453.5276, 213.8 453.8862, 216.4 454.5138, 219 454.7828, 221.6 455.4103, 224.2 456.2172, 226.8 457.069, 229.4 457.7862, 232 458.3241, 234.6 459.0862, 237.2 459.8034, 239.8 460.2966, 242.4 461.0586, 245 461.5966, 247.6 462.1793, 250.2 462.5828, 252.8 463.1655, 255.4 464.0172, 258 464.4207, 260.6 464.9586, 263.2 465.2724, 265.8 465.7655, 268.4 466.1241, 271 466.8862, 273.6 467.6483, 276.2 468.1862, 278.8 468.5897, 281.4 468.8586, 284 469.3517, 286.6 469.8448, 289.2 470.3828, 291.8 470.7414, 294.4 471.2345, 297 471.7276, 299.6 472.2207, 302.2 472.9828, 304.8 473.7448, 307.4 474.3276, 310 475" style="stroke: rgb(0%,61%,45%); stroke-linecap: round; stroke-width: 1.8; fill: None; fill-rule: evenodd;"/>
+				</g>
+			</g>
+			<text x="131.095" y="315" style="font-family: Helvetica; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,630) scale(1,-1)">Minor allele frequency</text>
+			<text x="380" y="505" style="font-family: Helvetica-Bold; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1010) scale(1,-1)">d</text>
+			<text x="400" y="505" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1010) scale(1,-1)">Unpruned: 58 variants</text>
+			<text x="400" y="489" style="font-family: Helvetica; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,978) scale(1,-1)">Cumulative proportion</text>
+			<g transform="">
+				<g transform="">
+					<g transform="">
+						<path d="M 400,345 L 660,345 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<path d="M 400,345 L 400,340 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 452,345 L 452,340 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 504,345 L 504,340 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 556,345 L 556,340 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 608,345 L 608,340 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 660,345 L 660,340 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<g transform=" matrix(1,0,0,1,400,340)">
+							<text x="-5.0" y="-8.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-16) scale(1,-1)">0.0</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,452,340)">
+							<text x="-5.0" y="-8.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-16) scale(1,-1)">0.2</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,504,340)">
+							<text x="-5.0" y="-8.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-16) scale(1,-1)">0.4</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,556,340)">
+							<text x="-5.0" y="-8.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-16) scale(1,-1)">0.6</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,608,340)">
+							<text x="-5.0" y="-8.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-16) scale(1,-1)">0.8</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,660,340)">
+							<text x="-5.0" y="-8.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-16) scale(1,-1)">1.0</text>
+						</g>
+					</g>
+				</g>
+				<g transform="">
+					<g transform="">
+						<path d="M 400,345 L 400,475 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<path d="M 400,345 L 395,345 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 400,371 L 395,371 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 400,397 L 395,397 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 400,423 L 395,423 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 400,449 L 395,449 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 400,475 L 395,475 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<g transform=" matrix(1,0,0,1,395,345)">
+							<text x="-10.0" y="-3.2" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-6) scale(1,-1)">0.0</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,395,371)">
+							<text x="-10.0" y="-3.2" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-6) scale(1,-1)">0.2</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,395,397)">
+							<text x="-10.0" y="-3.2" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-6) scale(1,-1)">0.4</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,395,423)">
+							<text x="-10.0" y="-3.2" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-6) scale(1,-1)">0.6</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,395,449)">
+							<text x="-10.0" y="-3.2" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-6) scale(1,-1)">0.8</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,395,475)">
+							<text x="-10.0" y="-3.2" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-6) scale(1,-1)">1.0</text>
+						</g>
+					</g>
+				</g>
+				<g transform="">
+					<polyline points="400 345, 402.6 385.9274, 405.2 405.49, 407.8 415.4737, 410.4 423.1281, 413 426.1008, 415.6 428.66, 418.2 430.7796, 420.8 432.675, 423.4 434.9344, 426 436.6289, 428.6 438.1487, 431.2 439.4997, 433.8 440.1489, 436.4 440.7021, 439 441.2524, 441.6 441.6891, 444.2 442.0618, 446.8 442.4112, 449.4 442.8858, 452 443.3953, 454.6 443.8087, 457.2 444.2367, 459.8 444.5454, 462.4 444.8889, 465 445.3839, 467.6 445.9633, 470.2 446.467, 472.8 446.9008, 475.4 447.3433, 478 447.8791, 480.6 448.7059, 483.2 449.3319, 485.8 449.6784, 488.4 449.9462, 491 450.2898, 493.6 450.5373, 496.2 450.9187, 498.8 451.5534, 501.4 452.0513, 504 452.2638, 506.6 452.523, 509.2 452.7996, 511.8 453.2625, 514.4 453.9642, 517 454.8405, 519.6 455.1725, 522.2 455.353, 524.8 455.4432, 527.4 455.5626, 530 455.6296, 532.6 455.6645, 535.2 455.7402, 537.8 455.8479, 540.4 455.9353, 543 455.9848, 545.6 456.043, 548.2 456.0721, 550.8 456.1362, 553.4 456.2177, 556 456.305, 558.6 456.3633, 561.2 456.471, 563.8 456.5904, 566.4 456.6515, 569 456.701, 571.6 456.768, 574.2 456.9106, 576.8 457.0446, 579.4 457.1698, 582 457.3852, 584.6 457.4871, 587.2 457.6356, 589.8 457.7957, 592.4 457.9239, 595 458.0461, 597.6 458.2004, 600.2 458.3693, 602.8 458.576, 605.4 458.7886, 608 458.9749, 610.6 459.1671, 613.2 459.3738, 615.8 459.6504, 618.4 459.9648, 621 460.2997, 623.6 460.4598, 626.2 460.7801, 628.8 461.6943, 631.4 462.2417, 634 462.658, 636.6 463.7003, 639.2 465.8927, 641.8 467.1418, 644.4 467.5494, 647 468.1812, 649.6 469.1973, 652.2 469.602, 654.8 470.129, 657.4 471.6255, 660 475" style="stroke: rgb(0%,44%,69%); stroke-linecap: round; stroke-width: 1.8; fill: None; fill-rule: evenodd;"/>
+					<polyline points="400 345, 402.6 427.3219, 405.2 444.1972, 407.8 452.1657, 410.4 456.9804, 413 460.1071, 415.6 462.5027, 418.2 464.2288, 420.8 465.5391, 423.4 466.5379, 426 467.368, 428.6 468.0063, 431.2 468.5684, 433.8 469.085, 436.4 469.567, 439 469.8877, 441.6 470.1504, 444.2 470.4866, 446.8 470.7225, 449.4 470.8909, 452 471.173, 454.6 471.3655, 457.2 471.4565, 459.8 471.5197, 462.4 471.6426, 465 471.7096, 467.6 471.7848, 470.2 471.9027, 472.8 471.9769, 475.4 472.0723, 478 472.14, 480.6 472.2636, 483.2 472.342, 485.8 472.433, 488.4 472.4897, 491 472.5448, 493.6 472.6126, 496.2 472.6823, 498.8 472.7172, 501.4 472.771, 504 472.8471, 506.6 472.9223, 509.2 472.9815, 511.8 473.022, 514.4 473.0744, 517 473.1137, 519.6 473.1708, 522.2 473.199, 524.8 473.2252, 527.4 473.2531, 530 473.2879, 532.6 473.322, 535.2 473.352, 537.8 473.4068, 540.4 473.4334, 543 473.4607, 545.6 473.4944, 548.2 473.5494, 550.8 473.5771, 553.4 473.591, 556 473.6049, 558.6 473.6735, 561.2 473.6864, 563.8 473.7068, 566.4 473.7545, 569 473.7691, 571.6 473.8049, 574.2 473.8669, 576.8 473.894, 579.4 473.9207, 582 473.9621, 584.6 473.9903, 587.2 474.0196, 589.8 474.0545, 592.4 474.0685, 595 474.1088, 597.6 474.1365, 600.2 474.1717, 602.8 474.2053, 605.4 474.2405, 608 474.2617, 610.6 474.2885, 613.2 474.3217, 615.8 474.3553, 618.4 474.362, 621 474.3763, 623.6 474.3904, 626.2 474.4259, 628.8 474.4468, 631.4 474.461, 634 474.5029, 636.6 474.5894, 639.2 474.6518, 641.8 474.6908, 644.4 474.7179, 647 474.7582, 649.6 474.7926, 652.2 474.8284, 654.8 474.8755, 657.4 474.9157, 660 475" style="stroke: rgb(83%,36%,0%); stroke-linecap: round; stroke-width: 1.8; fill: None; fill-rule: evenodd;"/>
+					<polyline points="400 345, 402.6 428.6098, 405.2 444.6866, 407.8 452.3233, 410.4 456.9878, 413 460.6182, 415.6 462.942, 418.2 464.4629, 420.8 465.6838, 423.4 466.7495, 426 467.4907, 428.6 468.1971, 431.2 468.6426, 433.8 469.1514, 436.4 469.6648, 439 470.0584, 441.6 470.4195, 444.2 470.7077, 446.8 470.9449, 449.4 471.1824, 452 471.4096, 454.6 471.6073, 457.2 471.7896, 459.8 471.9165, 462.4 472.0843, 465 472.232, 467.6 472.3318, 470.2 472.4529, 472.8 472.5639, 475.4 472.6674, 478 472.7522, 480.6 472.8572, 483.2 472.9334, 485.8 472.9959, 488.4 473.0321, 491 473.1172, 493.6 473.1823, 496.2 473.1957, 498.8 473.2519, 501.4 473.2797, 504 473.3438, 506.6 473.4068, 509.2 473.4204, 511.8 473.4563, 514.4 473.492, 517 473.6174, 519.6 473.6895, 522.2 473.7233, 524.8 473.7796, 527.4 473.8216, 530 473.8287, 532.6 473.9189, 535.2 473.9395, 537.8 473.9809, 540.4 474.0172, 543 474.0511, 545.6 474.0727, 548.2 474.0872, 550.8 474.094, 553.4 474.1084, 556 474.1289, 558.6 474.171, 561.2 474.1845, 563.8 474.2039, 566.4 474.2251, 569 474.2385, 571.6 474.252, 574.2 474.2872, 576.8 474.3077, 579.4 474.3292, 582 474.343, 584.6 474.3561, 587.2 474.3759, 589.8 474.3964, 592.4 474.4094, 595 474.4525, 597.6 474.4876, 600.2 474.5007, 602.8 474.5218, 605.4 474.5426, 608 474.5633, 610.6 474.5783, 613.2 474.6, 615.8 474.6149, 618.4 474.6295, 621 474.6295, 623.6 474.6506, 626.2 474.6714, 628.8 474.6784, 631.4 474.6859, 634 474.7007, 636.6 474.7007, 639.2 474.7364, 641.8 474.779, 644.4 474.7918, 647 474.8348, 649.6 474.8572, 652.2 474.8854, 654.8 474.9065, 657.4 474.9502, 660 475" style="stroke: rgb(0%,61%,45%); stroke-linecap: round; stroke-width: 1.8; fill: None; fill-rule: evenodd;"/>
+				</g>
+			</g>
+			<text x="474.425" y="315" style="font-family: Helvetica; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,630) scale(1,-1)">Genotype LD (r-squared)</text>
+			<text x="30" y="270" style="font-family: Helvetica-Bold; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,540) scale(1,-1)">e</text>
+			<text x="50" y="270" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,540) scale(1,-1)">LD-pruned: 58 variants</text>
+			<text x="50" y="254" style="font-family: Helvetica; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,508) scale(1,-1)">Cumulative proportion</text>
+			<g transform="">
+				<g transform="">
+					<g transform="">
+						<path d="M 50,110 L 310,110 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<path d="M 50,110 L 50,105 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 102,110 L 102,105 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 154,110 L 154,105 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 206,110 L 206,105 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 258,110 L 258,105 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 310,110 L 310,105 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<g transform=" matrix(1,0,0,1,50,105)">
+							<text x="-5.0" y="-8.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-16) scale(1,-1)">0.0</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,102,105)">
+							<text x="-5.0" y="-8.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-16) scale(1,-1)">0.1</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,154,105)">
+							<text x="-5.0" y="-8.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-16) scale(1,-1)">0.2</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,206,105)">
+							<text x="-5.0" y="-8.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-16) scale(1,-1)">0.3</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,258,105)">
+							<text x="-5.0" y="-8.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-16) scale(1,-1)">0.4</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,310,105)">
+							<text x="-5.0" y="-8.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-16) scale(1,-1)">0.5</text>
+						</g>
+					</g>
+				</g>
+				<g transform="">
+					<g transform="">
+						<path d="M 50,110 L 50,240 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<path d="M 50,110 L 45,110 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 50,136 L 45,136 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 50,162 L 45,162 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 50,188 L 45,188 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 50,214 L 45,214 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 50,240 L 45,240 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<g transform=" matrix(1,0,0,1,45,110)">
+							<text x="-10.0" y="-3.2" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-6) scale(1,-1)">0.0</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,45,136)">
+							<text x="-10.0" y="-3.2" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-6) scale(1,-1)">0.2</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,45,162)">
+							<text x="-10.0" y="-3.2" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-6) scale(1,-1)">0.4</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,45,188)">
+							<text x="-10.0" y="-3.2" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-6) scale(1,-1)">0.6</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,45,214)">
+							<text x="-10.0" y="-3.2" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-6) scale(1,-1)">0.8</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,45,240)">
+							<text x="-10.0" y="-3.2" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-6) scale(1,-1)">1.0</text>
+						</g>
+					</g>
+				</g>
+				<g transform="">
+					<polyline points="50 110, 52.6 110, 55.2 110, 57.8 127.0793, 60.4 152.6759, 63 179.6172, 65.6 189.7034, 68.2 198.7138, 70.8 203.331, 73.4 206.7379, 76 211.2655, 78.6 215.2103, 81.2 221.0828, 83.8 222.069, 86.4 222.069, 89 223.5483, 91.6 225.969, 94.2 225.969, 96.8 225.969, 99.4 225.969, 102 226.1931, 104.6 226.7759, 107.2 227.6276, 109.8 228.2103, 112.4 228.2103, 115 228.2103, 117.6 228.6138, 120.2 229.5552, 122.8 229.7793, 125.4 230.0034, 128 230.5414, 130.6 231.8862, 133.2 232.3345, 135.8 232.6931, 138.4 233.769, 141 233.769, 143.6 233.9483, 146.2 235.2034, 148.8 235.7414, 151.4 235.7414, 154 235.7414, 156.6 235.7414, 159.2 235.7414, 161.8 235.7414, 164.4 235.7414, 167 235.7414, 169.6 235.7414, 172.2 235.7414, 174.8 235.7414, 177.4 235.7414, 180 236.9069, 182.6 237.5793, 185.2 238.8345, 187.8 239.4172, 190.4 239.6414, 193 239.6414, 195.6 239.6414, 198.2 239.6414, 200.8 239.6414, 203.4 239.6414, 206 239.6414, 208.6 239.6414, 211.2 239.6414, 213.8 239.6414, 216.4 239.6414, 219 239.6414, 221.6 239.6414, 224.2 239.6414, 226.8 239.6414, 229.4 239.6414, 232 239.6414, 234.6 239.6414, 237.2 239.6414, 239.8 239.6414, 242.4 239.6414, 245 239.6414, 247.6 239.6414, 250.2 239.6414, 252.8 239.6414, 255.4 239.6414, 258 239.6414, 260.6 239.6414, 263.2 239.6414, 265.8 239.6414, 268.4 239.6414, 271 239.6414, 273.6 239.6414, 276.2 239.6414, 278.8 239.6414, 281.4 239.6414, 284 239.8655, 286.6 239.8655, 289.2 239.8655, 291.8 239.8655, 294.4 239.8655, 297 239.8655, 299.6 239.8655, 302.2 239.8655, 304.8 239.8655, 307.4 239.8655, 310 240" style="stroke: rgb(0%,44%,69%); stroke-linecap: round; stroke-width: 1.8; fill: None; fill-rule: evenodd;"/>
+					<polyline points="50 110, 52.6 110, 55.2 110, 57.8 136.1793, 60.4 155.4552, 63 169.2172, 65.6 180.4241, 68.2 189.9276, 70.8 196.2483, 73.4 201.5828, 76 205.2138, 78.6 207.769, 81.2 210.8621, 83.8 213.1034, 86.4 214.5828, 89 215.2552, 91.6 216.5103, 94.2 218.0793, 96.8 219.0207, 99.4 219.7379, 102 220.7241, 104.6 221.7103, 107.2 222.3379, 109.8 222.9655, 112.4 223.9069, 115 224.4448, 117.6 225.1172, 120.2 225.7448, 122.8 226.5966, 125.4 226.8655, 128 227.4931, 130.6 227.7172, 133.2 227.8966, 135.8 228.1207, 138.4 229.1517, 141 229.6897, 143.6 229.9138, 146.2 230.1828, 148.8 230.4069, 151.4 230.4966, 154 230.6759, 156.6 230.8552, 159.2 231.0345, 161.8 231.1241, 164.4 231.4828, 167 231.6172, 169.6 231.7069, 172.2 231.7966, 174.8 231.8414, 177.4 231.931, 180 232.2448, 182.6 232.4241, 185.2 232.6034, 187.8 232.7379, 190.4 232.7828, 193 232.9172, 195.6 233.1862, 198.2 233.3207, 200.8 233.3655, 203.4 233.3655, 206 233.3655, 208.6 233.5, 211.2 233.8138, 213.8 233.9931, 216.4 234.0379, 219 234.0379, 221.6 234.1276, 224.2 234.2621, 226.8 234.3966, 229.4 234.5759, 232 234.7552, 234.6 234.8, 237.2 234.8897, 239.8 234.9793, 242.4 235.069, 245 235.2483, 247.6 235.2483, 250.2 235.2483, 252.8 235.2483, 255.4 235.2483, 258 235.4724, 260.6 235.6069, 263.2 235.7414, 265.8 235.8759, 268.4 235.9655, 271 235.9655, 273.6 235.9655, 276.2 236.0552, 278.8 236.1448, 281.4 236.1897, 284 236.369, 286.6 236.5034, 289.2 236.5931, 291.8 236.8621, 294.4 237.0414, 297 237.3552, 299.6 237.8034, 302.2 238.3414, 304.8 238.8793, 307.4 239.5517, 310 240" style="stroke: rgb(83%,36%,0%); stroke-linecap: round; stroke-width: 1.8; fill: None; fill-rule: evenodd;"/>
+					<polyline points="50 110, 52.6 110, 55.2 110, 57.8 135.0586, 60.4 155.5, 63 168.5448, 65.6 179.4379, 68.2 188.1793, 70.8 194.7241, 73.4 199.1172, 76 202.7483, 78.6 205.931, 81.2 208.0379, 83.8 210.1, 86.4 211.6241, 89 212.5655, 91.6 214.4483, 94.2 216.1069, 96.8 217.3172, 99.4 218.2138, 102 219.0655, 104.6 220.231, 107.2 221.1724, 109.8 221.9793, 112.4 222.8759, 115 223.5034, 117.6 223.9517, 120.2 224.6241, 122.8 225.5655, 125.4 226.2828, 128 226.8655, 130.6 226.9552, 133.2 227.1793, 135.8 227.4034, 138.4 227.9414, 141 228.3448, 143.6 228.4793, 146.2 228.7034, 148.8 229.1069, 151.4 229.2414, 154 229.7345, 156.6 230.0931, 159.2 230.4069, 161.8 230.8103, 164.4 230.8552, 167 230.9, 169.6 230.9448, 172.2 230.9448, 174.8 230.9897, 177.4 231.0793, 180 231.169, 182.6 231.7069, 185.2 231.8414, 187.8 232.1552, 190.4 232.2, 193 232.2897, 195.6 232.2897, 198.2 232.3793, 200.8 232.4241, 203.4 232.5138, 206 232.6483, 208.6 232.7379, 211.2 232.8724, 213.8 233.0069, 216.4 233.0966, 219 233.0966, 221.6 233.0966, 224.2 233.3655, 226.8 233.5897, 229.4 233.6345, 232 233.8586, 234.6 233.9483, 237.2 234.0379, 239.8 234.2172, 242.4 234.3517, 245 234.3966, 247.6 234.5759, 250.2 234.5759, 252.8 234.5759, 255.4 234.6655, 258 234.9345, 260.6 235.1138, 263.2 235.4276, 265.8 235.7414, 268.4 235.7414, 271 235.7414, 273.6 235.7414, 276.2 235.9207, 278.8 236.1, 281.4 236.2345, 284 236.3241, 286.6 236.4138, 289.2 236.5483, 291.8 236.6828, 294.4 236.9517, 297 237.3103, 299.6 237.8034, 302.2 238.431, 304.8 238.8345, 307.4 239.4621, 310 240" style="stroke: rgb(0%,61%,45%); stroke-linecap: round; stroke-width: 1.8; fill: None; fill-rule: evenodd;"/>
+				</g>
+			</g>
+			<text x="131.095" y="80" style="font-family: Helvetica; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,160) scale(1,-1)">Minor allele frequency</text>
+			<text x="380" y="270" style="font-family: Helvetica-Bold; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,540) scale(1,-1)">f</text>
+			<text x="400" y="270" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,540) scale(1,-1)">LD-pruned: 58 variants</text>
+			<text x="400" y="254" style="font-family: Helvetica; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,508) scale(1,-1)">Cumulative proportion</text>
+			<g transform="">
+				<g transform="">
+					<g transform="">
+						<path d="M 400,110 L 660,110 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<path d="M 400,110 L 400,105 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 452,110 L 452,105 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 504,110 L 504,105 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 556,110 L 556,105 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 608,110 L 608,105 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 660,110 L 660,105 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<g transform=" matrix(1,0,0,1,400,105)">
+							<text x="-5.0" y="-8.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-16) scale(1,-1)">0.0</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,452,105)">
+							<text x="-5.0" y="-8.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-16) scale(1,-1)">0.2</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,504,105)">
+							<text x="-5.0" y="-8.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-16) scale(1,-1)">0.4</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,556,105)">
+							<text x="-5.0" y="-8.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-16) scale(1,-1)">0.6</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,608,105)">
+							<text x="-5.0" y="-8.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-16) scale(1,-1)">0.8</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,660,105)">
+							<text x="-5.0" y="-8.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-16) scale(1,-1)">1.0</text>
+						</g>
+					</g>
+				</g>
+				<g transform="">
+					<g transform="">
+						<path d="M 400,110 L 400,240 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<path d="M 400,110 L 395,110 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 400,136 L 395,136 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 400,162 L 395,162 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 400,188 L 395,188 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 400,214 L 395,214 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 400,240 L 395,240 Z" style="stroke: rgb(33%,33%,33%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<g transform=" matrix(1,0,0,1,395,110)">
+							<text x="-10.0" y="-3.2" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-6) scale(1,-1)">0.0</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,395,136)">
+							<text x="-10.0" y="-3.2" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-6) scale(1,-1)">0.2</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,395,162)">
+							<text x="-10.0" y="-3.2" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-6) scale(1,-1)">0.4</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,395,188)">
+							<text x="-10.0" y="-3.2" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-6) scale(1,-1)">0.6</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,395,214)">
+							<text x="-10.0" y="-3.2" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-6) scale(1,-1)">0.8</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,395,240)">
+							<text x="-10.0" y="-3.2" style="font-family: Times-Roman; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-6) scale(1,-1)">1.0</text>
+						</g>
+					</g>
+				</g>
+				<g transform="">
+					<polyline points="400 110, 402.6 229.4137, 405.2 234.3312, 407.8 236.3198, 410.4 237.2573, 413 237.9357, 415.6 238.5209, 418.2 238.8994, 420.8 239.1091, 423.4 239.2517, 426 239.4206, 428.6 239.4905, 431.2 239.5283, 433.8 239.6215, 436.4 239.738, 439 239.8078, 441.6 239.8632, 444.2 239.9185, 446.8 239.9767, 449.4 239.9884, 452 240, 454.6 240, 457.2 240, 459.8 240, 462.4 240, 465 240, 467.6 240, 470.2 240, 472.8 240, 475.4 240, 478 240, 480.6 240, 483.2 240, 485.8 240, 488.4 240, 491 240, 493.6 240, 496.2 240, 498.8 240, 501.4 240, 504 240, 506.6 240, 509.2 240, 511.8 240, 514.4 240, 517 240, 519.6 240, 522.2 240, 524.8 240, 527.4 240, 530 240, 532.6 240, 535.2 240, 537.8 240, 540.4 240, 543 240, 545.6 240, 548.2 240, 550.8 240, 553.4 240, 556 240, 558.6 240, 561.2 240, 563.8 240, 566.4 240, 569 240, 571.6 240, 574.2 240, 576.8 240, 579.4 240, 582 240, 584.6 240, 587.2 240, 589.8 240, 592.4 240, 595 240, 597.6 240, 600.2 240, 602.8 240, 605.4 240, 608 240, 610.6 240, 613.2 240, 615.8 240, 618.4 240, 621 240, 623.6 240, 626.2 240, 628.8 240, 631.4 240, 634 240, 636.6 240, 639.2 240, 641.8 240, 644.4 240, 647 240, 649.6 240, 652.2 240, 654.8 240, 657.4 240, 660 240" style="stroke: rgb(0%,44%,69%); stroke-linecap: round; stroke-width: 1.8; fill: None; fill-rule: evenodd;"/>
+					<polyline points="400 110, 402.6 231.316, 405.2 236.0274, 407.8 237.8103, 410.4 238.5627, 413 239.0809, 415.6 239.2968, 418.2 239.5079, 420.8 239.5605, 423.4 239.699, 426 239.7637, 428.6 239.8143, 431.2 239.8653, 433.8 239.9005, 436.4 239.9142, 439 239.9424, 441.6 239.972, 444.2 239.9791, 446.8 239.9933, 449.4 240, 452 240, 454.6 240, 457.2 240, 459.8 240, 462.4 240, 465 240, 467.6 240, 470.2 240, 472.8 240, 475.4 240, 478 240, 480.6 240, 483.2 240, 485.8 240, 488.4 240, 491 240, 493.6 240, 496.2 240, 498.8 240, 501.4 240, 504 240, 506.6 240, 509.2 240, 511.8 240, 514.4 240, 517 240, 519.6 240, 522.2 240, 524.8 240, 527.4 240, 530 240, 532.6 240, 535.2 240, 537.8 240, 540.4 240, 543 240, 545.6 240, 548.2 240, 550.8 240, 553.4 240, 556 240, 558.6 240, 561.2 240, 563.8 240, 566.4 240, 569 240, 571.6 240, 574.2 240, 576.8 240, 579.4 240, 582 240, 584.6 240, 587.2 240, 589.8 240, 592.4 240, 595 240, 597.6 240, 600.2 240, 602.8 240, 605.4 240, 608 240, 610.6 240, 613.2 240, 615.8 240, 618.4 240, 621 240, 623.6 240, 626.2 240, 628.8 240, 631.4 240, 634 240, 636.6 240, 639.2 240, 641.8 240, 644.4 240, 647 240, 649.6 240, 652.2 240, 654.8 240, 657.4 240, 660 240" style="stroke: rgb(83%,36%,0%); stroke-linecap: round; stroke-width: 1.8; fill: None; fill-rule: evenodd;"/>
+					<polyline points="400 110, 402.6 231.3856, 405.2 235.9932, 407.8 237.6346, 410.4 238.522, 413 239.0019, 415.6 239.3112, 418.2 239.4634, 420.8 239.5755, 423.4 239.6931, 426 239.7374, 428.6 239.7593, 431.2 239.817, 433.8 239.8611, 436.4 239.8751, 439 239.9189, 441.6 239.9412, 444.2 239.9634, 446.8 239.9858, 449.4 239.9933, 452 240, 454.6 240, 457.2 240, 459.8 240, 462.4 240, 465 240, 467.6 240, 470.2 240, 472.8 240, 475.4 240, 478 240, 480.6 240, 483.2 240, 485.8 240, 488.4 240, 491 240, 493.6 240, 496.2 240, 498.8 240, 501.4 240, 504 240, 506.6 240, 509.2 240, 511.8 240, 514.4 240, 517 240, 519.6 240, 522.2 240, 524.8 240, 527.4 240, 530 240, 532.6 240, 535.2 240, 537.8 240, 540.4 240, 543 240, 545.6 240, 548.2 240, 550.8 240, 553.4 240, 556 240, 558.6 240, 561.2 240, 563.8 240, 566.4 240, 569 240, 571.6 240, 574.2 240, 576.8 240, 579.4 240, 582 240, 584.6 240, 587.2 240, 589.8 240, 592.4 240, 595 240, 597.6 240, 600.2 240, 602.8 240, 605.4 240, 608 240, 610.6 240, 613.2 240, 615.8 240, 618.4 240, 621 240, 623.6 240, 626.2 240, 628.8 240, 631.4 240, 634 240, 636.6 240, 639.2 240, 641.8 240, 644.4 240, 647 240, 649.6 240, 652.2 240, 654.8 240, 657.4 240, 660 240" style="stroke: rgb(0%,61%,45%); stroke-linecap: round; stroke-width: 1.8; fill: None; fill-rule: evenodd;"/>
+				</g>
+			</g>
+			<text x="474.425" y="80" style="font-family: Helvetica; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,160) scale(1,-1)">Genotype LD (r-squared)</text>
+			<text x="40" y="53" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,106) scale(1,-1)">Training participants only. Curves average five panel ECDFs within each allocation, then ten allocations.</text>
+			<text x="40" y="41" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,82) scale(1,-1)">LD includes unique same-locus pairs at distances 0-500 kb; cross-chromosome pairs are excluded.</text>
+			<text x="40" y="29" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,58) scale(1,-1)">Marker spacing and MAF distributions differ between inventories; count matching does not match these properties.</text>
+			<text x="40" y="17" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,34) scale(1,-1)">Full distance-band, locus-specific, histogram and quantile results are supplied in the accompanying tables.</text>
+		</g>
+	</g>
+</svg>

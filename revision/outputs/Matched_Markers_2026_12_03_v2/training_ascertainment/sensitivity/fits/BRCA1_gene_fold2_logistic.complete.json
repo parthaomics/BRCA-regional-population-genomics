@@ -1,0 +1,23 @@
+{
+  "files": {
+    "BRCA1_gene_fold2_logistic.joblib": "1345de42166a1943c6b1ef157fee10a62edca99d22866a44f02262156d8dc511",
+    "BRCA1_gene_fold2_logistic_predictions.tsv": "fa8be22e9c252c19a4957326621befaf81f4a75b86830885401e7543dc9d93ae"
+  },
+  "policy_sha256": "df0a6a9814bd9690d3dbd8987778080e08cb4c53f1bf5767e2dd1a6993039e34",
+  "result": {
+    "accuracy": 0.7575,
+    "accuracy_minus_original": 0.0024999999999999467,
+    "dataset": "BRCA1_gene",
+    "elapsed_seconds": 0.33,
+    "eligible_features": 557,
+    "evaluation_samples": 400,
+    "fitting_samples": 1602,
+    "macro_F1": 0.7301599507147999,
+    "macro_F1_minus_original": 0.0033750608828154727,
+    "model": "logistic",
+    "original_accuracy": 0.755,
+    "original_macro_F1": 0.7267848898319844,
+    "partition": "fold2",
+    "retained_features": 557
+  }
+}

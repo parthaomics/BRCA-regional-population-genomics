@@ -1,0 +1,21 @@
+{
+  "plink_version": "PLINK v2.0.0-a.6.9 AVX2 (29 Jan 2025)",
+  "policy_sha256": "f2468045188d688ff6ad56b0e4b22f03ec75978e700eb3433b0f3a0d05b926f3",
+  "regions": [
+    {
+      "locus": "BRCA1",
+      "original_extended_variants": 9954,
+      "preMAF_extended_variants": 48910,
+      "preMAF_gene_variants": 3008,
+      "samples": 2503
+    },
+    {
+      "locus": "BRCA2",
+      "original_extended_variants": 10989,
+      "preMAF_extended_variants": 50231,
+      "preMAF_gene_variants": 1807,
+      "samples": 2503
+    }
+  ],
+  "status": "Pre-MAF regional extraction complete; training-only filtering not yet applied"
+}

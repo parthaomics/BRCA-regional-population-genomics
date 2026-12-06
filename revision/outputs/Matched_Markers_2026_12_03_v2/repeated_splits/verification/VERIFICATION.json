@@ -1,0 +1,14 @@
+{
+  "limitation": "All repeats use overlapping members of one cohort. Report SD and ranges descriptively, not as independent-replication confidence intervals. Fixed original model settings; training-only filtering; no repeated LD or ranking controls.",
+  "original_family_groups": 1822,
+  "outputs_sha256": {
+    "interval_difference_summary.tsv": "3f825e87b5d8d8d30ea98d0c8bb6353602ae59580b75154b266df3cb7d695421",
+    "paired_interval_differences.tsv": "362a829063114eee4806e3e5a8ef4ebc70bb4753fcc4298059e8a3c6853c62f1",
+    "performance_summary.tsv": "0a325eb0b6be51def59dfaff420fb5b5f5dfc0dcc74f83da6315ed8b925584e5"
+  },
+  "test_participants_max": 502,
+  "test_participants_min": 498,
+  "test_sample_set_mean_pairwise_Jaccard": 0.10872462887885764,
+  "verified_allocations": 10,
+  "verified_fits": 120
+}

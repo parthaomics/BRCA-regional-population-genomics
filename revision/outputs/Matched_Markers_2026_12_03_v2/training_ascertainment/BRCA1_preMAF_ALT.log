@@ -1,0 +1,28 @@
+PLINK v2.0.0-a.6.9 AVX2 (29 Jan 2025)
+Options in effect:
+  --export A
+  --export-allele /mnt/c/Users/parth/Documents/Codex/2026-10-07/co/outputs/Matched_Markers_2026_12_03_v2/training_ascertainment/BRCA1_ALT_export_alleles.txt
+  --memory 8000
+  --out /mnt/c/Users/parth/Documents/Codex/2026-10-07/co/outputs/Matched_Markers_2026_12_03_v2/training_ascertainment/BRCA1_preMAF_ALT
+  --pfile /mnt/c/Users/parth/Documents/Codex/2026-10-07/co/outputs/Matched_Markers_2026_12_03_v2/training_ascertainment/BRCA1_preMAF
+  --threads 4
+
+Hostname: ParthaTalukdar
+Working directory: /home/ptalukdar
+Start time: Thu Dec  3 11:31:16 2026
+
+Random number seed: 1796297476
+15855 MiB RAM detected, ~15245 available; reserving 8000 MiB for main
+workspace.
+Using up to 4 compute threads.
+2503 samples (0 females, 0 males, 2503 ambiguous; 2503 founders) loaded from
+/mnt/c/Users/parth/Documents/Codex/2026-10-07/co/outputs/Matched_Markers_2026_12_03_v2/training_ascertainment/BRCA1_preMAF.psam.
+48910 variants loaded from
+/mnt/c/Users/parth/Documents/Codex/2026-10-07/co/outputs/Matched_Markers_2026_12_03_v2/training_ascertainment/BRCA1_preMAF.pvar.
+Note: No phenotype data present.
+--export-allele: 48910 variants updated.
+--export A:
+/mnt/c/Users/parth/Documents/Codex/2026-10-07/co/outputs/Matched_Markers_2026_12_03_v2/training_ascertainment/BRCA1_preMAF_ALT.raw
+written.
+
+End time: Thu Dec  3 11:31:18 2026

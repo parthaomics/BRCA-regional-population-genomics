@@ -1,0 +1,23 @@
+{
+  "files": {
+    "BRCA1_gene_heldout_logistic.joblib": "9ad2d740a6119a946250ac0ab26414015d21cd475f2f87f53c36226f45dac476",
+    "BRCA1_gene_heldout_logistic_predictions.tsv": "d70a17f86c7ec428db7d872afb35c236721eba43ed422b0eeeeeae7b949d9aa2"
+  },
+  "policy_sha256": "df0a6a9814bd9690d3dbd8987778080e08cb4c53f1bf5767e2dd1a6993039e34",
+  "result": {
+    "accuracy": 0.8343313373253493,
+    "accuracy_minus_original": 0.0059880239520957446,
+    "dataset": "BRCA1_gene",
+    "elapsed_seconds": 0.45,
+    "eligible_features": 574,
+    "evaluation_samples": 501,
+    "fitting_samples": 2002,
+    "macro_F1": 0.8127014946253084,
+    "macro_F1_minus_original": 0.003986621606211549,
+    "model": "logistic",
+    "original_accuracy": 0.8283433133732535,
+    "original_macro_F1": 0.8087148730190968,
+    "partition": "heldout",
+    "retained_features": 574
+  }
+}

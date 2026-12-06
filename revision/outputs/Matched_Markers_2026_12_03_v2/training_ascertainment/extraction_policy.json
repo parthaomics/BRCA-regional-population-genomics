@@ -1,0 +1,52 @@
+{
+  "allele_coding": "Explicit ALT export-allele file built from regional PVAR. Verify raw header identities; preserve missing values for later fitting-only handling.",
+  "cohort_keep_sha256": "75e9972bae6e2abdfa59b4216d9116c30927c24aadb19842636b4afe16299635",
+  "coordinates": {
+    "BRCA1": {
+      "chromosome": "17",
+      "extended_end": 44170327,
+      "extended_start": 42044295,
+      "gene_end": 43170327,
+      "gene_start": 43044295
+    },
+    "BRCA2": {
+      "chromosome": "13",
+      "extended_end": 33400268,
+      "extended_start": 31315077,
+      "gene_end": 32400268,
+      "gene_start": 32315077
+    }
+  },
+  "extraction": "Fixed 1-based inclusive intervals and fixed 2503-person cohort. Start qc/chr13_raw and chr17_raw BEFORE --geno and --maf filters. No learned filters applied during extraction.",
+  "helper_sha256": "3cdf2c796a0699a645b37d181c5e1e676b37a8423ecf3cd4d496a8dac18f9a11",
+  "limitation": "These raw files already reflect upstream biological variant-type selection/normalisation and cohort definition. This step removes reliance on full-cohort MAF and variant-missingness filtering; it does not recreate primary sequencing QC.",
+  "script_sha256": "3c1ee4ac8f762ffd9954a3c529283c5687af3d105a73a00c165bb2302767dc0d",
+  "source_inventory": {
+    "qc/chr13_raw.log": {
+      "sha256": "7a03cc13dfb816f47dbb967d41fd3d06a3db26007ad9c71aa83619c2c835744f"
+    },
+    "qc/chr13_raw.pgen": {
+      "bytes": 254712744
+    },
+    "qc/chr13_raw.psam": {
+      "bytes": 47589
+    },
+    "qc/chr13_raw.pvar": {
+      "bytes": 2742372022
+    },
+    "qc/chr17_raw.log": {
+      "sha256": "6f2bb82846f8fa9f4fa6d7cac333cdc9aa421636fe68409a1534b2aa7b957533"
+    },
+    "qc/chr17_raw.pgen": {
+      "bytes": 201861527
+    },
+    "qc/chr17_raw.psam": {
+      "bytes": 47589
+    },
+    "qc/chr17_raw.pvar": {
+      "bytes": 2260610791
+    }
+  },
+  "split_sha256": "9a66f09e2e57eb6179b5b583c31618dc74cfd75c111d76083a2837afc4c7e56b",
+  "stage": "Regional extraction only. Do not describe as completed training-only ascertainment until fitting-partition MAF/missingness and evaluation are implemented."
+}

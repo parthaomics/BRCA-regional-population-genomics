@@ -1,0 +1,36 @@
+PLINK v2.0.0-a.6.9 AVX2 (29 Jan 2025)              cog-genomics.org/plink/2.0/
+(C) 2005-2025 Shaun Purcell, Christopher Chang   GNU General Public License v3
+Logging to /mnt/c/Users/parth/Documents/Codex/2026-10-07/co/outputs/Matched_Markers_2026_12_03_v2/repeated_controlled/repeat06/gene_fold3.log.
+Options in effect:
+  --extract /mnt/c/Users/parth/Documents/Codex/2026-10-07/co/outputs/Matched_Markers_2026_12_03_v2/repeated_controlled/repeat06/gene_eligible.txt
+  --indep-order 2
+  --indep-pairwise 500kb 1 .2
+  --keep /mnt/c/Users/parth/Documents/Codex/2026-10-07/co/outputs/Matched_Markers_2026_12_03_v2/repeated_controlled/repeat06/fold3_keep.tsv
+  --memory 8000
+  --out /mnt/c/Users/parth/Documents/Codex/2026-10-07/co/outputs/Matched_Markers_2026_12_03_v2/repeated_controlled/repeat06/gene_fold3
+  --pfile /mnt/c/Users/parth/Documents/Codex/2026-10-07/co/outputs/Matched_Markers_2026_12_03_v2/repeated_controlled/combined_preMAF
+  --threads 4
+
+Start time: Thu Dec  3 12:29:07 2026
+15855 MiB RAM detected, ~14816 available; reserving 8000 MiB for main
+workspace.
+Using up to 4 compute threads.
+2503 samples (0 females, 0 males, 2503 ambiguous; 2503 founders) loaded from
+/mnt/c/Users/parth/Documents/Codex/2026-10-07/co/outputs/Matched_Markers_2026_12_03_v2/repeated_controlled/combined_preMAF.psam.
+99141 variants loaded from
+/mnt/c/Users/parth/Documents/Codex/2026-10-07/co/outputs/Matched_Markers_2026_12_03_v2/repeated_controlled/combined_preMAF.pvar.
+Note: No phenotype data present.
+--extract: 812 variants remaining.
+--keep: 1514 samples remaining.
+1514 samples (0 females, 0 males, 1514 ambiguous; 1514 founders) remaining
+after main filters.
+Calculating allele frequencies... 0%34%done.
+812 variants remaining after main filters.
+--indep-pairwise (2 compute threads): 0%50%727/812 variants removed.
+Writing...
+Variant lists written to
+/mnt/c/Users/parth/Documents/Codex/2026-10-07/co/outputs/Matched_Markers_2026_12_03_v2/repeated_controlled/repeat06/gene_fold3.prune.in
+and
+/mnt/c/Users/parth/Documents/Codex/2026-10-07/co/outputs/Matched_Markers_2026_12_03_v2/repeated_controlled/repeat06/gene_fold3.prune.out
+.
+End time: Thu Dec  3 12:29:07 2026

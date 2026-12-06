@@ -1,0 +1,17 @@
+R3 review snapshot: BRCA-R3-review-2026-12-06-v1
+
+Use a fresh copy of the snapshot. Python 3.10+ and NumPy are sufficient for the main numerical checks; the controlled verifier and integrity checker use the standard library. Do not use floating package versions to claim a historical model rerun.
+
+From the package directory:
+  python tools/verify_reference_results.py
+  python tools/verify_revision_manifest.py
+  python verify_packaged_contrasts.py --package .
+  python verify_controlled_results.py
+
+The first checks copied source-file bytes only. The second recalculates eight combined original/training-only contrasts and 95% intervals from 501 predictions and 10,000 shared family bootstrap resamples. The third recalculates 3,150 prediction metrics and 4,450 within-panel stability conditions. The scripts write their result JSON files to this copy. Their execution by the pipeline developer is internal verification; independent reviewer verification requires an independent person to inspect the approach and document their own execution and conclusions.
+
+For full model refitting, see REPRODUCTION.md, historical RUN_ORDER.md and the recorded policies. Genotypes and fitted models are located by source path/hash rather than all redistributed. Fixed original paths and some reporting fonts/source-PDF dependencies remain; this is not a one-command raw-to-final workflow. Bootstrap weights are reused; inspect their family-stratified structure when verifying their appropriateness.
+
+Record the Git commit identifier and revision/source_manifest.json SHA256 from the checked repository, reviewer name/date, environment, exact commands, verified outputs, discrepancies and exclusions. Review the methods, not only PASS messages. Do not treat overlapping allocations as independent studies or different regional feature sets as a shared universe.
+
+All earlier verifier records are internal evidence. A different calculation or a script named independent does not establish reviewer independence.

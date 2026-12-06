@@ -1,0 +1,23 @@
+{
+  "files": {
+    "combined_gene_fold4_xgboost.joblib": "c81946bef4164f6105216929279cb496ca86ee5baeac3ef265b721d83fbbcdb2",
+    "combined_gene_fold4_xgboost_predictions.tsv": "bbbb5ab89bf65595f7c8ed1f0ca4210590dfcf2eb412616aad74506be8cf13fd"
+  },
+  "policy_sha256": "df0a6a9814bd9690d3dbd8987778080e08cb4c53f1bf5767e2dd1a6993039e34",
+  "result": {
+    "accuracy": 0.845771144278607,
+    "accuracy_minus_original": 0.0024875621890547706,
+    "dataset": "combined_gene",
+    "elapsed_seconds": 1.1,
+    "eligible_features": 886,
+    "evaluation_samples": 402,
+    "fitting_samples": 1600,
+    "macro_F1": 0.8278118791634546,
+    "macro_F1_minus_original": 0.0011832445284710724,
+    "model": "xgboost",
+    "original_accuracy": 0.8432835820895522,
+    "original_macro_F1": 0.8266286346349835,
+    "partition": "fold4",
+    "retained_features": 886
+  }
+}

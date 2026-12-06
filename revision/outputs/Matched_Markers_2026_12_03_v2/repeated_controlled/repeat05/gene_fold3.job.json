@@ -1,0 +1,8 @@
+{
+  "files": {
+    "gene_fold3.log": "788fc9ca262e1e395358f359496c22ce22b95494a15134fe4ef25f446d7a80ad",
+    "gene_fold3.prune.in": "4b362aec57db92d49149e237d7d0a0ee4ba3d31535d3ed6f32d15222c69e86b5",
+    "gene_fold3.prune.out": "dcbd44c49abd772c04bff74e31fe36320adba06d0da39d6ad45858974385e86e"
+  },
+  "policy_sha256": "d2bc17cbe5e4643db16d5431e7b2c15c79278913543ebcc495b22b557d921004"
+}

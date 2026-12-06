@@ -1,0 +1,12 @@
+{
+  "fit_references": 3150,
+  "fixed_explanation_participants": 100,
+  "outputs": {
+    "full_fit_metrics.tsv": "fc57617e0363ac31f8dc1c6e0e7456e21a246f350be7190329a3c3b2c97abb88",
+    "full_infeasible_cutoffs.tsv": "afa3b2b45279c826f5d2711ea06c38a0dc73115c160472b54317656b42164772",
+    "full_ranked_lists.tsv": "92c862c4f6c71ca70b13301f1754dce5b248a3885b4237616cf5076502c3837e",
+    "full_stability.tsv": "b2ee8204d7abcf95c7a56186db5d8850023df0b202a8587189d61a3713673955"
+  },
+  "panels": 450,
+  "policy_sha256": "7d15e4e4da799e5a2489e4227dbc070954e40ebcc15f84df918213818c0606e1"
+}

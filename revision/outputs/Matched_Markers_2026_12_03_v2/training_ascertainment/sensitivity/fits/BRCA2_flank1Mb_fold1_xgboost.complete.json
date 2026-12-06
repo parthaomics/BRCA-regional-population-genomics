@@ -1,0 +1,23 @@
+{
+  "files": {
+    "BRCA2_flank1Mb_fold1_xgboost.joblib": "3eab5b15f8e387683cc62c588c18348aadd2b55dab1952f0e184ef9177c5aa58",
+    "BRCA2_flank1Mb_fold1_xgboost_predictions.tsv": "7b422cf33bfb6241a4d31d67f04f565ca8f40ada773c217a1295271943228e04"
+  },
+  "policy_sha256": "df0a6a9814bd9690d3dbd8987778080e08cb4c53f1bf5767e2dd1a6993039e34",
+  "result": {
+    "accuracy": 0.9075,
+    "accuracy_minus_original": 0.0,
+    "dataset": "BRCA2_flank1Mb",
+    "elapsed_seconds": 17.27,
+    "eligible_features": 11000,
+    "evaluation_samples": 400,
+    "fitting_samples": 1602,
+    "macro_F1": 0.8911519577558122,
+    "macro_F1_minus_original": -0.0006143020645191788,
+    "model": "xgboost",
+    "original_accuracy": 0.9075,
+    "original_macro_F1": 0.8917662598203314,
+    "partition": "fold1",
+    "retained_features": 11000
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "accuracy": 0.6877637130801688,
+  "candidate_features": 58,
+  "elapsed_seconds": 0.36,
+  "evaluation_samples": 474,
+  "fitting_samples": 1892,
+  "macro_F1": 0.6288013602973931,
+  "model": "xgboost",
+  "partition": "outer",
+  "repeat": 9,
+  "retained_features": 58
+}

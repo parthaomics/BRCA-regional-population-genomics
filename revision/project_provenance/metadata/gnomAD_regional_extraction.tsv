@@ -1,0 +1,3 @@
+gene	chromosome	extraction_start	extraction_end	boundary_buffer_bp
+BRCA2	13	31305077	33410268	10000
+BRCA1	17	42034295	44180327	10000

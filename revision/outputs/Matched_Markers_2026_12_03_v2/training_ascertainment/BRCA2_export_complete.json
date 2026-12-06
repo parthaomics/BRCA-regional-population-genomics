@@ -1,0 +1,23 @@
+{
+  "outputs_sha256": {
+    "BRCA2_ALT_export_alleles.txt": "59090dda81259e141c71cc6f974aeb10d468c460354b2971d44da930c1580951",
+    "BRCA2_features.tsv": "4fbf8965d1e192b3c60227d76a002dc6d432193f9a3fa9b366c6af5e263f6e50",
+    "BRCA2_preMAF.pgen": "ad4c8f7b309ef458166eaaa03b47cd9c9ac1ff43b260d49f0920aa38de9ca581",
+    "BRCA2_preMAF.psam": "137efa16d8b4ffd130fdbea7401f97fac075cd30c998fdb697e841af6b42085b",
+    "BRCA2_preMAF.pvar": "a30a4eb0a53b32ff5da2235a0a794827b222bb6b39591b38d90dbd822b5cecc6",
+    "BRCA2_preMAF_ALT.raw": "64188ad75100398e7a48e78a368119867202223517106a27d512a0bc3466534c"
+  },
+  "policy_sha256": "f2468045188d688ff6ad56b0e4b22f03ec75978e700eb3433b0f3a0d05b926f3",
+  "sources_sha256": {
+    "qc/chr13_raw.pgen": "96a9be7b4f608380fb186c42708e268dc3489c3d99a6ccfd044bfa40253c86ab",
+    "qc/chr13_raw.psam": "19b043db1dc88814c01bc73a296f5ff7529ec3160a9df895bc233efeecb00ca3",
+    "qc/chr13_raw.pvar": "23f699c89e8d804d63ffa3763704573977e7b90fb39a602bb6c2f528e4232208"
+  },
+  "summary": {
+    "locus": "BRCA2",
+    "original_extended_variants": 10989,
+    "preMAF_extended_variants": 50231,
+    "preMAF_gene_variants": 1807,
+    "samples": 2503
+  }
+}

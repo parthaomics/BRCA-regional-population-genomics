@@ -1,0 +1,25 @@
+comparison	dataset	model	metric	difference	CI95_lower	CI95_upper
+training-only filtering minus original cohort-wide filtering	combined_gene	logistic	accuracy	0.0	-0.008016032064128265	0.007952286282306154
+training-only filtering minus original cohort-wide filtering	combined_gene	logistic	macro_F1	0.001120327960975609	-0.006940915621926708	0.009549579965662277
+training-only filtering minus original cohort-wide filtering	combined_gene	xgboost	accuracy	0.003992015968063867	-0.003929273084479323	0.01209677419354838
+training-only filtering minus original cohort-wide filtering	combined_gene	xgboost	macro_F1	0.004453161898630098	-0.003250320928047792	0.01363160398205805
+training-only filtering minus original cohort-wide filtering	BRCA1_gene	logistic	accuracy	0.0059880239520957446	-0.0059055118110236116	0.01810865191146882
+training-only filtering minus original cohort-wide filtering	BRCA1_gene	logistic	macro_F1	0.003986621606211549	-0.008019762606258682	0.01595559641261597
+training-only filtering minus original cohort-wide filtering	BRCA1_gene	xgboost	accuracy	-0.005988023952095856	-0.013944223107569712	0.0
+training-only filtering minus original cohort-wide filtering	BRCA1_gene	xgboost	macro_F1	-0.007733180584998944	-0.017851131796149167	0.0
+training-only filtering minus original cohort-wide filtering	BRCA2_gene	logistic	accuracy	0.001996007984031878	-0.008064516129032251	0.012295713131585206
+training-only filtering minus original cohort-wide filtering	BRCA2_gene	logistic	macro_F1	0.0032591626935368767	-0.007671179316376583	0.01531834828480694
+training-only filtering minus original cohort-wide filtering	BRCA2_gene	xgboost	accuracy	0.003992015968063867	-0.003929273084479323	0.012170385395537497
+training-only filtering minus original cohort-wide filtering	BRCA2_gene	xgboost	macro_F1	0.0056007401167872395	-0.0027059992627470543	0.016343446134036658
+training-only filtering minus original cohort-wide filtering	combined_flank1Mb	logistic	accuracy	0.001996007984031878	0.0	0.006147540983606592
+training-only filtering minus original cohort-wide filtering	combined_flank1Mb	logistic	macro_F1	0.0024216647641482902	0.0	0.007502834259018836
+training-only filtering minus original cohort-wide filtering	combined_flank1Mb	xgboost	accuracy	0.0	-0.008032128514056217	0.0079999999999999
+training-only filtering minus original cohort-wide filtering	combined_flank1Mb	xgboost	macro_F1	1.4642440190004713e-05	-0.00984167649529002	0.009619707895492385
+training-only filtering minus original cohort-wide filtering	BRCA1_flank1Mb	logistic	accuracy	0.001996007984031878	-0.004081632653061273	0.009689922480620172
+training-only filtering minus original cohort-wide filtering	BRCA1_flank1Mb	logistic	macro_F1	0.002892835628496737	-0.004250274087416078	0.0118351241003363
+training-only filtering minus original cohort-wide filtering	BRCA1_flank1Mb	xgboost	accuracy	0.0	0.0	0.0
+training-only filtering minus original cohort-wide filtering	BRCA1_flank1Mb	xgboost	macro_F1	0.0	0.0	0.0
+training-only filtering minus original cohort-wide filtering	BRCA2_flank1Mb	logistic	accuracy	0.003992015968063867	-0.0039215686274509665	0.012170385395537497
+training-only filtering minus original cohort-wide filtering	BRCA2_flank1Mb	logistic	macro_F1	0.004601656221482564	-0.0053964258939763424	0.01524774479646648
+training-only filtering minus original cohort-wide filtering	BRCA2_flank1Mb	xgboost	accuracy	-0.001996007984031878	-0.006122448979591799	0.0
+training-only filtering minus original cohort-wide filtering	BRCA2_flank1Mb	xgboost	macro_F1	-0.00181139349632653	-0.005622858099349384	0.0

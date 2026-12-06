@@ -1,0 +1,39 @@
+PLINK v2.0.0-a.6.9 AVX2 (29 Jan 2025)
+Options in effect:
+  --chr 17
+  --from-bp 42044295
+  --keep /mnt/c/Users/parth/Documents/Codex/2026-10-07/co/outputs/Matched_Markers_2026_12_03_v2/training_ascertainment/cohort_keep.tsv
+  --make-pgen
+  --memory 8000
+  --out /mnt/c/Users/parth/Documents/Codex/2026-10-07/co/outputs/Matched_Markers_2026_12_03_v2/training_ascertainment/BRCA1_preMAF
+  --pfile /mnt/c/BRCA_November2026/qc/chr17_raw
+  --threads 4
+  --to-bp 44170327
+
+Hostname: ParthaTalukdar
+Working directory: /home/ptalukdar
+Start time: Thu Dec  3 11:30:55 2026
+
+Random number seed: 1796297455
+15855 MiB RAM detected, ~15267 available; reserving 8000 MiB for main
+workspace.
+Using up to 4 compute threads.
+2504 samples (0 females, 0 males, 2504 ambiguous; 2504 founders) loaded from
+/mnt/c/BRCA_November2026/qc/chr17_raw.psam.
+2066980 variants loaded from /mnt/c/BRCA_November2026/qc/chr17_raw.pvar.
+Note: No phenotype data present.
+--keep: 2503 samples remaining.
+2503 samples (0 females, 0 males, 2503 ambiguous; 2503 founders) remaining
+after main filters.
+48910 variants remaining after main filters.
+Writing
+/mnt/c/Users/parth/Documents/Codex/2026-10-07/co/outputs/Matched_Markers_2026_12_03_v2/training_ascertainment/BRCA1_preMAF.psam
+... done.
+Writing
+/mnt/c/Users/parth/Documents/Codex/2026-10-07/co/outputs/Matched_Markers_2026_12_03_v2/training_ascertainment/BRCA1_preMAF.pvar
+... done.
+Writing
+/mnt/c/Users/parth/Documents/Codex/2026-10-07/co/outputs/Matched_Markers_2026_12_03_v2/training_ascertainment/BRCA1_preMAF.pgen
+... done.
+
+End time: Thu Dec  3 11:31:15 2026

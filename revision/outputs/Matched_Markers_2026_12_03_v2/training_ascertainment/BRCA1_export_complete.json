@@ -1,0 +1,23 @@
+{
+  "outputs_sha256": {
+    "BRCA1_ALT_export_alleles.txt": "327ce7c514ee1ac9e973e8644182aafd9184ba54a551d75c3f3b02a6ca6089a1",
+    "BRCA1_features.tsv": "72ea29661267c81e385b91e0b93c603e90e8ae65378c68e10ec7477ec71e5cc3",
+    "BRCA1_preMAF.pgen": "7a29b0684e429ad7ebeaf40075b1fd62e5fe203258f87c21fcd5f1b654679cc7",
+    "BRCA1_preMAF.psam": "137efa16d8b4ffd130fdbea7401f97fac075cd30c998fdb697e841af6b42085b",
+    "BRCA1_preMAF.pvar": "916b647dd8b7dc8539ba499aeeb2378adbd81d48fd80f481f80c8a94b366ef7a",
+    "BRCA1_preMAF_ALT.raw": "ea7f756b26e3cc67841fbbc7dcde8fec35590348a5b892368652801b1c60f639"
+  },
+  "policy_sha256": "f2468045188d688ff6ad56b0e4b22f03ec75978e700eb3433b0f3a0d05b926f3",
+  "sources_sha256": {
+    "qc/chr17_raw.pgen": "cf250463bd80f4287b5b70a16604b83784f976e2f70d9062a706be5a2f8b424c",
+    "qc/chr17_raw.psam": "19b043db1dc88814c01bc73a296f5ff7529ec3160a9df895bc233efeecb00ca3",
+    "qc/chr17_raw.pvar": "89cfc0fd28d2f66444f8ca5629c855aa3a2b00cc5f73e89ee096a97de344a8f8"
+  },
+  "summary": {
+    "locus": "BRCA1",
+    "original_extended_variants": 9954,
+    "preMAF_extended_variants": 48910,
+    "preMAF_gene_variants": 3008,
+    "samples": 2503
+  }
+}

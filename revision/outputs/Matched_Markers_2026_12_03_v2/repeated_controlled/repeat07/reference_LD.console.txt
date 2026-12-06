@@ -1,0 +1,39 @@
+PLINK v2.0.0-a.6.9 AVX2 (29 Jan 2025)              cog-genomics.org/plink/2.0/
+(C) 2005-2025 Shaun Purcell, Christopher Chang   GNU General Public License v3
+Logging to /mnt/c/Users/parth/Documents/Codex/2026-10-07/co/outputs/Matched_Markers_2026_12_03_v2/repeated_controlled/repeat07/reference_LD.log.
+Options in effect:
+  --extract /mnt/c/Users/parth/Documents/Codex/2026-10-07/co/outputs/Matched_Markers_2026_12_03_v2/repeated_controlled/repeat07/extended_eligible.txt
+  --keep /mnt/c/Users/parth/Documents/Codex/2026-10-07/co/outputs/Matched_Markers_2026_12_03_v2/repeated_controlled/repeat07/outer_training_keep.tsv
+  --ld-window 999999
+  --ld-window-kb 1000
+  --ld-window-r2 .8
+  --memory 8000
+  --out /mnt/c/Users/parth/Documents/Codex/2026-10-07/co/outputs/Matched_Markers_2026_12_03_v2/repeated_controlled/repeat07/reference_LD
+  --pfile /mnt/c/Users/parth/Documents/Codex/2026-10-07/co/outputs/Matched_Markers_2026_12_03_v2/repeated_controlled/combined_preMAF
+  --r2-unphased
+  --threads 4
+
+Start time: Thu Dec  3 12:29:34 2026
+15855 MiB RAM detected, ~14815 available; reserving 8000 MiB for main
+workspace.
+Using up to 4 compute threads.
+2503 samples (0 females, 0 males, 2503 ambiguous; 2503 founders) loaded from
+/mnt/c/Users/parth/Documents/Codex/2026-10-07/co/outputs/Matched_Markers_2026_12_03_v2/repeated_controlled/combined_preMAF.psam.
+99141 variants loaded from
+/mnt/c/Users/parth/Documents/Codex/2026-10-07/co/outputs/Matched_Markers_2026_12_03_v2/repeated_controlled/combined_preMAF.pvar.
+Note: No phenotype data present.
+--extract: 19905 variants remaining.
+--keep: 1893 samples remaining.
+1893 samples (0 females, 0 males, 1893 ambiguous; 1893 founders) remaining
+after main filters.
+Calculating allele frequencies... 0%67%done.
+19905 variants remaining after main filters.
+Running --r2-unphased with the following filters:
+  --ld-window: 999999
+  --ld-window-kb: 1000
+  --ld-window-r2: 0.8
+--r2-unphased: 0%
+--r2-unphased: Results written to
+/mnt/c/Users/parth/Documents/Codex/2026-10-07/co/outputs/Matched_Markers_2026_12_03_v2/repeated_controlled/repeat07/reference_LD.vcor
+.
+End time: Thu Dec  3 12:29:37 2026

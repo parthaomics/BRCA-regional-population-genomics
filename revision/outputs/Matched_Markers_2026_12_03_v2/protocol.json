@@ -1,0 +1,68 @@
+{
+  "draws": 30,
+  "inventory_counts": {
+    "BRCA1": {
+      "extended": 9954,
+      "flank_only": 9375,
+      "gene": 579
+    },
+    "BRCA2": {
+      "extended": 10989,
+      "flank_only": 10691,
+      "gene": 298
+    }
+  },
+  "limitations": [
+    "Starting pooled MAF/missingness-filtered inventory was ascertained using the full cohort.",
+    "The original test set has already been inspected; this is sensitivity analysis, not independent validation.",
+    "Identical candidate counts do not guarantee identical nonconstant counts, allele-frequency distributions or LD.",
+    "This stage does not control LD, repeat participant splits, or assess ranking stability.",
+    "Across-panel spread describes sampling variation, not a confidence interval. Paired family-bootstrap uncertainty is a subsequent analysis of saved predictions."
+  ],
+  "model_seed": 20261009,
+  "models": {
+    "logistic": {
+      "C": 0.1,
+      "max_iter": 3000,
+      "solver": "lbfgs",
+      "tol": 0.0001
+    },
+    "xgboost": {
+      "learning_rate": 0.05,
+      "max_depth": 3,
+      "n_estimators": 250
+    }
+  },
+  "panel_seed": 20261203,
+  "participants": 2503,
+  "preprocessing": "Remove constant features and fit logistic scaling using training participants only. Record retained counts and training-derived MAF. No retuning: freeze the settings previously selected for both combined inventories.",
+  "quotas": {
+    "BRCA1": 579,
+    "BRCA2": 298
+  },
+  "sampling": "30 uniform draws without replacement within each locus and panel; sampled once before fitting; no outcome-based panel selection. Gene panel is fixed. Extended pools include gene variants; flank-only pools exclude them.",
+  "scope": "First-stage fixed-inventory count-matched sensitivity analysis; combined loci only.",
+  "script_sha256": "3cdf2c796a0699a645b37d181c5e1e676b37a8423ecf3cd4d496a8dac18f9a11",
+  "sources": {
+    "analysis/ML/genotypes/combined_flank1Mb_ALT.features.tsv": "02c9db4327a5f678f475def4da948c61502b43e36de593e9638adb06beb77972",
+    "analysis/ML/genotypes/combined_flank1Mb_ALT.raw": "1d4146a0e0281c4af29a6baf90d1c023b456bb89b6a09778a69d5bd1627421ba",
+    "analysis/ML/genotypes/combined_flank1Mb_ALT_counts.acount": "5b580d6ad7c16d001f4d8b6b7e0aa855bb1f0f412ea81b4aad02a2eb50e7b7ef",
+    "analysis/ML/genotypes/combined_flank1Mb_ALT_pilot.vcf": "2e14e1390a301ef54b82eb489aba116e79aa847657667d5ab2d8e45be71f5b88",
+    "analysis/ML/genotypes/combined_gene_ALT.features.tsv": "fa4f93146f1c58b12ebbb8618716a446cf0c0c2f1fba27148f22204eed2c3dbd",
+    "analysis/ML/genotypes/combined_gene_ALT.raw": "7cc37e9679f244e23ed55db67241b9be3151bebcdbe3091a3e7ea86b4ceecc9c",
+    "analysis/ML/genotypes/combined_gene_ALT_counts.acount": "ddbcb19fa5bebc473f24f2fc1e72f21c4d151bea4b17877e1f432c78dc8cd261",
+    "analysis/ML/genotypes/combined_gene_ALT_pilot.vcf": "676ad6b8de096da29d45d82283d9182c76ef78603944c68d323a1acb6eee5836",
+    "analysis/ML/genotypes/genotype_export_provenance.json": "f81aaa76b5081b476e423d9d53067deaa231be308db3f5f63282ec1fe277e662",
+    "analysis/ML/heldout/heldout_model_metrics.tsv": "8fc84ec3f746b239f484548d1bcdf01058e488a68bd74548618aa8269faa8286",
+    "analysis/ML/training_CV/CV_selected_configurations.tsv": "7b0067fbe0f4a969f4177b97c9ca9741c3b5ce6b50ce13e926ba532179987f7b",
+    "analysis/PCA/combined_flank1Mb.pgen": "dd32859603e383fcd8ca6a7e0fa9ca1b62a80220f6e3febac377e7b8d04203d3",
+    "analysis/PCA/combined_flank1Mb.psam": "137efa16d8b4ffd130fdbea7401f97fac075cd30c998fdb697e841af6b42085b",
+    "analysis/PCA/combined_flank1Mb.pvar": "78afc1e8715848f6a0c9dbd83c7b7fe860a56bbfbda7f449fec8b9bb411cf675",
+    "analysis/PCA/combined_gene.pgen": "c668945589fb7a66e59a7170aa2be4f9a986fc3e3e3a39f69e49fdeb5140ce8b",
+    "analysis/PCA/combined_gene.psam": "137efa16d8b4ffd130fdbea7401f97fac075cd30c998fdb697e841af6b42085b",
+    "analysis/PCA/combined_gene.pvar": "5872454eba4e35dbc4da5fef435361413e12064cfb3b99b79c17e72e6ce8a749",
+    "metadata/ML/splits/sample_split_assignments.tsv": "9a66f09e2e57eb6179b5b583c31618dc74cfd75c111d76083a2837afc4c7e56b"
+  },
+  "test": 501,
+  "training": 2002
+}

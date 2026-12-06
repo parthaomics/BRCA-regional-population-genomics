@@ -1,0 +1,20 @@
+{
+  "files": {
+    "repeat07_BRCA1_flank1Mb_logistic.joblib": "c559c8df1756341df3a86790d2309fdbbfc426f109dcb1e2d589418901c38339",
+    "repeat07_BRCA1_flank1Mb_logistic_predictions.tsv": "4bad13a2590f3d24c92bcd1e239e18851ba283cb09f893f719d82177f65586ae"
+  },
+  "policy_sha256": "2e70c564f1dfb92453e1181f1e4220bea7f9c42a6e4911002d00a21775d698e5",
+  "result": {
+    "accuracy": 0.8822355289421158,
+    "dataset": "BRCA1_flank1Mb",
+    "elapsed_seconds": 3.27,
+    "eligible_features": 9915,
+    "evaluation_samples": 501,
+    "fitting_samples": 2002,
+    "macro_F1": 0.8657867655148795,
+    "model": "logistic",
+    "repeat": 7,
+    "retained_features": 9915,
+    "seed": 20261216
+  }
+}

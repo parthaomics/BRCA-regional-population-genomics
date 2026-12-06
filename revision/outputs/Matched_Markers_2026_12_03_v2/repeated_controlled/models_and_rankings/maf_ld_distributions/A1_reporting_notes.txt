@@ -1,0 +1,50 @@
+A1 distribution reporting: completed
+
+All 450 frozen panels from the final ten-allocation controlled analysis were
+summarised without changing variants, allocations, models or predictions.
+MAF was calculated among called diploid genotypes in each outer training set.
+LD was squared ALT-dosage Pearson correlation, with pairwise-complete calls
+if missing; no imputation was used for these descriptive LD calculations.
+Cross-chromosome pairs were excluded. Primary LD summaries use distances
+0-500 kb inclusive; seven distance bands and all same-locus pairs are supplied.
+Zero-distance allele-defined variant pairs are included and counted explicitly.
+
+MAF and LD histograms, quantiles and ECDFs are supplied for both loci combined
+and separately. Panel distributions were averaged within allocation before
+averaging across allocations; allocation SDs describe variation, not confidence
+intervals based on independent markers, pairs, panels or cohorts.
+
+All panel MAFs matched saved fitting-eligibility statistics. One thousand
+deterministic high-LD pair checks agreed with PLINK within 0.000000500.
+For the LD-pruned panels, 1,500 locus-by-panel-by-fitting-fold diagnostics
+found no within500kb pair above r2=.2 plus numerical tolerance2e-5.
+
+The important qualification is that MAF remains unmatched. For example, in
+801-variant panels mean MAFs were .1838 gene, .1379 extended and .1364 flank.
+After pruning/count matching at58, the corresponding means were .0450,
+.0629 and .0663. Pruning therefore changes the allele-frequency spectrum
+as well as correlation structure. Do not attribute performance changes solely
+to LD, or describe the panels as MAF-matched or biologically independent.
+
+Mean within500kb r2 for801-variant panels was .1773 gene, .0319 extended and
+.0290 flank; after pruning/count matching at58 it was .00415, .00304 and
+.00307. These pooled comparisons also reflect different physical spacing.
+Distance-band summaries allow the spatial component to be examined explicitly.
+
+Suggested Methods addition:
+Training-set MAF and genotype LD distributions were summarised for each sampled
+panel using histograms, quantiles and empirical cumulative distributions. LD
+summaries included same-locus variant pairs within500kb and prespecified distance
+bands. Panel summaries were averaged within allocation before summarising
+allocation variability. Undefined LD pairs were excluded and counted separately.
+
+Suggested Results addition:
+Count-matched inventories retained different allele-frequency and LD profiles.
+LD pruning reduced pairwise correlations but also altered the MAF distribution,
+so the controlled comparisons did not isolate an effect of LD independent of
+marker composition and allele frequency. Full distributions are provided in
+the supplementary reporting tables.
+
+This completes the previously outstanding MAF/LD-distribution reporting for
+the final repeated controlled A1 comparison. The manuscript and existing
+supplementary workbook files have not yet been edited.

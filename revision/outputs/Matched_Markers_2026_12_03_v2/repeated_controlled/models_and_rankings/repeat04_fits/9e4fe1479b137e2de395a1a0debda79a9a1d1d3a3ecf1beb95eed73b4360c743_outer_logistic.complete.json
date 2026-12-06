@@ -1,0 +1,8 @@
+{
+  "files": {
+    "9e4fe1479b137e2de395a1a0debda79a9a1d1d3a3ecf1beb95eed73b4360c743_outer_logistic.joblib": "acef51bc176a7d31200a3aa30644904c415f627adf7ad526d5eca8bea2c6dc25",
+    "9e4fe1479b137e2de395a1a0debda79a9a1d1d3a3ecf1beb95eed73b4360c743_outer_logistic.json": "661cac55f1a87e216647b7b440f91c9114e074b3d1797930195c1b0e2eec43ba",
+    "9e4fe1479b137e2de395a1a0debda79a9a1d1d3a3ecf1beb95eed73b4360c743_outer_logistic_predictions.tsv": "59c09171e9a50487101a0ec4b02416b9eb3971ec2c4014de0cb164f15e71f9fd"
+  },
+  "policy_sha256": "7d15e4e4da799e5a2489e4227dbc070954e40ebcc15f84df918213818c0606e1"
+}

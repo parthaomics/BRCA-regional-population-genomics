@@ -1,0 +1,20 @@
+{
+  "files": {
+    "repeat07_BRCA1_gene_xgboost.joblib": "a9662ed3e1a5cf591df651178959cc8af67bc743a035e0a1d82c02e0a3492931",
+    "repeat07_BRCA1_gene_xgboost_predictions.tsv": "5192f4be441be52f4347204c16b526da78b673f481d9470ddec85bc74a7c2c23"
+  },
+  "policy_sha256": "2e70c564f1dfb92453e1181f1e4220bea7f9c42a6e4911002d00a21775d698e5",
+  "result": {
+    "accuracy": 0.7904191616766467,
+    "dataset": "BRCA1_gene",
+    "elapsed_seconds": 1.16,
+    "eligible_features": 578,
+    "evaluation_samples": 501,
+    "fitting_samples": 2002,
+    "macro_F1": 0.7607302858353867,
+    "model": "xgboost",
+    "repeat": 7,
+    "retained_features": 578,
+    "seed": 20261216
+  }
+}

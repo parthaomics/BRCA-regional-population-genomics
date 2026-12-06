@@ -1,0 +1,73 @@
+Stage	Subset	Super-population	Participants	Family groups
+Holdout	train	ALL	2002	1457
+Holdout	train	AFR	528	350
+Holdout	train	AMR	278	154
+Holdout	train	EAS	403	343
+Holdout	train	EUR	402	307
+Holdout	train	SAS	391	303
+Holdout	test	ALL	501	365
+Holdout	test	AFR	132	88
+Holdout	test	AMR	69	37
+Holdout	test	EAS	101	85
+Holdout	test	EUR	101	78
+Holdout	test	SAS	98	77
+CV fold 1	fit	ALL	1602	1167
+CV fold 1	fit	AFR	422	280
+CV fold 1	fit	AMR	223	124
+CV fold 1	fit	EAS	322	274
+CV fold 1	fit	EUR	322	246
+CV fold 1	fit	SAS	313	243
+CV fold 1	validation	ALL	400	290
+CV fold 1	validation	AFR	106	70
+CV fold 1	validation	AMR	55	30
+CV fold 1	validation	EAS	81	69
+CV fold 1	validation	EUR	80	61
+CV fold 1	validation	SAS	78	60
+CV fold 2	fit	ALL	1602	1165
+CV fold 2	fit	AFR	423	280
+CV fold 2	fit	AMR	222	123
+CV fold 2	fit	EAS	323	274
+CV fold 2	fit	EUR	321	245
+CV fold 2	fit	SAS	313	243
+CV fold 2	validation	ALL	400	292
+CV fold 2	validation	AFR	105	70
+CV fold 2	validation	AMR	56	31
+CV fold 2	validation	EAS	80	69
+CV fold 2	validation	EUR	81	62
+CV fold 2	validation	SAS	78	60
+CV fold 3	fit	ALL	1603	1168
+CV fold 3	fit	AFR	423	282
+CV fold 3	fit	AMR	223	124
+CV fold 3	fit	EAS	322	274
+CV fold 3	fit	EUR	322	246
+CV fold 3	fit	SAS	313	242
+CV fold 3	validation	ALL	399	289
+CV fold 3	validation	AFR	105	68
+CV fold 3	validation	AMR	55	30
+CV fold 3	validation	EAS	81	69
+CV fold 3	validation	EUR	80	61
+CV fold 3	validation	SAS	78	61
+CV fold 4	fit	ALL	1600	1163
+CV fold 4	fit	AFR	422	279
+CV fold 4	fit	AMR	222	122
+CV fold 4	fit	EAS	322	275
+CV fold 4	fit	EUR	322	246
+CV fold 4	fit	SAS	312	241
+CV fold 4	validation	ALL	402	294
+CV fold 4	validation	AFR	106	71
+CV fold 4	validation	AMR	56	32
+CV fold 4	validation	EAS	81	68
+CV fold 4	validation	EUR	80	61
+CV fold 4	validation	SAS	79	62
+CV fold 5	fit	ALL	1601	1165
+CV fold 5	fit	AFR	422	279
+CV fold 5	fit	AMR	222	123
+CV fold 5	fit	EAS	323	275
+CV fold 5	fit	EUR	321	245
+CV fold 5	fit	SAS	313	243
+CV fold 5	validation	ALL	401	292
+CV fold 5	validation	AFR	106	71
+CV fold 5	validation	AMR	56	31
+CV fold 5	validation	EAS	80	68
+CV fold 5	validation	EUR	81	62
+CV fold 5	validation	SAS	78	60

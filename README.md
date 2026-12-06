@@ -1,3 +1,9 @@
+> **Revision update â€” 6 December 2026: independent verification pending.**
+> The December revision code and saved controlled-analysis outputs are in [`revision/`](revision/README.md).
+> The reference archive below describes the original analyses, not all revised results.
+> Internal checks do not constitute independent reviewer verification. No final submission release has been declared.
+> The old figure-regeneration command redraws reference figures; it is not the current controlled Figure 3/S3 workflow.
+
 # BRCA regional population genomics analysis
 
 Analysis code accompanying the study of genomic interval definition, population

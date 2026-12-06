@@ -1,0 +1,86 @@
+{
+  "LD": "Squared Pearson correlation of ALT hardcall dosages; pairwise complete when missing; exclude undefined constant/insufficient pairs and report their count. No genotype imputation for LD.",
+  "MAF": "Called diploid minor allele frequency per variant, unweighted by SHAP. Verify against saved outer-training eligibility statistics.",
+  "aggregation": "First average five panel distribution summaries/proportions within each allocation/condition/scope; then summarise ten allocation means. No pooling of repeated markers or pairs as independent observations.",
+  "assignments_sha256": "2c867f4c4026c6721f6af8c590531b941e479057a4b6ceaf9bea498e1863da3b",
+  "diagnostics": "For LD-small panels also calculate500kb r2 in each original inner fitting partition. Report counts above .2+2e-5 separately from outer-training LD, which can differ.",
+  "distance_bands": [
+    [
+      "0_to_10kb",
+      0,
+      10000
+    ],
+    [
+      "10_to_50kb",
+      10000,
+      50000
+    ],
+    [
+      "50_to_100kb",
+      50000,
+      100000
+    ],
+    [
+      "100_to_200kb",
+      100000,
+      200000
+    ],
+    [
+      "200_to_500kb",
+      200000,
+      500000
+    ],
+    [
+      "500_to_1000kb",
+      500000,
+      1000000
+    ],
+    [
+      "1000_to_2500kb",
+      1000000,
+      2500000
+    ]
+  ],
+  "helpers": {
+    "brca_matched_markers.py": "3cdf2c796a0699a645b37d181c5e1e676b37a8423ecf3cd4d496a8dac18f9a11",
+    "prepare_repeated_controls.py": "235f0c1a6df54dd1e9dd072925a0d1c498cd40e657dffa77bf0c48efdb5e66af"
+  },
+  "histogram_convention": "Bins left-inclusive/right-exclusive, except final right-inclusive. ECDFs include values <= grid point.",
+  "inputs": {
+    "repeat01/INPUTS_COMPLETE.json": "3b50674415fd7ec29c75e6c4a4a0881944de7bb4c6254ff58f9189e5be833587",
+    "repeat02/INPUTS_COMPLETE.json": "3331e773f6b6896736d761bfd548fba004d3c353e226e72ace25f22b4167d3da",
+    "repeat03/INPUTS_COMPLETE.json": "3d8277125b28496def244270baf167d5959a54af96afc033650df9fff97eb5ea",
+    "repeat04/INPUTS_COMPLETE.json": "54d63d5e83603035358f25ec55d2ba92d4b3a49a3529ad6c21fd0a9de7f363e8",
+    "repeat05/INPUTS_COMPLETE.json": "f9b188694ba7c1843d52e9b7d3fa1166da9386466dca061329d732c89e5d8018",
+    "repeat06/INPUTS_COMPLETE.json": "80542e7aa8af7722efe1cc2fbf8a22f5c44907ea4b28487ea765f335a651f8ba",
+    "repeat07/INPUTS_COMPLETE.json": "e744fca5d7ec26bbe23eeabf5fef19157e612d9629fb2bb27537021899c50d6f",
+    "repeat08/INPUTS_COMPLETE.json": "4ef78c460455d637af9f66f9bcbef4f8651238ec388ead439b9be3082e0af3aa",
+    "repeat09/INPUTS_COMPLETE.json": "6eaa5bf50a1f9439342b681536ba0cb57957dc4cc26a4c93fc7c5efc61b87f44",
+    "repeat10/INPUTS_COMPLETE.json": "8805d61a87eedc1a3e2929ef96c9a8ed6f2a504f0c3c2a70bc0c96ba54c6e1bd"
+  },
+  "limitations": "Overlapping panels, family-related participants and repeated allocations; descriptive distributions, no independent-pair inference. Physical-distance opportunities and genomic coverage differ even at matched feature counts. Pooled training LD, not ancestry-specific LD.",
+  "maf_histogram_edges": [
+    0.0,
+    0.01,
+    0.05,
+    0.1,
+    0.2,
+    0.3,
+    0.5
+  ],
+  "panel_plan_sha256": "0b89c3b15e2c0104e35f9d9710bf686c2e2459e66ce274725c091d02d07516db",
+  "participants": "Each allocation outer-training participants only; fixed explanation families and test participants excluded.",
+  "r2_histogram_edges": [
+    0.0,
+    0.01,
+    0.05,
+    0.1,
+    0.2,
+    0.5,
+    0.8,
+    1.0
+  ],
+  "script_sha256": "4f26596c35af05308d9479c3926f5e6153b205cbe103a2a37afb779cea8a0055",
+  "validation": "Compare a deterministic sample of saved PLINK r2>=.8 pairs with direct pairwise-complete correlation; numerical agreement within1e-5. Test r2 implementation with missingness/constant toy examples.",
+  "windows": "Same-locus unique variant pairs only; no cross-chromosome pairs. Primary distances0-500kb inclusive, plus all same-locus pairs and prespecified distance bands. Zero-distance allele-defined records retained and counted."
+}

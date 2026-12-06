@@ -1,0 +1,23 @@
+{
+  "files": {
+    "combined_gene_fold5_logistic.joblib": "944dccaf10bf9026a5abcfa9d24a445bfb1dd9fdfa3f6fca7d56d447d3fdb3a5",
+    "combined_gene_fold5_logistic_predictions.tsv": "c0ca3c50fa8016bd3e21674a85e8ae6a87230cfd624e1f1f285d579990d86ec8"
+  },
+  "policy_sha256": "df0a6a9814bd9690d3dbd8987778080e08cb4c53f1bf5767e2dd1a6993039e34",
+  "result": {
+    "accuracy": 0.8902743142144638,
+    "accuracy_minus_original": 0.007481296758104716,
+    "dataset": "combined_gene",
+    "elapsed_seconds": 0.43,
+    "eligible_features": 870,
+    "evaluation_samples": 401,
+    "fitting_samples": 1601,
+    "macro_F1": 0.8724688283695065,
+    "macro_F1_minus_original": 0.00707655122768347,
+    "model": "logistic",
+    "original_accuracy": 0.8827930174563591,
+    "original_macro_F1": 0.865392277141823,
+    "partition": "fold5",
+    "retained_features": 870
+  }
+}

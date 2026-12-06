@@ -1,0 +1,9 @@
+{
+  "files": {
+    "combined_preMAF.log": "3a3af6eb2c95aa1e92d941f8afaff65fd183f7538510abc5906500bba4daad9b",
+    "combined_preMAF.pgen": "f6049abf776d451520694d00114de43e413bdc88527c0daf0d57e8d59a8e6420",
+    "combined_preMAF.psam": "137efa16d8b4ffd130fdbea7401f97fac075cd30c998fdb697e841af6b42085b",
+    "combined_preMAF.pvar": "9fc4d31da0f5066cbae9c05463bbe99959061b10f1302055fc05701ad842ade8"
+  },
+  "policy_sha256": "d2bc17cbe5e4643db16d5431e7b2c15c79278913543ebcc495b22b557d921004"
+}

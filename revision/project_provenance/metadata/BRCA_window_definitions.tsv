@@ -1,0 +1,7 @@
+gene	chromosome	dataset	start	end	coordinate_convention	annotation_release
+BRCA1	17	gene	43044295	43170327	1-based inclusive	NCBI RefSeq RS_2025_08
+BRCA1	17	flank1Mb	42044295	44170327	1-based inclusive	NCBI RefSeq RS_2025_08
+BRCA1	17	flank500kb	42544295	43670327	1-based inclusive	NCBI RefSeq RS_2025_08
+BRCA2	13	gene	32315077	32400268	1-based inclusive	NCBI RefSeq RS_2025_08
+BRCA2	13	flank1Mb	31315077	33400268	1-based inclusive	NCBI RefSeq RS_2025_08
+BRCA2	13	flank500kb	31815077	32900268	1-based inclusive	NCBI RefSeq RS_2025_08

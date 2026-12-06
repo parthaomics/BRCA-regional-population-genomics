@@ -1,0 +1,14 @@
+{
+  "figure_pages": 1,
+  "histograms_and_ECDFs_verified": true,
+  "outputs_sha256": {
+    "A1_MAF_LD_distributions.pdf": "80d108c19af5b1c58e603f12fcf184dbcbfdd5cb4885332289b8e40388501b5a",
+    "A1_MAF_LD_distributions.png": "2af394f2638043ef2571785d857e3e92b05c2f711b05e13c7f1cef6f8e3190ee",
+    "A1_MAF_LD_distributions.svg": "d454a766c9f71120cee99f538612d89fd5a1404c157667156db282b00925ec94",
+    "A1_reporting_notes.txt": "89e77c814e3aa4ff88da5c3ee026f5d8760163d6d1f06f14e340c406f52f24fa",
+    "combined_panel_overview.tsv": "35b2fb99be39f1f34a44df14da4028bf0435c373bde7b761b081f1c4cdbaf677"
+  },
+  "panel_LD_rows": 12150,
+  "panel_MAF_rows": 1350,
+  "source_complete_sha256": "6c496eef3e815d02b18bf1f7daad89b2152d5762785f28572f5ee7c4e62bbb4a"
+}

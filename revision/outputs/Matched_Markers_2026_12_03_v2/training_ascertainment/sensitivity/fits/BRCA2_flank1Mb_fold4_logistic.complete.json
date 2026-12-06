@@ -1,0 +1,23 @@
+{
+  "files": {
+    "BRCA2_flank1Mb_fold4_logistic.joblib": "54c2b16902170bb6cc815e249d574a38093c6e493f08c9f65ace2d48ed629582",
+    "BRCA2_flank1Mb_fold4_logistic_predictions.tsv": "738fc7c460f210d97372e0f0d1f20ba827b48c2f42740730613eef3bf99c85de"
+  },
+  "policy_sha256": "df0a6a9814bd9690d3dbd8987778080e08cb4c53f1bf5767e2dd1a6993039e34",
+  "result": {
+    "accuracy": 0.8781094527363185,
+    "accuracy_minus_original": -0.0024875621890546595,
+    "dataset": "BRCA2_flank1Mb",
+    "elapsed_seconds": 1.72,
+    "eligible_features": 11077,
+    "evaluation_samples": 402,
+    "fitting_samples": 1600,
+    "macro_F1": 0.8582281647355663,
+    "macro_F1_minus_original": -0.002662733414417584,
+    "model": "logistic",
+    "original_accuracy": 0.8805970149253731,
+    "original_macro_F1": 0.8608908981499839,
+    "partition": "fold4",
+    "retained_features": 11077
+  }
+}

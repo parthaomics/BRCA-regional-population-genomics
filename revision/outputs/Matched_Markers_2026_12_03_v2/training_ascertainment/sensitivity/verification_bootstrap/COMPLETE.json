@@ -1,0 +1,16 @@
+{
+  "verified_fits": 72,
+  "heldout_new": 12,
+  "heldout_original": 12,
+  "bootstrap_replicates": 10000,
+  "filtering_change_intervals": 24,
+  "interval_contrast_intervals": 24,
+  "no_models_refitted": true,
+  "output_sha256": {
+    "paired_filtering_changes.tsv": "0962bbef069ea61793c84d862d50b42e4dcfe11bc3625456629a6a8ad2165945",
+    "paired_interval_contrasts.tsv": "3c830dc249b9937f045f076aed15a522c77ca99ad2ffebc98f1da1c65b4ea068",
+    "CV_descriptive_summary.tsv": "9573957c47e4b7117eca9634148d7a77807121d19624cbd90c41292156e93991",
+    "policy.json": "e0187866097d0cf199949e4968dc1a67e97725a02b6e07d605fdebf0641bb0a1",
+    "distributions.npz": "e2c4339fb952431b729f088a1c3c4234f485bc02acc40a7aefa96765fab29a9a"
+  }
+}

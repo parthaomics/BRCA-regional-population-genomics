@@ -1,0 +1,46 @@
+PLINK v2.0.0-a.6.9 AVX2 (29 Jan 2025)
+Options in effect:
+  --make-pgen
+  --memory 8000
+  --multiallelics-already-joined
+  --out /mnt/c/Users/parth/Documents/Codex/2026-10-07/co/outputs/Matched_Markers_2026_12_03_v2/repeated_controlled/combined_preMAF
+  --pfile /mnt/c/Users/parth/Documents/Codex/2026-10-07/co/outputs/Matched_Markers_2026_12_03_v2/training_ascertainment/BRCA2_preMAF
+  --pmerge /mnt/c/Users/parth/Documents/Codex/2026-10-07/co/outputs/Matched_Markers_2026_12_03_v2/training_ascertainment/BRCA1_preMAF
+  --threads 4
+
+Hostname: ParthaTalukdar
+Working directory: /home/ptalukdar
+Start time: Thu Dec  3 12:27:31 2026
+
+Random number seed: 1796300851
+15855 MiB RAM detected, ~14963 available; reserving 8000 MiB for main
+workspace.
+Using up to 4 compute threads.
+--pmerge: 2503 samples present.
+--pmerge: Merged .psam written to
+/mnt/c/Users/parth/Documents/Codex/2026-10-07/co/outputs/Matched_Markers_2026_12_03_v2/repeated_controlled/combined_preMAF-merge.psam
+.
+--pmerge: 2 .pvar files scanned, headers merged.
+Concatenation job detected.
+Concatenating... 99141/99141 variants complete.
+Results written to
+/mnt/c/Users/parth/Documents/Codex/2026-10-07/co/outputs/Matched_Markers_2026_12_03_v2/repeated_controlled/combined_preMAF-merge.pgen
++
+/mnt/c/Users/parth/Documents/Codex/2026-10-07/co/outputs/Matched_Markers_2026_12_03_v2/repeated_controlled/combined_preMAF-merge.pvar
+.
+2503 samples (0 females, 0 males, 2503 ambiguous; 2503 founders) loaded from
+/mnt/c/Users/parth/Documents/Codex/2026-10-07/co/outputs/Matched_Markers_2026_12_03_v2/repeated_controlled/combined_preMAF-merge.psam.
+99141 variants loaded from
+/mnt/c/Users/parth/Documents/Codex/2026-10-07/co/outputs/Matched_Markers_2026_12_03_v2/repeated_controlled/combined_preMAF-merge.pvar.
+Note: No phenotype data present.
+Writing
+/mnt/c/Users/parth/Documents/Codex/2026-10-07/co/outputs/Matched_Markers_2026_12_03_v2/repeated_controlled/combined_preMAF.psam
+... done.
+Writing
+/mnt/c/Users/parth/Documents/Codex/2026-10-07/co/outputs/Matched_Markers_2026_12_03_v2/repeated_controlled/combined_preMAF.pvar
+... done.
+Writing
+/mnt/c/Users/parth/Documents/Codex/2026-10-07/co/outputs/Matched_Markers_2026_12_03_v2/repeated_controlled/combined_preMAF.pgen
+... done.
+
+End time: Thu Dec  3 12:27:35 2026

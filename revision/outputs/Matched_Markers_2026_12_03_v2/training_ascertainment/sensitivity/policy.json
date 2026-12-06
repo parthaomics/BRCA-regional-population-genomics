@@ -1,0 +1,14 @@
+{
+  "eligible_variants_sha256": "a00a777587fab9cdb82ca0606d7bc7a06e0a30fc2369ce754d5a032ad2716d59",
+  "extraction_complete_sha256": "97160a9825808cf7f1a385846ed2d0829b36ffeac4866e4785c9b3f9c2a477c9",
+  "feature_counts_sha256": "75201e4b13df1b75ce0aa15f4adb37c663399331e112a6484dcd5243580afc7c",
+  "filtering": "Within each fitting partition: MAF>=.01 among called diploid genotypes and variant missingness<=.05. Integer allele-count inequalities; no evaluation samples enter masks.",
+  "helper_sha256": "3cdf2c796a0699a645b37d181c5e1e676b37a8423ecf3cd4d496a8dac18f9a11",
+  "limitations": "Sensitivity to fitting-only filtering within fixed upstream variant-type selection and cohort. Does not replace independent validation or repeated outer splits; new inventories have different sizes.",
+  "model_settings": "Freeze original C=.1 logistic; XGBoost depth3/250trees/lr.05,seed20261009. No retuning; original CV selections treated as fixed, so not a fully nested discovery/tuning pipeline.",
+  "original_inventory_audit": "Full-cohort threshold audit and original dosage checks are provenance checks only; this mask never selects new fitting features.",
+  "outcomes": "Original super-population labels, same family-aware split and fold assignments; six original inventories. Fold metrics descriptive, not independent validation; original held-out set already inspected.",
+  "preprocessing": "Training-only mean imputation if missing; training-only constant-feature removal; logistic scaling fitted within partition. Original cohort retained; sample-level sequencing QC not rerun.",
+  "script_sha256": "5e1cdc7b6d5fdd77cdc81ab88d199bf3393b78b37dd10af7d43d40da7bde848f",
+  "split_sha256": "9a66f09e2e57eb6179b5b583c31618dc74cfd75c111d76083a2837afc4c7e56b"
+}

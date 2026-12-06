@@ -1,0 +1,32 @@
+{
+  "MAF_reference_checks": 450,
+  "PLINK_pairs_checked": 1000,
+  "allocations": 10,
+  "inner_pairs_above_threshold": 0,
+  "inner_pruning_diagnostic_rows": 1500,
+  "maximum_PLINK_absolute_difference": 4.997765867820192e-07,
+  "no_models_refitted": true,
+  "numpy_version": "2.3.5",
+  "outputs_sha256": {
+    "ECDF_summary.tsv": "31ac33ef4b72637318e958d2b880a4e1b06fbf7f21b2d2026a4960d36fe09adc",
+    "LD_distribution_summary.tsv": "30d1b601902132127f26643e5794a585139717e022876b30930e686cd98353ba",
+    "LD_histogram_summary.tsv": "185a60548a0bf35feb3b5d8f3a3ce31819761b49701aa84cd45e2283e66d15ac",
+    "MAF_distribution_summary.tsv": "55bb8a2634e2e7b92632f6ee98b880ee0fe66fd6fcd248ba1bb5af8a3ed17166",
+    "MAF_histogram_summary.tsv": "f75987c537bc9772a8b6d94dbd2e36cfeb09846d65f563b3984e7b48406a907a",
+    "PLINK_LD_crosscheck.tsv": "76be98b4d34ee38a60c0803fd13799749450fae19b867e0ad2248868db86fad7",
+    "inner_fitting_LD_diagnostics.tsv": "303217cb690a4b687d341818c4e461b5c91c19e6b8856c0a202cf2911b8f57a9",
+    "panel_ECDFs.tsv": "ecee3de8dba6df3ef727437dcbade30d8a03865cae3f8c0f134e65a8191526e2",
+    "panel_LD_histograms.tsv": "21cb7f035f169e2a5c53f31f86457d1274a3ad768a97860c868ffa900d40c37d",
+    "panel_LD_summary.tsv": "fd759b80981c6dd8e08240ef3ebce1a557f6b28e9b7785e2b953b72e88aa0fa8",
+    "panel_MAF_histograms.tsv": "87e342ac67eecc629cdb184d65eb3547d6825145f91dda7d5f70cabe47b30262",
+    "panel_MAF_summary.tsv": "8ef7cf98aab77184527b77d94ea9fd0001a084f64549ef4cbaf721312960c40b",
+    "per_allocation_ECDF_summary.tsv": "984796cc044173245c6947f241e79f472f43b569dbe4fbc0168e1fdb607f6292",
+    "per_allocation_LD_distribution_summary.tsv": "a065efcdc04241118f6f6b3c543ce1d28784e7c6e401a8353e36e023cca44b8d",
+    "per_allocation_LD_histogram_summary.tsv": "2c19d7bd0dd8d6f086914009d75a7e6a0b912dcfd0197bd1120cdd3d1c6460f2",
+    "per_allocation_MAF_distribution_summary.tsv": "04515d2e11b98a6035cee22408559d0e3ba1785973eef41be5dda17e952073f9",
+    "per_allocation_MAF_histogram_summary.tsv": "be5b0356424e72f16de479bf84017f36b784dcd1bb6403fa6aa68c3e9fdcd9b4"
+  },
+  "panels": 450,
+  "policy_sha256": "6c7170310b85fa43bdbb3be066d05c007ed346c4488401e9589084bec7dc9b1e",
+  "status": "MAF and LD distributions complete"
+}

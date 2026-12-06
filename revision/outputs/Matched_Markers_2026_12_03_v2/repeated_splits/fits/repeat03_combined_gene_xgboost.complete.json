@@ -1,0 +1,20 @@
+{
+  "files": {
+    "repeat03_combined_gene_xgboost.joblib": "53b917dd036ca2cf16738ece562f93b4958874613b835c61eaabbd85dff0f20c",
+    "repeat03_combined_gene_xgboost_predictions.tsv": "2455da5998309f5d07b7c1398f7cac3f8071e0fc44cef10ad5a866a03ecaf328"
+  },
+  "policy_sha256": "2e70c564f1dfb92453e1181f1e4220bea7f9c42a6e4911002d00a21775d698e5",
+  "result": {
+    "accuracy": 0.8725099601593626,
+    "dataset": "combined_gene",
+    "elapsed_seconds": 1.84,
+    "eligible_features": 866,
+    "evaluation_samples": 502,
+    "fitting_samples": 2001,
+    "macro_F1": 0.8549439683340083,
+    "model": "xgboost",
+    "repeat": 3,
+    "retained_features": 866,
+    "seed": 20261212
+  }
+}

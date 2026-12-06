@@ -1,0 +1,80 @@
+{
+  "status": "passed",
+  "contrasts": [
+    {
+      "analysis": "original",
+      "model": "logistic",
+      "metric": "accuracy",
+      "difference": 0.03792415169660679,
+      "lower": 0.013806706114398489,
+      "upper": 0.06336704529348634,
+      "stored_comparison": "original: extended minus gene"
+    },
+    {
+      "analysis": "original",
+      "model": "logistic",
+      "metric": "macro_F1",
+      "difference": 0.03783141136563317,
+      "lower": 0.0095550093543977,
+      "upper": 0.06652791698258685,
+      "stored_comparison": "original: extended minus gene"
+    },
+    {
+      "analysis": "original",
+      "model": "xgboost",
+      "metric": "accuracy",
+      "difference": 0.05788423153692612,
+      "lower": 0.029821073558648048,
+      "upper": 0.0865214911516342,
+      "stored_comparison": "original: extended minus gene"
+    },
+    {
+      "analysis": "original",
+      "model": "xgboost",
+      "metric": "macro_F1",
+      "difference": 0.06011334325951301,
+      "lower": 0.027568959060088893,
+      "upper": 0.09422441180836416,
+      "stored_comparison": "original: extended minus gene"
+    },
+    {
+      "analysis": "training_only",
+      "model": "logistic",
+      "metric": "accuracy",
+      "difference": 0.03992015968063867,
+      "lower": 0.015655577299412915,
+      "upper": 0.06542103854901286,
+      "stored_comparison": "training_only: extended minus gene"
+    },
+    {
+      "analysis": "training_only",
+      "model": "logistic",
+      "metric": "macro_F1",
+      "difference": 0.03913274816880585,
+      "lower": 0.011366119634167475,
+      "upper": 0.06776025079176752,
+      "stored_comparison": "training_only: extended minus gene"
+    },
+    {
+      "analysis": "training_only",
+      "model": "xgboost",
+      "metric": "accuracy",
+      "difference": 0.053892215568862256,
+      "lower": 0.02548894900425926,
+      "upper": 0.0828285816747356,
+      "stored_comparison": "training_only: extended minus gene"
+    },
+    {
+      "analysis": "training_only",
+      "model": "xgboost",
+      "metric": "macro_F1",
+      "difference": 0.055674823801072915,
+      "lower": 0.0224879246215624,
+      "upper": 0.09000511568466829,
+      "stored_comparison": "training_only: extended minus gene"
+    }
+  ],
+  "bootstrap_resamples": 10000,
+  "shared_family_weights": true,
+  "scope": "Recomputed from packaged participant predictions and saved bootstrap weights; no model refitting and no independent reviewer audit."
+}

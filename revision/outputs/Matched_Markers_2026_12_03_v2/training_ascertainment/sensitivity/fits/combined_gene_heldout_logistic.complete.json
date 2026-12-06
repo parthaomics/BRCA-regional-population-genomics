@@ -1,0 +1,23 @@
+{
+  "files": {
+    "combined_gene_heldout_logistic.joblib": "957056e4692051068a4cb500c706f336f80ee6f808f2ac16ea4060061edbf044",
+    "combined_gene_heldout_logistic_predictions.tsv": "5a4febe6344b488f3568cf8b29e68dd6f7d171c98fa4596e6d7d620a4d5e08d9"
+  },
+  "policy_sha256": "df0a6a9814bd9690d3dbd8987778080e08cb4c53f1bf5767e2dd1a6993039e34",
+  "result": {
+    "accuracy": 0.908183632734531,
+    "accuracy_minus_original": 0.0,
+    "dataset": "combined_gene",
+    "elapsed_seconds": 0.51,
+    "eligible_features": 874,
+    "evaluation_samples": 501,
+    "fitting_samples": 2002,
+    "macro_F1": 0.8982232716585294,
+    "macro_F1_minus_original": 0.001120327960975609,
+    "model": "logistic",
+    "original_accuracy": 0.908183632734531,
+    "original_macro_F1": 0.8971029436975538,
+    "partition": "heldout",
+    "retained_features": 874
+  }
+}

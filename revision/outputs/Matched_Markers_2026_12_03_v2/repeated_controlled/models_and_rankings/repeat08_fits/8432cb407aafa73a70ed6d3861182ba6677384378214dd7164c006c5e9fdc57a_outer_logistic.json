@@ -1,0 +1,12 @@
+{
+  "accuracy": 0.6913319238900634,
+  "candidate_features": 58,
+  "elapsed_seconds": 0.14,
+  "evaluation_samples": 473,
+  "fitting_samples": 1893,
+  "macro_F1": 0.6393259052038708,
+  "model": "logistic",
+  "partition": "outer",
+  "repeat": 8,
+  "retained_features": 58
+}

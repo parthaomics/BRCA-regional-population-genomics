@@ -1,0 +1,20 @@
+{
+  "files": {
+    "repeat10_combined_flank1Mb_logistic.joblib": "d0e45edf0bcb7da6423e60b982cb4c2bef7acc19366838be209fdf99ee0d205e",
+    "repeat10_combined_flank1Mb_logistic_predictions.tsv": "37414cac56418d24b0c185d66caf842a70abed607432de8bc5010c2312c8eca4"
+  },
+  "policy_sha256": "2e70c564f1dfb92453e1181f1e4220bea7f9c42a6e4911002d00a21775d698e5",
+  "result": {
+    "accuracy": 0.9401197604790419,
+    "dataset": "combined_flank1Mb",
+    "elapsed_seconds": 3.42,
+    "eligible_features": 20807,
+    "evaluation_samples": 501,
+    "fitting_samples": 2002,
+    "macro_F1": 0.926732554723055,
+    "model": "logistic",
+    "repeat": 10,
+    "retained_features": 20807,
+    "seed": 20261219
+  }
+}

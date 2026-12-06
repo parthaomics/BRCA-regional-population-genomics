@@ -1,0 +1,23 @@
+{
+  "files": {
+    "BRCA2_flank1Mb_heldout_xgboost.joblib": "982da7e650087cd55ab3a95edc021c40dc8f18412264937a3400a00e06461713",
+    "BRCA2_flank1Mb_heldout_xgboost_predictions.tsv": "9543be26e0e6dda0a1a0e90e7b893319cf9815f101a2b8d587137be912d72833"
+  },
+  "policy_sha256": "df0a6a9814bd9690d3dbd8987778080e08cb4c53f1bf5767e2dd1a6993039e34",
+  "result": {
+    "accuracy": 0.8882235528942116,
+    "accuracy_minus_original": -0.001996007984031878,
+    "dataset": "BRCA2_flank1Mb",
+    "elapsed_seconds": 20.68,
+    "eligible_features": 10996,
+    "evaluation_samples": 501,
+    "fitting_samples": 2002,
+    "macro_F1": 0.8638599324673523,
+    "macro_F1_minus_original": -0.00181139349632653,
+    "model": "xgboost",
+    "original_accuracy": 0.8902195608782435,
+    "original_macro_F1": 0.8656713259636788,
+    "partition": "heldout",
+    "retained_features": 10996
+  }
+}

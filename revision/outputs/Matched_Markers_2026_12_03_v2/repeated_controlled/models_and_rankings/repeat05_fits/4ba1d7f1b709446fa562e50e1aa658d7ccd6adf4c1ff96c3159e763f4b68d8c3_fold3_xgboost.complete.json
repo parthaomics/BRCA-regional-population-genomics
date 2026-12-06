@@ -1,0 +1,9 @@
+{
+  "files": {
+    "4ba1d7f1b709446fa562e50e1aa658d7ccd6adf4c1ff96c3159e763f4b68d8c3_fold3_xgboost.joblib": "74c519346e186bf0e8f5e81caf676deac98152ba29375902e4a68866fd855bc0",
+    "4ba1d7f1b709446fa562e50e1aa658d7ccd6adf4c1ff96c3159e763f4b68d8c3_fold3_xgboost.json": "5b3b8ac80774d86ac415af8a139a6aad0c7f5e860edebf382ccfc16f9bcba24e",
+    "4ba1d7f1b709446fa562e50e1aa658d7ccd6adf4c1ff96c3159e763f4b68d8c3_fold3_xgboost.npz": "c575638bc1f3ebd6361bbaf7a13542b42affac5e1d12e1d9b527a8e6ff803c24",
+    "4ba1d7f1b709446fa562e50e1aa658d7ccd6adf4c1ff96c3159e763f4b68d8c3_fold3_xgboost_predictions.tsv": "f7de1bf9d43047f903383139e22fdfa0979b4404aa27bc1864c408a9fefe2e7b"
+  },
+  "policy_sha256": "7d15e4e4da799e5a2489e4227dbc070954e40ebcc15f84df918213818c0606e1"
+}

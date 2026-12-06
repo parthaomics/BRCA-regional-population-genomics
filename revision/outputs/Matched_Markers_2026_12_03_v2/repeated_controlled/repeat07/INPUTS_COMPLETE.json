@@ -1,0 +1,91 @@
+{
+  "counts": [
+    {
+      "common_LD": 45,
+      "common_unpruned": 548,
+      "inventory": "gene",
+      "locus": "BRCA1",
+      "repeat": 7
+    },
+    {
+      "common_LD": 26,
+      "common_unpruned": 291,
+      "inventory": "gene",
+      "locus": "BRCA2",
+      "repeat": 7
+    },
+    {
+      "common_LD": 679,
+      "common_unpruned": 9376,
+      "inventory": "extended",
+      "locus": "BRCA1",
+      "repeat": 7
+    },
+    {
+      "common_LD": 777,
+      "common_unpruned": 10529,
+      "inventory": "extended",
+      "locus": "BRCA2",
+      "repeat": 7
+    },
+    {
+      "common_LD": 642,
+      "common_unpruned": 8828,
+      "inventory": "flank_only",
+      "locus": "BRCA1",
+      "repeat": 7
+    },
+    {
+      "common_LD": 766,
+      "common_unpruned": 10238,
+      "inventory": "flank_only",
+      "locus": "BRCA2",
+      "repeat": 7
+    }
+  ],
+  "eligibility_counts": [
+    {
+      "eligible_variants": 21094,
+      "fitting_samples": 1893,
+      "partition": "outer",
+      "repeat": 7
+    },
+    {
+      "eligible_variants": 20943,
+      "fitting_samples": 1515,
+      "partition": "fold1",
+      "repeat": 7
+    },
+    {
+      "eligible_variants": 20953,
+      "fitting_samples": 1514,
+      "partition": "fold2",
+      "repeat": 7
+    },
+    {
+      "eligible_variants": 21022,
+      "fitting_samples": 1514,
+      "partition": "fold3",
+      "repeat": 7
+    },
+    {
+      "eligible_variants": 20879,
+      "fitting_samples": 1514,
+      "partition": "fold4",
+      "repeat": 7
+    },
+    {
+      "eligible_variants": 20840,
+      "fitting_samples": 1515,
+      "partition": "fold5",
+      "repeat": 7
+    }
+  ],
+  "files": {
+    "common_LD_variants.tsv": "11a7796be78248545d861fbfbd302f08a4969a7a4e60f8b7547c9009f259a6d2",
+    "common_eligible_variants.tsv": "a251e6542b1f50e8723b99c0beb67ece548328d13d8df1de4e8fa2ff1d1fc773",
+    "fitting_eligibility.npz": "b512fafbf3a87ec043e386f053c4b2e19dae1cf6f69f1dc8a06ffb52ed57808a",
+    "reference_LD.vcor": "a3da6112b9cf30d4d891be0b8b6f4b587cc79564a3dcb552413d10973a26f585"
+  },
+  "policy_sha256": "d2bc17cbe5e4643db16d5431e7b2c15c79278913543ebcc495b22b557d921004"
+}

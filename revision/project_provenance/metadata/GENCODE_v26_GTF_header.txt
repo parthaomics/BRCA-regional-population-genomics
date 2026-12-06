@@ -1,0 +1,5 @@
+##description: evidence-based annotation of the human genome (GRCh38), version 26 (Ensembl 88)
+##provider: GENCODE
+##contact: gencode-help@sanger.ac.uk
+##format: gtf
+##date: 2017-03-14

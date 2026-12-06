@@ -1,0 +1,8 @@
+{
+  "files": {
+    "extended_fold5.log": "af44ee70a9de26d01ff15b2b98d2033acd34de26822910914f52934800268014",
+    "extended_fold5.prune.in": "19c6bfcea5f68a2ab532d65857e3c779778925b2b0f22054b2423f9cecca9f13",
+    "extended_fold5.prune.out": "ece7fda1147b57160cc097f0365e3637e49bdb86d365718eb4aecc718c5623f4"
+  },
+  "policy_sha256": "d2bc17cbe5e4643db16d5431e7b2c15c79278913543ebcc495b22b557d921004"
+}
