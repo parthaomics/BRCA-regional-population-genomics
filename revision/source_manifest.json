@@ -66204,8 +66204,8 @@
     },
     {
       "path": "revision/README.md",
-      "bytes": 3286,
-      "sha256": "ed778e5d4bdbd3449c89e575ecd53e1b7990b6490613e62edb4711a0d32ba857"
+      "bytes": 3513,
+      "sha256": "90cecf8a61414ad0896642191dd30bbe98bd993df2e96a9ef5cb352da0fde84c"
     },
     {
       "path": "revision/verification/principal_contrasts_check.json",
@@ -66364,8 +66364,8 @@
     },
     {
       "path": "revision/reporting/README.md",
-      "bytes": 2868,
-      "sha256": "b11546e2a157068ddc94a8059c5a6a4035f65526892fe3fea144219f285a17d1"
+      "bytes": 3778,
+      "sha256": "274af8a00d395e9ed5fd5e3a1393438abf3227647496c41539bde6bfb5dc7d0e"
     },
     {
       "path": "revision/reporting/rebuild_figure1.py",
@@ -66461,6 +66461,21 @@
       "path": "revision/work/s6_update/verify_s6.py",
       "bytes": 6488,
       "sha256": "8d8e64e19a975f172888bcbadf2128d373ce91f1ff193fd6ba0ecb069038a653"
+    },
+    {
+      "path": "revision/reporting/rebuild_figure3_s3.py",
+      "bytes": 2095,
+      "sha256": "9778c696100805c295871cc7653004ca60322d8c76502b7e3d2667fca078127a"
+    },
+    {
+      "path": "revision/reporting/assets/figure3_source_provenance.json",
+      "bytes": 342,
+      "sha256": "34481356a911b43bb54fe3a9a937cdc3c2f7c6d4d2cc87800bc54b22d4997328"
+    },
+    {
+      "path": "revision/reporting/assets/Figure_3_Heldout_Classification_Paired_Contrasts.pdf",
+      "bytes": 472582,
+      "sha256": "6c3dc2799fbe18a6fcea5c7329bba2a6c3298c524fbb3d9221571d23df9a2534"
     }
   ],
   "upstream_sources": "Exact historical upstream paths and hashes remain in the preserved policies and recorded metadata. Raw genotypes/model binaries not redistributed.",
@@ -66469,6 +66484,8 @@
     "scope": "Added historical reporting sources and saved-result rebuild commands, typed payloads, donor sheets and public layout template. No new model fitting or independent verification.",
     "S6_rebuild_compared_cells": 448046,
     "S6_rebuild_differences": 0,
-    "Figure1_render_matches_saved": true
+    "Figure1_render_matches_saved": true,
+    "Figure3_and_both_S3_page_renders_match_saved": true,
+    "Figure3_S3_wrapper": "revision/reporting/rebuild_figure3_s3.py"
   }
 }

@@ -26,6 +26,9 @@ against all 23 submitted worksheets (448,046 compared cells; no differences).
 matched the saved Figure 1. Neither command reruns model fitting or provides
 independent reviewer verification. No submitted workbook/manuscript was changed.
 
-The revised Figure 3/S3 builder still has its recorded source-PDF, font and
-workbook dependencies. These additions do not make the full genomic workflow a
-tested portable raw-to-final pipeline.
+The saved-result Figure 3/S3 wrapper is now
+`reporting/rebuild_figure3_s3.py`. It uses packaged source artwork and rebuilds
+its S6 input, removing the fixed project/workbook paths. The supplied font
+directory remains explicit; fonts are not redistributed. Rebuilt Figure 3 and
+both S3 pages matched the saved images. These reporting commands do not make the
+full genomic workflow a tested portable raw-to-final pipeline.

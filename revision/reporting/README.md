@@ -47,9 +47,28 @@ donor sheets and package maps are retained in `assets/`. Use the portable Python
 rebuild command above for the final saved reporting instead of executing the
 historical staged builders against an already completed workbook.
 
-The revised Figure 3/S3 source builder remains in
-`revision/work/update_controlled_ranking_figures.py`; its original Windows paths,
-source PDF, fonts and supplied S6 dependencies are still documented limitations.
+## Rebuild revised Figure 3 and Supplementary Figure S3
+
+Install `reportlab`, `pypdf`, `pypdfium2`, `Pillow`, `openpyxl` and `lxml`:
+
+```bash
+python revision/reporting/rebuild_figure3_s3.py --out generated/figure3_s3 --font-dir C:/Windows/Fonts
+```
+
+This wrapper uses the packaged paired-contrast source PDF in `assets/` and
+rebuilds its S6 input from the packaged typed payloads. It redirects the
+historical builder's Windows project path, source-PDF path and output path in
+memory, without changing the archived builder or the fitted results. Only the
+font directory remains an explicit external input, as for Figure 1. Source
+artwork is fingerprinted in `assets/figure3_source_provenance.json`.
+
+The command produces revised Figure 3, the two-page S3 PDF, both S3 PNG pages,
+captions, plotted estimates and a verification record. Rebuilt Figure 3 and both
+S3 page images matched the saved figures pixel-for-pixel. PDF byte hashes can
+differ because creation metadata changes. No model was refitted.
+
+The preserved source builder remains in
+`revision/work/update_controlled_ranking_figures.py`; prefer the wrapper above.
 The root `tools/plot_reference_figures.py` redraws historical reference figures,
 not the revised controlled Figure 3/S3.
 
