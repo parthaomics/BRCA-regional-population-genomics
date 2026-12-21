@@ -66204,8 +66204,8 @@
     },
     {
       "path": "revision/README.md",
-      "bytes": 2369,
-      "sha256": "aa452885be49080e8f6c606057e8dc75143b3816ccd4d75c90f70722918b7e25"
+      "bytes": 3286,
+      "sha256": "ed778e5d4bdbd3449c89e575ecd53e1b7990b6490613e62edb4711a0d32ba857"
     },
     {
       "path": "revision/verification/principal_contrasts_check.json",
@@ -66361,8 +66361,114 @@
       "path": "tools/verify_revision_manifest.py",
       "bytes": 509,
       "sha256": "f39ca9424523461813dda7996b93b23dc9107595434ca7d1fe589a2ae38ecc51"
+    },
+    {
+      "path": "revision/reporting/README.md",
+      "bytes": 2868,
+      "sha256": "b11546e2a157068ddc94a8059c5a6a4035f65526892fe3fea144219f285a17d1"
+    },
+    {
+      "path": "revision/reporting/rebuild_figure1.py",
+      "bytes": 1197,
+      "sha256": "71544a6780d2ba10599b8a680d5351f4606b2de40e342ed31d7700ce20e146d4"
+    },
+    {
+      "path": "revision/reporting/rebuild_s6.py",
+      "bytes": 4996,
+      "sha256": "8ecdf0678c691bdd108235a4948f34481577fd6d7a36fa6cada84e25cba626d9"
+    },
+    {
+      "path": "revision/work/build_figure1_revision_controls.py",
+      "bytes": 9055,
+      "sha256": "779aecab679b3b3d3e4ba04cc85b05e95bb9a9b08e3f0dbc2fc46cfb1165b2cc"
+    },
+    {
+      "path": "revision/reporting/assets/S6_layout_template.xlsx",
+      "bytes": 1151507,
+      "sha256": "f15eb1ca5bd2065fab7c34f5204177944e4425e959642cef63efd33571eee007"
+    },
+    {
+      "path": "revision/reporting/assets/template_provenance.json",
+      "bytes": 469,
+      "sha256": "c470ec431cb270cb99cf4155cc2c0a8783d0bf69a9e1f2225660ee03b86220a2"
+    },
+    {
+      "path": "revision/reporting/assets/S6_Filtering_Update_2026_12_05/locations.json",
+      "bytes": 1630,
+      "sha256": "4d557d9a807a37ed20a4c09a2517303e67759b4f6b4b7975f51480a9e9af5f2c"
+    },
+    {
+      "path": "revision/reporting/assets/S6_Filtering_Update_2026_12_05/new_sheets.xlsx",
+      "bytes": 25145,
+      "sha256": "6196251ce0799723ce97a34e4f7230bc7351a9cf764644dcc2c3b624ac714bd5"
+    },
+    {
+      "path": "revision/reporting/assets/S6_Filtering_Update_2026_12_05/packaging.json",
+      "bytes": 1801,
+      "sha256": "06ffa203d0aebd9941feb4e4e66eaccb0aac0c36f04dfacb4458fcb01ab97f7d"
+    },
+    {
+      "path": "revision/reporting/assets/S6_Filtering_Update_2026_12_05/payload.json",
+      "bytes": 68705,
+      "sha256": "7f97dde3e76a894c4f72bc553af1b8eebc2dc0ead35fd7a8c8a4ff5f8dbe7819"
+    },
+    {
+      "path": "revision/reporting/assets/S6_Update_2026_12_05/locations.json",
+      "bytes": 5953,
+      "sha256": "586cbeaf3acd03019413b63a4dfd62d49bf767eb19de69feca35e40d82b611cb"
+    },
+    {
+      "path": "revision/reporting/assets/S6_Update_2026_12_05/new_sheets.xlsx",
+      "bytes": 1610825,
+      "sha256": "a6e57313cb9b6338a5ccea6644b2616c2018ac8b33e865393961461c82d98f90"
+    },
+    {
+      "path": "revision/reporting/assets/S6_Update_2026_12_05/packaging.json",
+      "bytes": 2824,
+      "sha256": "5c5eea6cb5fbafe6c7c19f30046e2b1ae8402e4c660cea0385e460f28c26cebb"
+    },
+    {
+      "path": "revision/reporting/assets/S6_Update_2026_12_05/payload.json",
+      "bytes": 8435012,
+      "sha256": "9bac5a778ce33d21fa734429778950834f2b6fe771c0bbc65909272d308a19ad"
+    },
+    {
+      "path": "revision/work/s6_update/add_filtering.py",
+      "bytes": 8544,
+      "sha256": "2d8ad785564ba324ab49ba2a5bf3f360eff36f4b1686543a71d2d5a872e55dd2"
+    },
+    {
+      "path": "revision/work/s6_update/build_s6.mjs",
+      "bytes": 7846,
+      "sha256": "3f74396c599ba654679cba79f5185c41f0e86433f772ea8597836dbff8b81ed3"
+    },
+    {
+      "path": "revision/work/s6_update/package_s6.py",
+      "bytes": 12547,
+      "sha256": "3ba7c280d0f25a3c022a30b12d7ad1eb8e90d6d4fced5e27fc4aee8193394a5b"
+    },
+    {
+      "path": "revision/work/s6_update/prepare_payload.py",
+      "bytes": 27803,
+      "sha256": "362c1ff8f1d140afbb922a123dccd8cc77a2881b371e9366923e907b22ba0b1b"
+    },
+    {
+      "path": "revision/work/s6_update/verify_filtering.py",
+      "bytes": 3326,
+      "sha256": "21275b930a94f8078dd90a32b2c4a130fed938b43c020d8f3828052d984e4f95"
+    },
+    {
+      "path": "revision/work/s6_update/verify_s6.py",
+      "bytes": 6488,
+      "sha256": "8d8e64e19a975f172888bcbadf2128d373ce91f1ff193fd6ba0ecb069038a653"
     }
   ],
   "upstream_sources": "Exact historical upstream paths and hashes remain in the preserved policies and recorded metadata. Raw genotypes/model binaries not redistributed.",
-  "excluded": "Manuscript/workbook snapshots, private review ZIP and correspondence excluded."
+  "excluded": "Manuscript/workbook snapshots, private review ZIP and correspondence excluded.",
+  "reporting_update": {
+    "scope": "Added historical reporting sources and saved-result rebuild commands, typed payloads, donor sheets and public layout template. No new model fitting or independent verification.",
+    "S6_rebuild_compared_cells": 448046,
+    "S6_rebuild_differences": 0,
+    "Figure1_render_matches_saved": true
+  }
 }

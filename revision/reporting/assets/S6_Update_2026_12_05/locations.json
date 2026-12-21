@@ -1,0 +1,268 @@
+[
+  {
+    "name": "Panel design",
+    "lastRow": 789,
+    "lastColumn": 8,
+    "sections": [
+      {
+        "title": "Design and interpretation",
+        "header": 6,
+        "firstData": 7,
+        "lastData": 27,
+        "columns": 2,
+        "layout": "wide_description"
+      },
+      {
+        "title": "Matched predictor counts",
+        "header": 33,
+        "firstData": 34,
+        "lastData": 36,
+        "columns": 5,
+        "layout": null
+      },
+      {
+        "title": "Allocation and population counts",
+        "header": 42,
+        "firstData": 43,
+        "lastData": 222,
+        "columns": 5,
+        "layout": null
+      },
+      {
+        "title": "Training-derived candidate counts",
+        "header": 228,
+        "firstData": 229,
+        "lastData": 288,
+        "columns": 5,
+        "layout": null
+      },
+      {
+        "title": "Sampled panels",
+        "header": 294,
+        "firstData": 295,
+        "lastData": 744,
+        "columns": 8,
+        "layout": null
+      },
+      {
+        "title": "Distribution verification",
+        "header": 750,
+        "firstData": 751,
+        "lastData": 753,
+        "columns": 3,
+        "layout": "wide_result"
+      },
+      {
+        "title": "Analysis-source catalogue",
+        "header": 759,
+        "firstData": 760,
+        "lastData": 789,
+        "columns": 3,
+        "layout": "wide_result"
+      }
+    ]
+  },
+  {
+    "name": "Classification",
+    "lastRow": 1680,
+    "lastColumn": 11,
+    "sections": [
+      {
+        "title": "Classification across allocations",
+        "header": 6,
+        "firstData": 7,
+        "lastData": 42,
+        "columns": 9,
+        "layout": null
+      },
+      {
+        "title": "Allocation means",
+        "header": 48,
+        "firstData": 49,
+        "lastData": 408,
+        "columns": 7,
+        "layout": null
+      },
+      {
+        "title": "Variation among panel draws",
+        "header": 414,
+        "firstData": 415,
+        "lastData": 774,
+        "columns": 8,
+        "layout": null
+      },
+      {
+        "title": "Individual outer classifier results",
+        "header": 780,
+        "firstData": 781,
+        "lastData": 1680,
+        "columns": 11,
+        "layout": null
+      }
+    ]
+  },
+  {
+    "name": "Paired contrasts",
+    "lastRow": 276,
+    "lastColumn": 11,
+    "sections": [
+      {
+        "title": "Paired differences across allocations",
+        "header": 6,
+        "firstData": 7,
+        "lastData": 30,
+        "columns": 11,
+        "layout": null
+      },
+      {
+        "title": "Allocation-specific paired confidence intervals",
+        "header": 36,
+        "firstData": 37,
+        "lastData": 276,
+        "columns": 8,
+        "layout": null
+      }
+    ]
+  },
+  {
+    "name": "Ranking stability",
+    "lastRow": 6548,
+    "lastColumn": 15,
+    "sections": [
+      {
+        "title": "Ranking stability across allocations",
+        "header": 6,
+        "firstData": 7,
+        "lastData": 184,
+        "columns": 10,
+        "layout": null
+      },
+      {
+        "title": "Paired stability contrasts across allocations",
+        "header": 190,
+        "firstData": 191,
+        "lastData": 306,
+        "columns": 12,
+        "layout": null
+      },
+      {
+        "title": "Allocation-level ranking estimates",
+        "header": 312,
+        "firstData": 313,
+        "lastData": 2092,
+        "columns": 9,
+        "layout": null
+      },
+      {
+        "title": "Panel-level stability and selection sizes",
+        "header": 2098,
+        "firstData": 2099,
+        "lastData": 6548,
+        "columns": 15,
+        "layout": null
+      }
+    ]
+  },
+  {
+    "name": "MAF distributions",
+    "lastRow": 4566,
+    "lastColumn": 14,
+    "sections": [
+      {
+        "title": "MAF distribution across allocations",
+        "header": 6,
+        "firstData": 7,
+        "lastData": 33,
+        "columns": 12,
+        "layout": null
+      },
+      {
+        "title": "MAF histogram proportions",
+        "header": 39,
+        "firstData": 40,
+        "lastData": 201,
+        "columns": 9,
+        "layout": null
+      },
+      {
+        "title": "MAF summaries within allocation",
+        "header": 207,
+        "firstData": 208,
+        "lastData": 477,
+        "columns": 12,
+        "layout": null
+      },
+      {
+        "title": "Panel-level MAF summaries",
+        "header": 483,
+        "firstData": 484,
+        "lastData": 1833,
+        "columns": 14,
+        "layout": null
+      },
+      {
+        "title": "MAF cumulative distributions",
+        "header": 1839,
+        "firstData": 1840,
+        "lastData": 4566,
+        "columns": 8,
+        "layout": null
+      }
+    ]
+  },
+  {
+    "name": "LD distributions",
+    "lastRow": 11337,
+    "lastColumn": 17,
+    "sections": [
+      {
+        "title": "LD distributions across allocations",
+        "header": 6,
+        "firstData": 7,
+        "lastData": 249,
+        "columns": 16,
+        "layout": null
+      },
+      {
+        "title": "LD histogram proportions",
+        "header": 255,
+        "firstData": 256,
+        "lastData": 1956,
+        "columns": 10,
+        "layout": null
+      },
+      {
+        "title": "LD summaries within allocation",
+        "header": 1962,
+        "firstData": 1963,
+        "lastData": 4392,
+        "columns": 13,
+        "layout": null
+      },
+      {
+        "title": "Panel-level LD for primary and full windows",
+        "header": 4398,
+        "firstData": 4399,
+        "lastData": 7098,
+        "columns": 17,
+        "layout": null
+      },
+      {
+        "title": "LD cumulative distributions within 500 kb",
+        "header": 7104,
+        "firstData": 7105,
+        "lastData": 9831,
+        "columns": 8,
+        "layout": null
+      },
+      {
+        "title": "LD-pruning diagnostics in fitting partitions",
+        "header": 9837,
+        "firstData": 9838,
+        "lastData": 11337,
+        "columns": 11,
+        "layout": null
+      }
+    ]
+  }
+]

@@ -1,0 +1,73 @@
+[
+  {
+    "name": "Training-only filtering",
+    "lastRow": 248,
+    "lastColumn": 13,
+    "sections": [
+      {
+        "title": "Held-out sensitivity performance",
+        "header": 6,
+        "firstData": 7,
+        "lastData": 18,
+        "columns": 9,
+        "layout": null
+      },
+      {
+        "title": "Partition-specific variant eligibility",
+        "header": 24,
+        "firstData": 25,
+        "lastData": 60,
+        "columns": 10,
+        "layout": null
+      },
+      {
+        "title": "All fitting-partition performance",
+        "header": 66,
+        "firstData": 67,
+        "lastData": 138,
+        "columns": 13,
+        "layout": null
+      },
+      {
+        "title": "Descriptive cross-validation means",
+        "header": 144,
+        "firstData": 145,
+        "lastData": 156,
+        "columns": 7,
+        "layout": null
+      },
+      {
+        "title": "Training-only minus cohort-wide filtering",
+        "header": 162,
+        "firstData": 163,
+        "lastData": 186,
+        "columns": 7,
+        "layout": null
+      },
+      {
+        "title": "Extended minus gene-boundary contrasts",
+        "header": 192,
+        "firstData": 193,
+        "lastData": 216,
+        "columns": 7,
+        "layout": null
+      },
+      {
+        "title": "Definitions and methods",
+        "header": 222,
+        "firstData": 223,
+        "lastData": 233,
+        "columns": 2,
+        "layout": "wide_description"
+      },
+      {
+        "title": "Source records",
+        "header": 239,
+        "firstData": 240,
+        "lastData": 248,
+        "columns": 2,
+        "layout": null
+      }
+    ]
+  }
+]

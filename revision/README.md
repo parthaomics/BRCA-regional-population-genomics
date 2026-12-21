@@ -13,3 +13,19 @@ The current evidence links several defined source runs, not one new raw-to-final
 The private review ZIP, manuscript/workbook snapshots, correspondence and reviewer-request email are not uploaded. Preliminary original-count and ranking-control run outputs are not duplicated here; their scripts are retained as development provenance. Full final repeated-controlled and training-only results support the revised manuscript.
 
 After independent review and any required corrections, create a final release and cite its exact commit/tag in the manuscript. This update is not that final submission release.
+
+## Current publication reporting
+
+The missing Figure 1 and S6 worksheet-building sources are now included in
+`work/build_figure1_revision_controls.py` and `work/s6_update/`. For saved-result
+rebuilds use the explicit commands and dependencies in `reporting/README.md`.
+`reporting/rebuild_s6.py` regenerates the seven controlled value blocks from
+typed payloads while retaining the source layout. Its output was reconciled
+against all 23 submitted worksheets (448,046 compared cells; no differences).
+`reporting/rebuild_figure1.py` redirects output/font paths; its rendered page
+matched the saved Figure 1. Neither command reruns model fitting or provides
+independent reviewer verification. No submitted workbook/manuscript was changed.
+
+The revised Figure 3/S3 builder still has its recorded source-PDF, font and
+workbook dependencies. These additions do not make the full genomic workflow a
+tested portable raw-to-final pipeline.
