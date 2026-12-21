@@ -402,7 +402,7 @@
   "reference_results/tables/LD_report_summary.tsv": "4b730e00f80d79bb28fac60a36cce2fe923dea59357e6efe0741634328b95fb7",
   "reference_results/tables/phased_gene_SNP_checks.tsv": "709d974a5c21e7a96997527008ceb0c9c02bc2de290c0f1d394e223b1c1f0659",
   "reference_results/tables/primary_population_counts.tsv": "339f33c60ba68c7b44d151baf198d440413d8f9152263f4186219688d7cdd90f",
-  "tools/check_submission_tables.py": "dbf4896a3bfd86702fae1a05b58b697f17592da54dd61236955f3a29df594d4a",
+  "tools/check_submission_tables.py": "d39451d0adebcf91f6e697ee561374306175f2ff8c1857f37d7370c6a2131b31",
   "tools/plot_reference_figures.py": "2e84f615a2caeae9ad7a95a31f8e3af76524a72b82720cd59400f32ac03a3b52",
   "tools/verify_reference_results.py": "30c28200eb005d8fb6841fc5a16ef66d5a422e7dcd3237ea9fb6d3223128c8b3"
 }
