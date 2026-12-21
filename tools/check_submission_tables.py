@@ -105,7 +105,7 @@ def main():
     compare(w,'Integrated inventory','gene region',
             'analysis/annotation/integrated/Integrated_variant_inventory.tsv',['variant ID'])
     w.close()
-    w=load_workbook(args.supplementary_dir/'Supplementary_Table_S5.xlsx',read_only=True,data_only=True)
+    w=load_workbook(args.supplementary_dir/'Supplementary_Table_S6.xlsx',read_only=True,data_only=True)
     specifications=[
         ('Heldout intervals','dataset','analysis/ML/heldout/bootstrap/heldout_metric_CIs.tsv',['dataset','model','metric']),
         ('CV configurations','dataset','analysis/ML/training_CV/CV_configuration_summary.tsv',['dataset','configuration']),
